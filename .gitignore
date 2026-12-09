@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+/.venv/
+/.pytest_cache/
+/results/
+/.env
+/.env.*
+/RietVLM.exe
+/_embedded_html/
+/runtime/
+/vendor/

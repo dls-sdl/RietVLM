@@ -1,0 +1,4 @@
+tkinterweb==4.25.3
+tkinterweb-tkhtml==2.3.0
+spglib==2.7.0
+xmltodict==1.0.4
