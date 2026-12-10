@@ -1,10 +1,12 @@
 # RietVLM 1.0
 
+**[下载 Windows 完整包（x64）](https://github.com/dls-sdl/RietVLM/releases/download/v1.0.0/RietVLM_1.0.0_Windows_x64.zip)**
+
 RietVLM 是基于 GSAS-II 的 Windows 粉末 XRD 单谱 Rietveld 精修工具。输入一条衍射谱和 1–8 个已知物相的 CIF，即可运行日常定量或高级结构精修。软件可离线完成数值精修，也可接入支持图像输入的服务进行 VLM 辅助审查。
 
 ## 下载和运行
 
-在仓库的 **Releases** 页面选择 `v1.0.0`，下载 `RietVLM_1.0.0_Windows_x64.zip`。将 ZIP 完整解压到可写文件夹，双击 `RietVLM.exe`。完整包含 Python 3.13.16、GSAS-II 和所需依赖。首次启动会在解压位置初始化运行时。
+将下载的 ZIP 完整解压到可写文件夹，双击 `RietVLM.exe`。完整包包含 Python 3.13.16、GSAS-II 和所需依赖。首次启动会在解压位置初始化运行时。版本说明与校验文件见 [v1.0.0 发布页](https://github.com/dls-sdl/RietVLM/releases/tag/v1.0.0)。
 
 下载包内的 `使用说明.html` 可离线打开。在线版见[用户说明书](docs/用户说明书.md)，涵盖支持的谱图、仪器设置、VLM 配置、结果解读和常见问题。
 
