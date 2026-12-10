@@ -1,0 +1,1248 @@
+{
+  "source_project": "accepted.gpx",
+  "refined": true,
+  "independent_parameters": 17,
+  "phases": [
+    {
+      "phase": "Phase_1",
+      "label": "Ag_mp-124",
+      "formula": "Ag",
+      "z": 4,
+      "z_source": "输入 CIF，经单胞计量核验",
+      "space_group": "F m -3 m",
+      "cell": {
+        "a": {
+          "value": 4.089759809076298,
+          "esd": 0.00018996924234977988,
+          "source": "residual_repair/pass_1_cell_recheck_candidate.gpx"
+        },
+        "b": {
+          "value": 4.089759809076298,
+          "esd": 0.00018996924234977988,
+          "source": "residual_repair/pass_1_cell_recheck_candidate.gpx"
+        },
+        "c": {
+          "value": 4.089759809076298,
+          "esd": 0.00018996924234977988,
+          "source": "residual_repair/pass_1_cell_recheck_candidate.gpx"
+        },
+        "alpha": {
+          "value": 90.0,
+          "esd": null,
+          "source": null
+        },
+        "beta": {
+          "value": 90.0,
+          "esd": null,
+          "source": null
+        },
+        "gamma": {
+          "value": 90.0,
+          "esd": null,
+          "source": null
+        },
+        "volume": {
+          "value": 68.40587589449069,
+          "esd": 0.009532353719196878,
+          "source": "residual_repair/pass_1_cell_recheck_candidate.gpx"
+        }
+      },
+      "atoms": [
+        {
+          "label": "Ag1",
+          "element": "Ag",
+          "site_symmetry": "m3m",
+          "multiplicity": 4,
+          "wyckoff": "4a",
+          "x": {
+            "value": 0.0,
+            "esd": null,
+            "source": null
+          },
+          "y": {
+            "value": 0.0,
+            "esd": null,
+            "source": null
+          },
+          "z": {
+            "value": 0.0,
+            "esd": null,
+            "source": null
+          },
+          "occupancy": {
+            "value": 1.0,
+            "esd": null,
+            "source": null
+          },
+          "adp_type": "Uiso",
+          "U": {
+            "value": 0.01,
+            "esd": null,
+            "source": null
+          }
+        }
+      ],
+      "bonds": [],
+      "angles": [],
+      "geometry_note": "按 GSAS-II 默认邻键半径筛选，每个位点最多列出 8 个最近邻。",
+      "formula_note": "",
+      "wyckoff_note": ""
+    },
+    {
+      "phase": "Phase_2",
+      "label": "Ag2O_mp-353",
+      "formula": "Ag2 O",
+      "z": 2,
+      "z_source": "输入 CIF，经单胞计量核验",
+      "space_group": "P n -3 m",
+      "cell": {
+        "a": {
+          "value": 4.737065938231455,
+          "esd": 0.0005739374056136297,
+          "source": "residual_repair/pass_1_cell_recheck_candidate.gpx"
+        },
+        "b": {
+          "value": 4.737065938231455,
+          "esd": 0.0005739374056136297,
+          "source": "residual_repair/pass_1_cell_recheck_candidate.gpx"
+        },
+        "c": {
+          "value": 4.737065938231455,
+          "esd": 0.0005739374056136297,
+          "source": "residual_repair/pass_1_cell_recheck_candidate.gpx"
+        },
+        "alpha": {
+          "value": 90.0,
+          "esd": null,
+          "source": null
+        },
+        "beta": {
+          "value": 90.0,
+          "esd": null,
+          "source": null
+        },
+        "gamma": {
+          "value": 90.0,
+          "esd": null,
+          "source": null
+        },
+        "volume": {
+          "value": 106.2987824121451,
+          "esd": 0.03863711122908015,
+          "source": "residual_repair/pass_1_cell_recheck_candidate.gpx"
+        }
+      },
+      "atoms": [
+        {
+          "label": "Ag1",
+          "element": "Ag",
+          "site_symmetry": "-3m(--+)",
+          "multiplicity": 4,
+          "wyckoff": "4b",
+          "x": {
+            "value": 0.0,
+            "esd": null,
+            "source": null
+          },
+          "y": {
+            "value": 0.0,
+            "esd": null,
+            "source": null
+          },
+          "z": {
+            "value": 0.5,
+            "esd": null,
+            "source": null
+          },
+          "occupancy": {
+            "value": 1.0,
+            "esd": null,
+            "source": null
+          },
+          "adp_type": "Uiso",
+          "U": {
+            "value": 0.01,
+            "esd": null,
+            "source": null
+          }
+        },
+        {
+          "label": "O5",
+          "element": "O",
+          "site_symmetry": "-43m",
+          "multiplicity": 2,
+          "wyckoff": "2a",
+          "x": {
+            "value": -0.25,
+            "esd": null,
+            "source": null
+          },
+          "y": {
+            "value": -0.25,
+            "esd": null,
+            "source": null
+          },
+          "z": {
+            "value": -0.25,
+            "esd": null,
+            "source": null
+          },
+          "occupancy": {
+            "value": 1.0,
+            "esd": null,
+            "source": null
+          },
+          "adp_type": "Uiso",
+          "U": {
+            "value": 0.01,
+            "esd": null,
+            "source": null
+          }
+        }
+      ],
+      "bonds": [
+        [
+          "Ag1",
+          "O5",
+          "1_556",
+          {
+            "value": 2.051209720955203,
+            "esd": 0.00024852218509034316,
+            "source": "residual_repair/pass_1_cell_recheck_candidate.gpx（晶胞项）"
+          }
+        ],
+        [
+          "Ag1",
+          "O5",
+          "4_555",
+          {
+            "value": 2.051209720955203,
+            "esd": 0.00024852218509034316,
+            "source": "residual_repair/pass_1_cell_recheck_candidate.gpx（晶胞项）"
+          }
+        ],
+        [
+          "O5",
+          "Ag1",
+          "1_554",
+          {
+            "value": 2.051209720955203,
+            "esd": 0.00024852218509034316,
+            "source": "residual_repair/pass_1_cell_recheck_candidate.gpx（晶胞项）"
+          }
+        ],
+        [
+          "O5",
+          "Ag1",
+          "2_455",
+          {
+            "value": 2.051209720955203,
+            "esd": 0.00024852218509034316,
+            "source": "residual_repair/pass_1_cell_recheck_candidate.gpx（晶胞项）"
+          }
+        ],
+        [
+          "O5",
+          "Ag1",
+          "3_545",
+          {
+            "value": 2.051209720955203,
+            "esd": 0.00024852218509034316,
+            "source": "residual_repair/pass_1_cell_recheck_candidate.gpx（晶胞项）"
+          }
+        ],
+        [
+          "O5",
+          "Ag1",
+          "4_445",
+          {
+            "value": 2.051209720955203,
+            "esd": 0.00024852218509034316,
+            "source": "residual_repair/pass_1_cell_recheck_candidate.gpx（晶胞项）"
+          }
+        ]
+      ],
+      "angles": [
+        [
+          "O5",
+          "Ag1",
+          "O5",
+          "4_555",
+          "1_556",
+          {
+            "value": 180.0,
+            "esd": null,
+            "source": null
+          }
+        ],
+        [
+          "Ag1",
+          "O5",
+          "Ag1",
+          "2_455",
+          "1_554",
+          {
+            "value": 109.47122063449069,
+            "esd": null,
+            "source": null
+          }
+        ],
+        [
+          "Ag1",
+          "O5",
+          "Ag1",
+          "3_545",
+          "1_554",
+          {
+            "value": 109.47122063449069,
+            "esd": null,
+            "source": null
+          }
+        ],
+        [
+          "Ag1",
+          "O5",
+          "Ag1",
+          "3_545",
+          "2_455",
+          {
+            "value": 109.47122063449069,
+            "esd": null,
+            "source": null
+          }
+        ],
+        [
+          "Ag1",
+          "O5",
+          "Ag1",
+          "4_445",
+          "1_554",
+          {
+            "value": 109.47122063449069,
+            "esd": null,
+            "source": null
+          }
+        ],
+        [
+          "Ag1",
+          "O5",
+          "Ag1",
+          "4_445",
+          "2_455",
+          {
+            "value": 109.47122063449069,
+            "esd": null,
+            "source": null
+          }
+        ],
+        [
+          "Ag1",
+          "O5",
+          "Ag1",
+          "4_445",
+          "3_545",
+          {
+            "value": 109.47122063449069,
+            "esd": null,
+            "source": null
+          }
+        ]
+      ],
+      "geometry_note": "按 GSAS-II 默认邻键半径筛选，每个位点最多列出 8 个最近邻。",
+      "formula_note": "",
+      "wyckoff_note": ""
+    },
+    {
+      "phase": "Phase_3",
+      "label": "BaCO3_mp-5504",
+      "formula": "Ba C O3",
+      "z": 4,
+      "z_source": "输入 CIF，经单胞计量核验",
+      "space_group": "P n m a",
+      "cell": {
+        "a": {
+          "value": 6.437731970473119,
+          "esd": 0.0003948439187184175,
+          "source": "residual_repair/pass_1_cell_recheck_candidate.gpx"
+        },
+        "b": {
+          "value": 5.309173885172038,
+          "esd": 0.0003199123167865323,
+          "source": "residual_repair/pass_1_cell_recheck_candidate.gpx"
+        },
+        "c": {
+          "value": 8.93326619146466,
+          "esd": 0.0005723479910353409,
+          "source": "residual_repair/pass_1_cell_recheck_candidate.gpx"
+        },
+        "alpha": {
+          "value": 90.0,
+          "esd": null,
+          "source": null
+        },
+        "beta": {
+          "value": 90.0,
+          "esd": null,
+          "source": null
+        },
+        "gamma": {
+          "value": 90.0,
+          "esd": null,
+          "source": null
+        },
+        "volume": {
+          "value": 305.3304487080209,
+          "esd": 0.023192122155445572,
+          "source": "residual_repair/pass_1_cell_recheck_candidate.gpx"
+        }
+      },
+      "atoms": [
+        {
+          "label": "Ba1",
+          "element": "Ba",
+          "site_symmetry": "m(y)",
+          "multiplicity": 4,
+          "wyckoff": "4c",
+          "x": {
+            "value": 0.75397622,
+            "esd": null,
+            "source": null
+          },
+          "y": {
+            "value": 0.25,
+            "esd": null,
+            "source": null
+          },
+          "z": {
+            "value": 0.58388727,
+            "esd": null,
+            "source": null
+          },
+          "occupancy": {
+            "value": 1.0,
+            "esd": null,
+            "source": null
+          },
+          "adp_type": "Uiso",
+          "U": {
+            "value": 0.01,
+            "esd": null,
+            "source": null
+          }
+        },
+        {
+          "label": "C5",
+          "element": "C",
+          "site_symmetry": "m(y)",
+          "multiplicity": 4,
+          "wyckoff": "4c",
+          "x": {
+            "value": 0.91949677,
+            "esd": null,
+            "source": null
+          },
+          "y": {
+            "value": 0.25,
+            "esd": null,
+            "source": null
+          },
+          "z": {
+            "value": 0.24380641,
+            "esd": null,
+            "source": null
+          },
+          "occupancy": {
+            "value": 1.0,
+            "esd": null,
+            "source": null
+          },
+          "adp_type": "Uiso",
+          "U": {
+            "value": 0.01,
+            "esd": null,
+            "source": null
+          }
+        },
+        {
+          "label": "O9",
+          "element": "O",
+          "site_symmetry": "1",
+          "multiplicity": 8,
+          "wyckoff": "8d",
+          "x": {
+            "value": 0.41968651,
+            "esd": null,
+            "source": null
+          },
+          "y": {
+            "value": 0.04079259,
+            "esd": null,
+            "source": null
+          },
+          "z": {
+            "value": 0.18405205,
+            "esd": null,
+            "source": null
+          },
+          "occupancy": {
+            "value": 1.0,
+            "esd": null,
+            "source": null
+          },
+          "adp_type": "Uiso",
+          "U": {
+            "value": 0.01,
+            "esd": null,
+            "source": null
+          }
+        },
+        {
+          "label": "O13",
+          "element": "O",
+          "site_symmetry": "m(y)",
+          "multiplicity": 4,
+          "wyckoff": "4c",
+          "x": {
+            "value": 0.58799359,
+            "esd": null,
+            "source": null
+          },
+          "y": {
+            "value": 0.75,
+            "esd": null,
+            "source": null
+          },
+          "z": {
+            "value": 0.59977621,
+            "esd": null,
+            "source": null
+          },
+          "occupancy": {
+            "value": 1.0,
+            "esd": null,
+            "source": null
+          },
+          "adp_type": "Uiso",
+          "U": {
+            "value": 0.01,
+            "esd": null,
+            "source": null
+          }
+        }
+      ],
+      "bonds": [
+        [
+          "Ba1",
+          "O9",
+          "2_655",
+          {
+            "value": 2.7564210426948588,
+            "esd": 9.186322462029303e-05,
+            "source": "residual_repair/pass_1_cell_recheck_candidate.gpx（晶胞项）"
+          }
+        ],
+        [
+          "Ba1",
+          "O9",
+          "4_655",
+          {
+            "value": 2.7564210426948588,
+            "esd": 9.186322462029303e-05,
+            "source": "residual_repair/pass_1_cell_recheck_candidate.gpx（晶胞项）"
+          }
+        ],
+        [
+          "Ba1",
+          "O9",
+          "5_656",
+          {
+            "value": 2.81620624019585,
+            "esd": 9.330296632291356e-05,
+            "source": "residual_repair/pass_1_cell_recheck_candidate.gpx（晶胞项）"
+          }
+        ],
+        [
+          "Ba1",
+          "O9",
+          "6_555",
+          {
+            "value": 2.8462163502523548,
+            "esd": 0.00012053811656449681,
+            "source": "residual_repair/pass_1_cell_recheck_candidate.gpx（晶胞项）"
+          }
+        ],
+        [
+          "Ba1",
+          "O9",
+          "7_656",
+          {
+            "value": 2.81620624019585,
+            "esd": 9.330296632291356e-05,
+            "source": "residual_repair/pass_1_cell_recheck_candidate.gpx（晶胞项）"
+          }
+        ],
+        [
+          "Ba1",
+          "O9",
+          "8_555",
+          {
+            "value": 2.846216350252355,
+            "esd": 0.0001205381165670386,
+            "source": "residual_repair/pass_1_cell_recheck_candidate.gpx（晶胞项）"
+          }
+        ],
+        [
+          "Ba1",
+          "O13",
+          "1_545",
+          {
+            "value": 2.8650971252517805,
+            "esd": 0.00014306479411785848,
+            "source": "residual_repair/pass_1_cell_recheck_candidate.gpx（晶胞项）"
+          }
+        ],
+        [
+          "Ba1",
+          "O13",
+          "5_666",
+          {
+            "value": 2.745649485787707,
+            "esd": 0.0001098766654044152,
+            "source": "residual_repair/pass_1_cell_recheck_candidate.gpx（晶胞项）"
+          }
+        ],
+        [
+          "C5",
+          "O9",
+          "6_555",
+          {
+            "value": 1.2841437880375135,
+            "esd": 5.7442985518618925e-05,
+            "source": "residual_repair/pass_1_cell_recheck_candidate.gpx（晶胞项）"
+          }
+        ],
+        [
+          "C5",
+          "O9",
+          "8_555",
+          {
+            "value": 1.2841437880375135,
+            "esd": 5.7442985518618925e-05,
+            "source": "residual_repair/pass_1_cell_recheck_candidate.gpx（晶胞项）"
+          }
+        ],
+        [
+          "C5",
+          "O13",
+          "2_644",
+          {
+            "value": 1.287563401444529,
+            "esd": 8.234836260322599e-05,
+            "source": "residual_repair/pass_1_cell_recheck_candidate.gpx（晶胞项）"
+          }
+        ],
+        [
+          "O9",
+          "Ba1",
+          "2_644",
+          {
+            "value": 2.7564210426948588,
+            "esd": 9.186322462240391e-05,
+            "source": "residual_repair/pass_1_cell_recheck_candidate.gpx（晶胞项）"
+          }
+        ],
+        [
+          "O9",
+          "Ba1",
+          "5_656",
+          {
+            "value": 2.81620624019585,
+            "esd": 9.330296632532044e-05,
+            "source": "residual_repair/pass_1_cell_recheck_candidate.gpx（晶胞项）"
+          }
+        ],
+        [
+          "O9",
+          "Ba1",
+          "6_455",
+          {
+            "value": 2.846216350252355,
+            "esd": 0.0001205381165670386,
+            "source": "residual_repair/pass_1_cell_recheck_candidate.gpx（晶胞项）"
+          }
+        ],
+        [
+          "O9",
+          "C5",
+          "6_455",
+          {
+            "value": 1.2841437880375135,
+            "esd": 5.7442985518618925e-05,
+            "source": "residual_repair/pass_1_cell_recheck_candidate.gpx（晶胞项）"
+          }
+        ],
+        [
+          "O13",
+          "Ba1",
+          "1_555",
+          {
+            "value": 2.8650971252517805,
+            "esd": 0.00014306479411785848,
+            "source": "residual_repair/pass_1_cell_recheck_candidate.gpx（晶胞项）"
+          }
+        ],
+        [
+          "O13",
+          "Ba1",
+          "1_565",
+          {
+            "value": 2.8650971252517805,
+            "esd": 0.00014306479411785848,
+            "source": "residual_repair/pass_1_cell_recheck_candidate.gpx（晶胞项）"
+          }
+        ],
+        [
+          "O13",
+          "Ba1",
+          "5_666",
+          {
+            "value": 2.745649485787707,
+            "esd": 0.0001098766654044152,
+            "source": "residual_repair/pass_1_cell_recheck_candidate.gpx（晶胞项）"
+          }
+        ],
+        [
+          "O13",
+          "C5",
+          "2_655",
+          {
+            "value": 1.2875634014445292,
+            "esd": 8.23483626041444e-05,
+            "source": "residual_repair/pass_1_cell_recheck_candidate.gpx（晶胞项）"
+          }
+        ]
+      ],
+      "angles": [
+        [
+          "O9",
+          "Ba1",
+          "O9",
+          "4_655",
+          "2_655",
+          {
+            "value": 68.12527677355192,
+            "esd": 0.0048062756524615,
+            "source": "residual_repair/pass_1_cell_recheck_candidate.gpx（晶胞项）"
+          }
+        ],
+        [
+          "O9",
+          "Ba1",
+          "O9",
+          "5_656",
+          "2_655",
+          {
+            "value": 111.75646263112,
+            "esd": 0.0037648511909106936,
+            "source": "residual_repair/pass_1_cell_recheck_candidate.gpx（晶胞项）"
+          }
+        ],
+        [
+          "O9",
+          "Ba1",
+          "O9",
+          "5_656",
+          "4_655",
+          {
+            "value": 75.91034705677613,
+            "esd": 0.003998449176315693,
+            "source": "residual_repair/pass_1_cell_recheck_candidate.gpx（晶胞项）"
+          }
+        ],
+        [
+          "O9",
+          "Ba1",
+          "O9",
+          "6_555",
+          "2_655",
+          {
+            "value": 76.62930935746226,
+            "esd": 0.00369234395408266,
+            "source": "residual_repair/pass_1_cell_recheck_candidate.gpx（晶胞项）"
+          }
+        ],
+        [
+          "O9",
+          "Ba1",
+          "O9",
+          "6_555",
+          "4_655",
+          {
+            "value": 101.88219465558001,
+            "esd": 0.003629936316446368,
+            "source": "residual_repair/pass_1_cell_recheck_candidate.gpx（晶胞项）"
+          }
+        ],
+        [
+          "O9",
+          "Ba1",
+          "O9",
+          "6_555",
+          "5_656",
+          {
+            "value": 169.04631901396522,
+            "esd": 0.0004295896288940846,
+            "source": "residual_repair/pass_1_cell_recheck_candidate.gpx（晶胞项）"
+          }
+        ],
+        [
+          "O9",
+          "Ba1",
+          "O9",
+          "7_656",
+          "2_655",
+          {
+            "value": 75.91034705677613,
+            "esd": 0.003998449176315693,
+            "source": "residual_repair/pass_1_cell_recheck_candidate.gpx（晶胞项）"
+          }
+        ],
+        [
+          "O9",
+          "Ba1",
+          "O9",
+          "7_656",
+          "4_655",
+          {
+            "value": 111.75646263112,
+            "esd": 0.0037648511909106936,
+            "source": "residual_repair/pass_1_cell_recheck_candidate.gpx（晶胞项）"
+          }
+        ],
+        [
+          "O9",
+          "Ba1",
+          "O9",
+          "7_656",
+          "5_656",
+          {
+            "value": 66.48840138419727,
+            "esd": 0.0045789365998327985,
+            "source": "residual_repair/pass_1_cell_recheck_candidate.gpx（晶胞项）"
+          }
+        ],
+        [
+          "O9",
+          "Ba1",
+          "O9",
+          "7_656",
+          "6_555",
+          {
+            "value": 123.6357417529135,
+            "esd": 0.004115102524291409,
+            "source": "residual_repair/pass_1_cell_recheck_candidate.gpx（晶胞项）"
+          }
+        ],
+        [
+          "O9",
+          "Ba1",
+          "O9",
+          "8_555",
+          "2_655",
+          {
+            "value": 101.88219465558001,
+            "esd": 0.003629936316446368,
+            "source": "residual_repair/pass_1_cell_recheck_candidate.gpx（晶胞项）"
+          }
+        ],
+        [
+          "O9",
+          "Ba1",
+          "O9",
+          "8_555",
+          "4_655",
+          {
+            "value": 76.62930935746226,
+            "esd": 0.003692343953975037,
+            "source": "residual_repair/pass_1_cell_recheck_candidate.gpx（晶胞项）"
+          }
+        ],
+        [
+          "O9",
+          "Ba1",
+          "O9",
+          "8_555",
+          "5_656",
+          {
+            "value": 123.6357417529135,
+            "esd": 0.0041151025239377454,
+            "source": "residual_repair/pass_1_cell_recheck_candidate.gpx（晶胞项）"
+          }
+        ],
+        [
+          "O9",
+          "Ba1",
+          "O9",
+          "8_555",
+          "6_555",
+          {
+            "value": 45.93935061056486,
+            "esd": 0.0036696635544143843,
+            "source": "residual_repair/pass_1_cell_recheck_candidate.gpx（晶胞项）"
+          }
+        ],
+        [
+          "O9",
+          "Ba1",
+          "O9",
+          "8_555",
+          "7_656",
+          {
+            "value": 169.04631901396522,
+            "esd": 0.00042958962875388253,
+            "source": "residual_repair/pass_1_cell_recheck_candidate.gpx（晶胞项）"
+          }
+        ],
+        [
+          "O13",
+          "Ba1",
+          "O9",
+          "1_545",
+          "2_655",
+          {
+            "value": 141.91721256003342,
+            "esd": 0.0010400572095363974,
+            "source": "residual_repair/pass_1_cell_recheck_candidate.gpx（晶胞项）"
+          }
+        ],
+        [
+          "O13",
+          "Ba1",
+          "O9",
+          "1_545",
+          "4_655",
+          {
+            "value": 75.47679779985502,
+            "esd": 0.004306694345533404,
+            "source": "residual_repair/pass_1_cell_recheck_candidate.gpx（晶胞项）"
+          }
+        ],
+        [
+          "O13",
+          "Ba1",
+          "O9",
+          "1_545",
+          "5_656",
+          {
+            "value": 46.175210300833086,
+            "esd": 0.0020896680647035496,
+            "source": "residual_repair/pass_1_cell_recheck_candidate.gpx（晶胞项）"
+          }
+        ],
+        [
+          "O13",
+          "Ba1",
+          "O9",
+          "1_545",
+          "6_555",
+          {
+            "value": 122.88958219270287,
+            "esd": 0.0017541908516240739,
+            "source": "residual_repair/pass_1_cell_recheck_candidate.gpx（晶胞项）"
+          }
+        ],
+        [
+          "O13",
+          "Ba1",
+          "O9",
+          "1_545",
+          "7_656",
+          {
+            "value": 108.86888590259068,
+            "esd": 0.0032593815305555045,
+            "source": "residual_repair/pass_1_cell_recheck_candidate.gpx（晶胞项）"
+          }
+        ],
+        [
+          "O13",
+          "Ba1",
+          "O9",
+          "1_545",
+          "8_555",
+          {
+            "value": 79.62322604185279,
+            "esd": 0.0026457743563112254,
+            "source": "residual_repair/pass_1_cell_recheck_candidate.gpx（晶胞项）"
+          }
+        ],
+        [
+          "O13",
+          "Ba1",
+          "O9",
+          "5_666",
+          "2_655",
+          {
+            "value": 143.62079818934745,
+            "esd": 0.0023024501056029796,
+            "source": "residual_repair/pass_1_cell_recheck_candidate.gpx（晶胞项）"
+          }
+        ],
+        [
+          "O13",
+          "Ba1",
+          "O9",
+          "5_666",
+          "4_655",
+          {
+            "value": 143.62079818934745,
+            "esd": 0.0023024501056029796,
+            "source": "residual_repair/pass_1_cell_recheck_candidate.gpx（晶胞项）"
+          }
+        ],
+        [
+          "O13",
+          "Ba1",
+          "O9",
+          "5_666",
+          "5_656",
+          {
+            "value": 96.98277341782124,
+            "esd": 0.004331028326869196,
+            "source": "residual_repair/pass_1_cell_recheck_candidate.gpx（晶胞项）"
+          }
+        ],
+        [
+          "O13",
+          "Ba1",
+          "O9",
+          "5_666",
+          "6_555",
+          {
+            "value": 78.34582488076674,
+            "esd": 0.004519811682837441,
+            "source": "residual_repair/pass_1_cell_recheck_candidate.gpx（晶胞项）"
+          }
+        ],
+        [
+          "O13",
+          "Ba1",
+          "O9",
+          "5_666",
+          "7_656",
+          {
+            "value": 96.98277341782125,
+            "esd": 0.004331028326869196,
+            "source": "residual_repair/pass_1_cell_recheck_candidate.gpx（晶胞项）"
+          }
+        ],
+        [
+          "O13",
+          "Ba1",
+          "O9",
+          "5_666",
+          "8_555",
+          {
+            "value": 78.34582488076673,
+            "esd": 0.004519811682837441,
+            "source": "residual_repair/pass_1_cell_recheck_candidate.gpx（晶胞项）"
+          }
+        ],
+        [
+          "O13",
+          "Ba1",
+          "O13",
+          "5_666",
+          "1_545",
+          {
+            "value": 74.36920467588372,
+            "esd": 0.0019883839797342744,
+            "source": "residual_repair/pass_1_cell_recheck_candidate.gpx（晶胞项）"
+          }
+        ],
+        [
+          "O9",
+          "C5",
+          "O9",
+          "8_555",
+          "6_555",
+          {
+            "value": 119.75369910409437,
+            "esd": 0.0047926541702919346,
+            "source": "residual_repair/pass_1_cell_recheck_candidate.gpx（晶胞项）"
+          }
+        ],
+        [
+          "O13",
+          "C5",
+          "O9",
+          "2_644",
+          "6_555",
+          {
+            "value": 120.1021305246547,
+            "esd": 0.0023964252855561926,
+            "source": "residual_repair/pass_1_cell_recheck_candidate.gpx（晶胞项）"
+          }
+        ],
+        [
+          "O13",
+          "C5",
+          "O9",
+          "2_644",
+          "8_555",
+          {
+            "value": 120.1021305246547,
+            "esd": 0.0023964252855561926,
+            "source": "residual_repair/pass_1_cell_recheck_candidate.gpx（晶胞项）"
+          }
+        ],
+        [
+          "Ba1",
+          "O9",
+          "Ba1",
+          "5_656",
+          "2_644",
+          {
+            "value": 103.56110604435226,
+            "esd": 0.0037296930705986906,
+            "source": "residual_repair/pass_1_cell_recheck_candidate.gpx（晶胞项）"
+          }
+        ],
+        [
+          "Ba1",
+          "O9",
+          "Ba1",
+          "6_455",
+          "2_644",
+          {
+            "value": 103.37069064253774,
+            "esd": 0.003692343953975037,
+            "source": "residual_repair/pass_1_cell_recheck_candidate.gpx（晶胞项）"
+          }
+        ],
+        [
+          "Ba1",
+          "O9",
+          "Ba1",
+          "6_455",
+          "5_656",
+          {
+            "value": 133.17196265036384,
+            "esd": 0.0035608705554105407,
+            "source": "residual_repair/pass_1_cell_recheck_candidate.gpx（晶胞项）"
+          }
+        ],
+        [
+          "C5",
+          "O9",
+          "Ba1",
+          "6_455",
+          "2_644",
+          {
+            "value": 130.3982839143199,
+            "esd": 0.002501713236316215,
+            "source": "residual_repair/pass_1_cell_recheck_candidate.gpx（晶胞项）"
+          }
+        ],
+        [
+          "C5",
+          "O9",
+          "Ba1",
+          "6_455",
+          "5_656",
+          {
+            "value": 95.9906996167023,
+            "esd": 0.004607259013937163,
+            "source": "residual_repair/pass_1_cell_recheck_candidate.gpx（晶胞项）"
+          }
+        ],
+        [
+          "C5",
+          "O9",
+          "Ba1",
+          "6_455",
+          "6_455",
+          {
+            "value": 94.82712283071986,
+            "esd": 0.004196643254987458,
+            "source": "residual_repair/pass_1_cell_recheck_candidate.gpx（晶胞项）"
+          }
+        ],
+        [
+          "Ba1",
+          "O13",
+          "Ba1",
+          "1_565",
+          "1_555",
+          {
+            "value": 135.79919480916678,
+            "esd": 0.003856923226237185,
+            "source": "residual_repair/pass_1_cell_recheck_candidate.gpx（晶胞项）"
+          }
+        ],
+        [
+          "Ba1",
+          "O13",
+          "Ba1",
+          "5_666",
+          "1_555",
+          {
+            "value": 105.63079532411628,
+            "esd": 0.0019883839797554407,
+            "source": "residual_repair/pass_1_cell_recheck_candidate.gpx（晶胞项）"
+          }
+        ],
+        [
+          "Ba1",
+          "O13",
+          "Ba1",
+          "5_666",
+          "1_565",
+          {
+            "value": 105.63079532411628,
+            "esd": 0.0019883839797554407,
+            "source": "residual_repair/pass_1_cell_recheck_candidate.gpx（晶胞项）"
+          }
+        ],
+        [
+          "C5",
+          "O13",
+          "Ba1",
+          "2_655",
+          "1_555",
+          {
+            "value": 93.63923949054194,
+            "esd": 0.00026356650572074503,
+            "source": "residual_repair/pass_1_cell_recheck_candidate.gpx（晶胞项）"
+          }
+        ],
+        [
+          "C5",
+          "O13",
+          "Ba1",
+          "2_655",
+          "1_565",
+          {
+            "value": 93.63923949054194,
+            "esd": 0.00026356650572074503,
+            "source": "residual_repair/pass_1_cell_recheck_candidate.gpx（晶胞项）"
+          }
+        ],
+        [
+          "C5",
+          "O13",
+          "Ba1",
+          "2_655",
+          "5_666",
+          {
+            "value": 124.54967731963232,
+            "esd": 0.002951320351011921,
+            "source": "residual_repair/pass_1_cell_recheck_candidate.gpx（晶胞项）"
+          }
+        ]
+      ],
+      "geometry_note": "按 GSAS-II 默认邻键半径筛选，每个位点最多列出 8 个最近邻。",
+      "formula_note": "",
+      "wyckoff_note": ""
+    }
+  ]
+}

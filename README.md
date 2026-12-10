@@ -10,13 +10,15 @@ RietVLM 是基于 GSAS-II 的 Windows 粉末 XRD 单谱 Rietveld 精修工具。
 
 下载包内的 `使用说明.html` 可离线打开。在线版见[用户说明书](docs/用户说明书.md)，涵盖支持的谱图、仪器设置、VLM 配置、结果解读和常见问题。
 
-## 五分钟试跑
+## 三相实测演示 · PG_0104
 
-1. 导入 `examples/input.xy`，添加 `examples/phase1.cif` 和 `examples/phase2.cif`。
-2. 在仪器文件处选择 `examples/instrument.instprm`，保持「日常定量」，点击「开始精修」。
-3. 查看「结果报告」、「拟合与差谱」和「物相含量」。合成示例的保留模型 Rwp 约为 2.36%。
+PG_0104 使用实测 XRDML 谱和 Ag、Ag₂O、BaCO₃ 三份已知物相 CIF。报告中保留模型的 **Rwp 为 5.6412%**。本次运行的数值精修收敛，物理检查通过，最终审图未完成，结果待复核。
 
-结果目录包含 HTML 报告、拟合图、曲线 CSV、结构与粉末衍射 CIF、精修参数和 GSAS-II 项目。示例出处见[示例说明](examples/README.md)。
+**[下载 PG_0104 三相示例包](https://github.com/dls-sdl/RietVLM/releases/download/v1.0.0/RietVLM_PG_0104_Demo.zip)** · [查看输入、操作步骤和数据出处](examples/PG_0104/README.md)
+
+解压后打开 `report/report.html` 查看完整报告。试跑时导入 `inputs/PG_0104.xrdml` 和同目录内的三份 CIF。
+
+![PG_0104 的 RietVLM HTML 报告截图，展示 5.6412% 的 Rwp、三相质量分数及带布拉格反射标记的拟合与差谱](examples/PG_0104/report-preview.png)
 
 ## 从源码运行与构建
 

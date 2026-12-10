@@ -1,0 +1,340 @@
+﻿category,parameter,value,refinement,standard_uncertainty,unit
+native,0:0:BabA,0.0,fixed or constrained/derived,,GSAS-II native
+native,0:0:BabU,0.0,fixed or constrained/derived,,GSAS-II native
+native,0:0:D11,0.0,fixed or constrained/derived,,GSAS-II native
+native,0:0:Extinction,0.0,fixed or constrained/derived,,GSAS-II native
+native,0:0:LayerDisp,0.0,fixed or constrained/derived,,GSAS-II native
+native,0:0:LeBail,False,fixed or constrained/derived,,GSAS-II native
+native,0:0:MD,1.0,fixed or constrained/derived,,GSAS-II native
+native,0:0:Mustrain;i,1000.0,fixed or constrained/derived,,GSAS-II native
+native,0:0:Mustrain;mx,1.0,fixed or constrained/derived,,GSAS-II native
+native,0:0:Scale,3.860390769515353,independent refined,0.024477582765522168,GSAS-II native
+native,0:0:Size;i,1.0,fixed or constrained/derived,,GSAS-II native
+native,0:0:Size;mx,1.0,fixed or constrained/derived,,GSAS-II native
+native,0:0:eA,0.0,fixed or constrained/derived,,GSAS-II native
+native,0::A0,0.05978667410653942,fixed or constrained/derived,,GSAS-II native
+native,0::A1,0.05978667410653942,fixed or constrained/derived,,GSAS-II native
+native,0::A2,0.05978667410653942,fixed or constrained/derived,,GSAS-II native
+native,0::A3,-7.321755907623945e-18,fixed or constrained/derived,,GSAS-II native
+native,0::A4,-7.321755907623945e-18,fixed or constrained/derived,,GSAS-II native
+native,0::A5,-7.321755907623945e-18,fixed or constrained/derived,,GSAS-II native
+native,0::AI/A:0,I,fixed or constrained/derived,,GSAS-II native
+native,0::AUiso:0,0.01,fixed or constrained/derived,,GSAS-II native
+native,0::Afrac:0,1.0,fixed or constrained/derived,,GSAS-II native
+native,0::Amul:0,4,fixed or constrained/derived,,GSAS-II native
+native,0::Atype:0,Ag,fixed or constrained/derived,,GSAS-II native
+native,0::Ax:0,0.0,fixed or constrained/derived,,GSAS-II native
+native,0::Ay:0,0.0,fixed or constrained/derived,,GSAS-II native
+native,0::Az:0,0.0,fixed or constrained/derived,,GSAS-II native
+native,0::Vol,68.40587589449075,fixed or constrained/derived,,GSAS-II native
+native,0::dAx:0,0.0,fixed or constrained/derived,,GSAS-II native
+native,0::dAy:0,0.0,fixed or constrained/derived,,GSAS-II native
+native,0::dAz:0,0.0,fixed or constrained/derived,,GSAS-II native
+native,0::isMag,False,fixed or constrained/derived,,GSAS-II native
+native,1:0:BabA,0.0,fixed or constrained/derived,,GSAS-II native
+native,1:0:BabU,0.0,fixed or constrained/derived,,GSAS-II native
+native,1:0:D11,0.0,fixed or constrained/derived,,GSAS-II native
+native,1:0:Extinction,0.0,fixed or constrained/derived,,GSAS-II native
+native,1:0:LayerDisp,0.0,fixed or constrained/derived,,GSAS-II native
+native,1:0:LeBail,False,fixed or constrained/derived,,GSAS-II native
+native,1:0:MD,1.0,fixed or constrained/derived,,GSAS-II native
+native,1:0:Mustrain;i,1000.0,fixed or constrained/derived,,GSAS-II native
+native,1:0:Mustrain;mx,1.0,fixed or constrained/derived,,GSAS-II native
+native,1:0:Scale,1.3396032137253704,independent refined,0.020254369058529047,GSAS-II native
+native,1:0:Size;i,1.0,fixed or constrained/derived,,GSAS-II native
+native,1:0:Size;mx,1.0,fixed or constrained/derived,,GSAS-II native
+native,1:0:eA,0.0,fixed or constrained/derived,,GSAS-II native
+native,1::A0,0.04456368954316662,fixed or constrained/derived,,GSAS-II native
+native,1::A1,0.04456368954316662,fixed or constrained/derived,,GSAS-II native
+native,1::A2,0.04456368954316662,fixed or constrained/derived,,GSAS-II native
+native,1::A3,-5.457477975723538e-18,fixed or constrained/derived,,GSAS-II native
+native,1::A4,-5.457477975723537e-18,fixed or constrained/derived,,GSAS-II native
+native,1::A5,-5.457477975723537e-18,fixed or constrained/derived,,GSAS-II native
+native,1::AI/A:0,I,fixed or constrained/derived,,GSAS-II native
+native,1::AI/A:1,I,fixed or constrained/derived,,GSAS-II native
+native,1::AUiso:0,0.01,fixed or constrained/derived,,GSAS-II native
+native,1::AUiso:1,0.01,fixed or constrained/derived,,GSAS-II native
+native,1::Afrac:0,1.0,fixed or constrained/derived,,GSAS-II native
+native,1::Afrac:1,1.0,fixed or constrained/derived,,GSAS-II native
+native,1::Amul:0,4,fixed or constrained/derived,,GSAS-II native
+native,1::Amul:1,2,fixed or constrained/derived,,GSAS-II native
+native,1::Atype:0,Ag,fixed or constrained/derived,,GSAS-II native
+native,1::Atype:1,O,fixed or constrained/derived,,GSAS-II native
+native,1::Ax:0,0.0,fixed or constrained/derived,,GSAS-II native
+native,1::Ax:1,-0.25,fixed or constrained/derived,,GSAS-II native
+native,1::Ay:0,0.0,fixed or constrained/derived,,GSAS-II native
+native,1::Ay:1,-0.25,fixed or constrained/derived,,GSAS-II native
+native,1::Az:0,0.5,fixed or constrained/derived,,GSAS-II native
+native,1::Az:1,-0.25,fixed or constrained/derived,,GSAS-II native
+native,1::Vol,106.2987824121451,fixed or constrained/derived,,GSAS-II native
+native,1::dAx:0,0.0,fixed or constrained/derived,,GSAS-II native
+native,1::dAx:1,0.0,fixed or constrained/derived,,GSAS-II native
+native,1::dAy:0,0.0,fixed or constrained/derived,,GSAS-II native
+native,1::dAy:1,0.0,fixed or constrained/derived,,GSAS-II native
+native,1::dAz:0,0.0,fixed or constrained/derived,,GSAS-II native
+native,1::dAz:1,0.0,fixed or constrained/derived,,GSAS-II native
+native,1::isMag,False,fixed or constrained/derived,,GSAS-II native
+native,2:0:BabA,0.0,fixed or constrained/derived,,GSAS-II native
+native,2:0:BabU,0.0,fixed or constrained/derived,,GSAS-II native
+native,2:0:D11,0.0,fixed or constrained/derived,,GSAS-II native
+native,2:0:D22,0.0,fixed or constrained/derived,,GSAS-II native
+native,2:0:D33,0.0,fixed or constrained/derived,,GSAS-II native
+native,2:0:Extinction,0.0,fixed or constrained/derived,,GSAS-II native
+native,2:0:LayerDisp,0.0,fixed or constrained/derived,,GSAS-II native
+native,2:0:LeBail,False,fixed or constrained/derived,,GSAS-II native
+native,2:0:MD,1.0,fixed or constrained/derived,,GSAS-II native
+native,2:0:Mustrain;i,1000.0,fixed or constrained/derived,,GSAS-II native
+native,2:0:Mustrain;mx,1.0,fixed or constrained/derived,,GSAS-II native
+native,2:0:Scale,8.888558203499398,independent refined,0.03183304068410665,GSAS-II native
+native,2:0:Size;i,1.0,fixed or constrained/derived,,GSAS-II native
+native,2:0:Size;mx,1.0,fixed or constrained/derived,,GSAS-II native
+native,2::A0,0.024128716322185884,fixed or constrained/derived,,GSAS-II native
+native,2::A1,0.03547693571056482,fixed or constrained/derived,,GSAS-II native
+native,2::A2,0.012530818789513244,fixed or constrained/derived,,GSAS-II native
+native,2::A3,-3.5830346739411435e-18,fixed or constrained/derived,,GSAS-II native
+native,2::A4,-2.1294511674497977e-18,fixed or constrained/derived,,GSAS-II native
+native,2::A5,-2.5821033849616793e-18,fixed or constrained/derived,,GSAS-II native
+native,2::AI/A:0,I,fixed or constrained/derived,,GSAS-II native
+native,2::AI/A:1,I,fixed or constrained/derived,,GSAS-II native
+native,2::AI/A:2,I,fixed or constrained/derived,,GSAS-II native
+native,2::AI/A:3,I,fixed or constrained/derived,,GSAS-II native
+native,2::AUiso:0,0.01,fixed or constrained/derived,,GSAS-II native
+native,2::AUiso:1,0.01,fixed or constrained/derived,,GSAS-II native
+native,2::AUiso:2,0.01,fixed or constrained/derived,,GSAS-II native
+native,2::AUiso:3,0.01,fixed or constrained/derived,,GSAS-II native
+native,2::Afrac:0,1.0,fixed or constrained/derived,,GSAS-II native
+native,2::Afrac:1,1.0,fixed or constrained/derived,,GSAS-II native
+native,2::Afrac:2,1.0,fixed or constrained/derived,,GSAS-II native
+native,2::Afrac:3,1.0,fixed or constrained/derived,,GSAS-II native
+native,2::Amul:0,4,fixed or constrained/derived,,GSAS-II native
+native,2::Amul:1,4,fixed or constrained/derived,,GSAS-II native
+native,2::Amul:2,8,fixed or constrained/derived,,GSAS-II native
+native,2::Amul:3,4,fixed or constrained/derived,,GSAS-II native
+native,2::Atype:0,Ba,fixed or constrained/derived,,GSAS-II native
+native,2::Atype:1,C,fixed or constrained/derived,,GSAS-II native
+native,2::Atype:2,O,fixed or constrained/derived,,GSAS-II native
+native,2::Atype:3,O,fixed or constrained/derived,,GSAS-II native
+native,2::Ax:0,0.75397622,fixed or constrained/derived,,GSAS-II native
+native,2::Ax:1,0.91949677,fixed or constrained/derived,,GSAS-II native
+native,2::Ax:2,0.41968651,fixed or constrained/derived,,GSAS-II native
+native,2::Ax:3,0.58799359,fixed or constrained/derived,,GSAS-II native
+native,2::Ay:0,0.25,fixed or constrained/derived,,GSAS-II native
+native,2::Ay:1,0.25,fixed or constrained/derived,,GSAS-II native
+native,2::Ay:2,0.04079259,fixed or constrained/derived,,GSAS-II native
+native,2::Ay:3,0.75,fixed or constrained/derived,,GSAS-II native
+native,2::Az:0,0.58388727,fixed or constrained/derived,,GSAS-II native
+native,2::Az:1,0.24380641,fixed or constrained/derived,,GSAS-II native
+native,2::Az:2,0.18405205,fixed or constrained/derived,,GSAS-II native
+native,2::Az:3,0.59977621,fixed or constrained/derived,,GSAS-II native
+native,2::Vol,305.3304487080209,fixed or constrained/derived,,GSAS-II native
+native,2::dAx:0,0.0,fixed or constrained/derived,,GSAS-II native
+native,2::dAx:1,0.0,fixed or constrained/derived,,GSAS-II native
+native,2::dAx:2,0.0,fixed or constrained/derived,,GSAS-II native
+native,2::dAx:3,0.0,fixed or constrained/derived,,GSAS-II native
+native,2::dAy:0,0.0,fixed or constrained/derived,,GSAS-II native
+native,2::dAy:1,0.0,fixed or constrained/derived,,GSAS-II native
+native,2::dAy:2,0.0,fixed or constrained/derived,,GSAS-II native
+native,2::dAy:3,0.0,fixed or constrained/derived,,GSAS-II native
+native,2::dAz:0,0.0,fixed or constrained/derived,,GSAS-II native
+native,2::dAz:1,0.0,fixed or constrained/derived,,GSAS-II native
+native,2::dAz:2,0.0,fixed or constrained/derived,,GSAS-II native
+native,2::dAz:3,0.0,fixed or constrained/derived,,GSAS-II native
+native,2::isMag,False,fixed or constrained/derived,,GSAS-II native
+native,:0:Azimuth,0.0,fixed or constrained/derived,,GSAS-II native
+native,:0:BF mult,1.0,fixed or constrained/derived,,GSAS-II native
+native,:0:Back File,,fixed or constrained/derived,,GSAS-II native
+native,:0:Back;0,715.4686929959485,independent refined,0.7110758561326129,GSAS-II native
+native,:0:Back;1,-763.8607611957922,independent refined,1.3057406076072724,GSAS-II native
+native,:0:Back;10,19.990846686069343,independent refined,0.8578932672779882,GSAS-II native
+native,:0:Back;11,-18.553277379405305,independent refined,0.833328890431855,GSAS-II native
+native,:0:Back;12,9.69954042215235,independent refined,0.6809517902096502,GSAS-II native
+native,:0:Back;13,-2.5789529807128004,independent refined,0.6080328409396749,GSAS-II native
+native,:0:Back;2,478.77090275525467,independent refined,1.2260632744453912,GSAS-II native
+native,:0:Back;3,-245.05718300283593,independent refined,1.1834588322200834,GSAS-II native
+native,:0:Back;4,132.12109822665653,independent refined,1.120677549381588,GSAS-II native
+native,:0:Back;5,-67.6544953659017,independent refined,1.0983901744799334,GSAS-II native
+native,:0:Back;6,48.05581125881653,independent refined,1.0439334601769503,GSAS-II native
+native,:0:Back;7,-26.477485901138948,independent refined,1.02721890659221,GSAS-II native
+native,:0:Back;8,19.816173344670318,independent refined,0.9655287884835095,GSAS-II native
+native,:0:Back;9,-19.437559174186656,independent refined,0.9425506277426947,GSAS-II native
+native,:0:Bank,1.0,fixed or constrained/derived,,GSAS-II native
+native,:0:Chi,0.0,fixed or constrained/derived,,GSAS-II native
+native,:0:FreePrm1,0.0,fixed or constrained/derived,,GSAS-II native
+native,:0:FreePrm2,0.0,fixed or constrained/derived,,GSAS-II native
+native,:0:FreePrm3,0.0,fixed or constrained/derived,,GSAS-II native
+native,:0:Gonio. radius,200.0,fixed or constrained/derived,,GSAS-II native
+native,:0:I(L2)/I(L1),0.5,fixed or constrained/derived,,GSAS-II native
+native,:0:Lam1,1.540598,fixed or constrained/derived,,GSAS-II native
+native,:0:Lam2,1.544426,fixed or constrained/derived,,GSAS-II native
+native,:0:Omega,0.0,fixed or constrained/derived,,GSAS-II native
+native,:0:Phi,0.0,fixed or constrained/derived,,GSAS-II native
+native,:0:Polariz.,0.7,fixed or constrained/derived,,GSAS-II native
+native,:0:Pressure,0.1,fixed or constrained/derived,,GSAS-II native
+native,:0:SH/L,0.008535220729882685,fixed or constrained/derived,,GSAS-II native
+native,:0:Scale,1.0,fixed or constrained/derived,,GSAS-II native
+native,:0:Shift,0.0,fixed or constrained/derived,,GSAS-II native
+native,:0:SurfRoughA,0.0,fixed or constrained/derived,,GSAS-II native
+native,:0:SurfRoughB,0.0,fixed or constrained/derived,,GSAS-II native
+native,:0:Temperature,300.0,fixed or constrained/derived,,GSAS-II native
+native,:0:Transparency,0.0,fixed or constrained/derived,,GSAS-II native
+native,:0:Type,PXC,fixed or constrained/derived,,GSAS-II native
+native,:0:U,205.26589177248835,fixed or constrained/derived,,GSAS-II native
+native,:0:V,-7.701788894337915,fixed or constrained/derived,,GSAS-II native
+native,:0:W,217.78714889782276,fixed or constrained/derived,,GSAS-II native
+native,:0:X,3.890920254573898,fixed or constrained/derived,,GSAS-II native
+native,:0:Y,0.0,fixed or constrained/derived,,GSAS-II native
+native,:0:Z,0.0,fixed or constrained/derived,,GSAS-II native
+native,:0:Zero,0.17704849799273434,fixed or constrained/derived,,GSAS-II native
+native,:0:nDebye,0,fixed or constrained/derived,,GSAS-II native
+native,:0:nPeaks,0,fixed or constrained/derived,,GSAS-II native
+instrument,Type,PXC,False,,GSAS-II native
+instrument,Bank,1.0,False,,GSAS-II native
+instrument,Zero,0.17704849799273434,False,,GSAS-II native
+instrument,Polariz.,0.7,False,,GSAS-II native
+instrument,Azimuth,0.0,False,,GSAS-II native
+instrument,Lam1,1.540598,False,,GSAS-II native
+instrument,Lam2,1.544426,False,,GSAS-II native
+instrument,I(L2)/I(L1),0.5,False,,GSAS-II native
+instrument,U,205.26589177248835,False,,GSAS-II native
+instrument,V,-7.701788894337915,False,,GSAS-II native
+instrument,W,217.78714889782276,False,,GSAS-II native
+instrument,X,3.890920254573898,False,,GSAS-II native
+instrument,Y,0.0,False,,GSAS-II native
+instrument,Z,0.0,False,,GSAS-II native
+instrument,SH/L,0.008535220729882685,False,,GSAS-II native
+sample,InstrName,,setting,,GSAS-II native
+sample,ranId,7766226853621651613,setting,,GSAS-II native
+sample,Scale,1.0,False,,GSAS-II native
+sample,Type,Bragg-Brentano,setting,,GSAS-II native
+sample,Absorption,0.0,False,,GSAS-II native
+sample,DisplaceX,0.0,False,,GSAS-II native
+sample,DisplaceY,0.0,False,,GSAS-II native
+sample,Temperature,300.0,setting,,GSAS-II native
+sample,Pressure,0.1,setting,,GSAS-II native
+sample,Time,0.0,setting,,GSAS-II native
+sample,FreePrm1,0.0,setting,,GSAS-II native
+sample,FreePrm2,0.0,setting,,GSAS-II native
+sample,FreePrm3,0.0,setting,,GSAS-II native
+sample,Gonio. radius,200.0,setting,,GSAS-II native
+sample,Omega,0.0,setting,,GSAS-II native
+sample,Chi,0.0,setting,,GSAS-II native
+sample,Phi,0.0,setting,,GSAS-II native
+sample,Azimuth,0.0,setting,,GSAS-II native
+sample,Materials,"[{""Name"": ""vacuum"", ""VolFrac"": 1.0}, {""Name"": ""vacuum"", ""VolFrac"": 0.0}]",setting,,GSAS-II native
+sample,Thick,1.0,setting,,GSAS-II native
+sample,Contrast,"[0.0, 0.0]",setting,,GSAS-II native
+sample,Trans,1.0,setting,,GSAS-II native
+sample,SlitLen,0.0,setting,,GSAS-II native
+sample,Shift,0.0,False,,GSAS-II native
+sample,Transparency,0.0,False,,GSAS-II native
+sample,SurfRoughA,0.0,False,,GSAS-II native
+sample,SurfRoughB,0.0,False,,GSAS-II native
+background,coefficient_0,715.4686929959485,True,,GSAS-II native
+background,coefficient_1,-763.8607611957922,True,,GSAS-II native
+background,coefficient_2,478.77090275525467,True,,GSAS-II native
+background,coefficient_3,-245.05718300283593,True,,GSAS-II native
+background,coefficient_4,132.12109822665653,True,,GSAS-II native
+background,coefficient_5,-67.6544953659017,True,,GSAS-II native
+background,coefficient_6,48.05581125881653,True,,GSAS-II native
+background,coefficient_7,-26.477485901138948,True,,GSAS-II native
+background,coefficient_8,19.816173344670318,True,,GSAS-II native
+background,coefficient_9,-19.437559174186656,True,,GSAS-II native
+background,coefficient_10,19.990846686069343,True,,GSAS-II native
+background,coefficient_11,-18.553277379405305,True,,GSAS-II native
+background,coefficient_12,9.69954042215235,True,,GSAS-II native
+background,coefficient_13,-2.5789529807128004,True,,GSAS-II native
+Phase_1/cell,a,4.089759809076298,False,,angstrom
+Phase_1/cell,b,4.089759809076298,False,,angstrom
+Phase_1/cell,c,4.089759809076298,False,,angstrom
+Phase_1/cell,alpha,90.0,False,,degree
+Phase_1/cell,beta,90.0,False,,degree
+Phase_1/cell,gamma,90.0,False,,degree
+Phase_1/cell,volume,68.40587589449069,False,,angstrom^3
+Phase_1/Ag1,x,0.0,False,,fractional
+Phase_1/Ag1,y,0.0,False,,fractional
+Phase_1/Ag1,z,0.0,False,,fractional
+Phase_1/Ag1,occupancy,1.0,False,,fraction
+Phase_1/Ag1,ADP,0.01,False,,angstrom^2
+Phase_1/HAP,Histogram,PWDR normalized.xye,see native/flags,,GSAS-II native
+Phase_1/HAP,Show,False,see native/flags,,GSAS-II native
+Phase_1/HAP,Scale,"[3.860390769515353, true]",see native/flags,,GSAS-II native
+Phase_1/HAP,Type,PWDR,see native/flags,,GSAS-II native
+Phase_1/HAP,Pref.Ori.,"[""MD"", 1.0, false, [0, 0, 1], 0, {}, [], 0.1]",see native/flags,,GSAS-II native
+Phase_1/HAP,Size,"[""isotropic"", [1.0, 1.0, 1.0], [false, false, false], [0, 0, 1], [1.0, 1.0, 1.0, 0.0, 0.0, 0.0], [false, false, false, false, false, false]]",see native/flags,,GSAS-II native
+Phase_1/HAP,Mustrain,"[""isotropic"", [1000.0, 1000.0, 1.0], [false, false, false], [0, 0, 1], [0.01, 0.01], [false, false]]",see native/flags,,GSAS-II native
+Phase_1/HAP,HStrain,"[[0.0, 0.0], [false, false]]",see native/flags,,GSAS-II native
+Phase_1/HAP,Extinction,"[0.0, false]",see native/flags,,GSAS-II native
+Phase_1/HAP,Babinet,"{""BabA"": [0.0, false], ""BabU"": [0.0, false]}",see native/flags,,GSAS-II native
+Phase_1/HAP,hId,0,see native/flags,,GSAS-II native
+Phase_1/HAP,Use,True,see native/flags,,GSAS-II native
+Phase_1/HAP,LeBail,False,see native/flags,,GSAS-II native
+Phase_2/cell,a,4.737065938231455,False,,angstrom
+Phase_2/cell,b,4.737065938231455,False,,angstrom
+Phase_2/cell,c,4.737065938231455,False,,angstrom
+Phase_2/cell,alpha,90.0,False,,degree
+Phase_2/cell,beta,90.0,False,,degree
+Phase_2/cell,gamma,90.0,False,,degree
+Phase_2/cell,volume,106.2987824121451,False,,angstrom^3
+Phase_2/Ag1,x,0.0,False,,fractional
+Phase_2/Ag1,y,0.0,False,,fractional
+Phase_2/Ag1,z,0.5,False,,fractional
+Phase_2/Ag1,occupancy,1.0,False,,fraction
+Phase_2/Ag1,ADP,0.01,False,,angstrom^2
+Phase_2/O5,x,-0.25,False,,fractional
+Phase_2/O5,y,-0.25,False,,fractional
+Phase_2/O5,z,-0.25,False,,fractional
+Phase_2/O5,occupancy,1.0,False,,fraction
+Phase_2/O5,ADP,0.01,False,,angstrom^2
+Phase_2/HAP,Histogram,PWDR normalized.xye,see native/flags,,GSAS-II native
+Phase_2/HAP,Show,False,see native/flags,,GSAS-II native
+Phase_2/HAP,Scale,"[1.3396032137253704, true]",see native/flags,,GSAS-II native
+Phase_2/HAP,Type,PWDR,see native/flags,,GSAS-II native
+Phase_2/HAP,Pref.Ori.,"[""MD"", 1.0, false, [0, 0, 1], 0, {}, [], 0.1]",see native/flags,,GSAS-II native
+Phase_2/HAP,Size,"[""isotropic"", [1.0, 1.0, 1.0], [false, false, false], [0, 0, 1], [1.0, 1.0, 1.0, 0.0, 0.0, 0.0], [false, false, false, false, false, false]]",see native/flags,,GSAS-II native
+Phase_2/HAP,Mustrain,"[""isotropic"", [1000.0, 1000.0, 1.0], [false, false, false], [0, 0, 1], [0.01, 0.01], [false, false]]",see native/flags,,GSAS-II native
+Phase_2/HAP,HStrain,"[[0.0, 0.0], [false, false]]",see native/flags,,GSAS-II native
+Phase_2/HAP,Extinction,"[0.0, false]",see native/flags,,GSAS-II native
+Phase_2/HAP,Babinet,"{""BabA"": [0.0, false], ""BabU"": [0.0, false]}",see native/flags,,GSAS-II native
+Phase_2/HAP,hId,0,see native/flags,,GSAS-II native
+Phase_2/HAP,Use,True,see native/flags,,GSAS-II native
+Phase_2/HAP,LeBail,False,see native/flags,,GSAS-II native
+Phase_3/cell,a,6.437731970473119,False,,angstrom
+Phase_3/cell,b,5.309173885172038,False,,angstrom
+Phase_3/cell,c,8.93326619146466,False,,angstrom
+Phase_3/cell,alpha,90.0,False,,degree
+Phase_3/cell,beta,90.0,False,,degree
+Phase_3/cell,gamma,90.0,False,,degree
+Phase_3/cell,volume,305.3304487080209,False,,angstrom^3
+Phase_3/Ba1,x,0.75397622,False,,fractional
+Phase_3/Ba1,y,0.25,False,,fractional
+Phase_3/Ba1,z,0.58388727,False,,fractional
+Phase_3/Ba1,occupancy,1.0,False,,fraction
+Phase_3/Ba1,ADP,0.01,False,,angstrom^2
+Phase_3/C5,x,0.91949677,False,,fractional
+Phase_3/C5,y,0.25,False,,fractional
+Phase_3/C5,z,0.24380641,False,,fractional
+Phase_3/C5,occupancy,1.0,False,,fraction
+Phase_3/C5,ADP,0.01,False,,angstrom^2
+Phase_3/O9,x,0.41968651,False,,fractional
+Phase_3/O9,y,0.04079259,False,,fractional
+Phase_3/O9,z,0.18405205,False,,fractional
+Phase_3/O9,occupancy,1.0,False,,fraction
+Phase_3/O9,ADP,0.01,False,,angstrom^2
+Phase_3/O13,x,0.58799359,False,,fractional
+Phase_3/O13,y,0.75,False,,fractional
+Phase_3/O13,z,0.59977621,False,,fractional
+Phase_3/O13,occupancy,1.0,False,,fraction
+Phase_3/O13,ADP,0.01,False,,angstrom^2
+Phase_3/HAP,Histogram,PWDR normalized.xye,see native/flags,,GSAS-II native
+Phase_3/HAP,Show,False,see native/flags,,GSAS-II native
+Phase_3/HAP,Scale,"[8.888558203499398, true]",see native/flags,,GSAS-II native
+Phase_3/HAP,Type,PWDR,see native/flags,,GSAS-II native
+Phase_3/HAP,Pref.Ori.,"[""MD"", 1.0, false, [0, 0, 1], 0, {}, [], 0.1]",see native/flags,,GSAS-II native
+Phase_3/HAP,Size,"[""isotropic"", [1.0, 1.0, 1.0], [false, false, false], [0, 0, 1], [1.0, 1.0, 1.0, 0.0, 0.0, 0.0], [false, false, false, false, false, false]]",see native/flags,,GSAS-II native
+Phase_3/HAP,Mustrain,"[""isotropic"", [1000.0, 1000.0, 1.0], [false, false, false], [0, 0, 1], [0.01, 0.01, 0.01, 0.01, 0.01, 0.01], [false, false, false, false, false, false]]",see native/flags,,GSAS-II native
+Phase_3/HAP,HStrain,"[[0.0, 0.0, 0.0], [false, false, false]]",see native/flags,,GSAS-II native
+Phase_3/HAP,Extinction,"[0.0, false]",see native/flags,,GSAS-II native
+Phase_3/HAP,Babinet,"{""BabA"": [0.0, false], ""BabU"": [0.0, false]}",see native/flags,,GSAS-II native
+Phase_3/HAP,hId,0,see native/flags,,GSAS-II native
+Phase_3/HAP,Use,True,see native/flags,,GSAS-II native
+Phase_3/HAP,LeBail,False,see native/flags,,GSAS-II native

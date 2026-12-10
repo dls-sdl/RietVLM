@@ -1,0 +1,1926 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RietVLM 精修报告</title>
+<style>
+body {font:16px/1.6 "Segoe UI","Microsoft YaHei",sans-serif; margin:0; color:#19253a; background:#fff}
+header {border-bottom:1px solid #dce3ed}
+header div,main {max-width:1080px; margin:auto; padding:20px clamp(16px,4vw,42px)}
+header div {display:flex; align-items:center; justify-content:space-between; gap:12px; flex-wrap:wrap}
+header strong {font-size:22px}
+nav {display:flex; gap:16px; flex-wrap:wrap}
+a {color:#2458be}
+h1 {font-size:30px; margin:4px 0 14px}
+h2 {font-size:20px; margin:0 0 10px}
+section,details {margin:0 0 18px; border:1px solid #dce3ed; border-radius:8px; padding:16px 20px}
+section p {margin:5px 0}
+.rwp {color:#2458be; font-size:26px; font-weight:bold; margin-right:14px}
+.caption {color:#4b5d73}
+.scroll {overflow:auto}
+table {width:100%; border-collapse:collapse; font-size:14px}
+td,th {text-align:left; border-bottom:1px solid #dce3ed; padding:8px; overflow-wrap:anywhere}
+th {background:#f5f7fa}
+summary {cursor:pointer; font-weight:600}
+pre {white-space:pre-wrap; overflow-wrap:anywhere; background:#f5f7fa; padding:14px; font-size:13px}
+img {max-width:100%; height:auto; display:block}
+</style>
+<header><div><strong>RietVLM</strong><nav>
+<a href="#structure">结构精修结果</a><a href="#fit">拟合与差谱</a><a href="#files">补充材料</a><a href="#parameters">完整参数</a>
+</nav></div></header>
+<main><h1>单谱精修报告</h1><p class="caption">PG_0104 · Ag / Ag₂O / BaCO₃</p>
+<section aria-label="结果摘要">
+<p><span class="rwp">Rwp 5.6412%</span>　高级结构精修 · 3 相</p>
+<p>基础精修收敛 · 物理检查 通过 · 最终审图 未完成（配置缺失或接口异常）</p>
+<p class="caption">计算完成，保留模型待复核。</p>
+<p class="caption">已回退 1 次 · Lorentzian X/Y：参数触及 GSAS-II 边界并被冻结</p><p class="caption">原子坐标保持初值：视觉接口或响应校验失败：JSONDecodeError 本次运行已暂停后续联网审查。</p><p class="caption">共享 Uiso保持初值：原子坐标组尚未通过数值、物理与视觉复审</p>
+</section>
+<section id="composition"><h2>输入晶相归一化质量分数（待复核）</h2><div class="scroll"><table><thead><tr><th>物相</th><th>CIF 文件</th><th>质量分数</th><th>模型内标准不确定度</th></tr></thead><tbody><tr><td>Phase_1</td><td>Ag_mp-124</td><td>17.9050 wt.%</td><td>0.1102 个百分点</td></tr><tr><td>Phase_2</td><td>Ag2O_mp-353</td><td>6.6740 wt.%</td><td>0.0972 个百分点</td></tr><tr><td>Phase_3</td><td>BaCO3_mp-5504</td><td>75.4210 wt.%</td><td>0.1245 个百分点</td></tr></tbody></table></div></section><section id="fit"><h2>拟合与差谱</h2><img src="fit.png" alt="观测、计算、差值曲线和逐相布拉格反射位置"></section><section id="structure"><h2>结构精修结果</h2><p>最终独立精修参数数目：17（整张衍射谱，含各相与谱形参数）。</p><p class="caption">括号内为末位数字的 e.s.d.。[—] 表示当前模型未提供可报告的 e.s.d.。† 表示同一保留值对应的早期协方差，或只传播了可用的协方差分量。逐项来源见 structure_results.json。</p><h3>Phase_1 · Ag_mp-124</h3><p><a href="refined_phases/Phase_1.cif">该相精修 CIF</a></p><p class="caption">按 GSAS-II 默认邻键半径筛选，每个位点最多列出 8 个最近邻。</p><h4>晶体学基本信息</h4><div class="scroll"><table><thead><tr><th>化学式</th><th>Z</th><th>空间群</th><th>计量来源</th></tr></thead><tbody><tr><td>Ag</td><td>4</td><td>F m -3 m</td><td>输入 CIF，经单胞计量核验</td></tr></tbody></table></div><h4>晶胞参数</h4><div class="scroll"><table><thead><tr><th>参数</th><th>值（e.s.d.）</th><th>单位</th></tr></thead><tbody><tr><td>a</td><td>4.08976(19) †</td><td>Å</td></tr><tr><td>b</td><td>4.08976(19) †</td><td>Å</td></tr><tr><td>c</td><td>4.08976(19) †</td><td>Å</td></tr><tr><td>alpha</td><td>90 [—]</td><td>°</td></tr><tr><td>beta</td><td>90 [—]</td><td>°</td></tr><tr><td>gamma</td><td>90 [—]</td><td>°</td></tr><tr><td>volume</td><td>68.406(10) †</td><td>Å³</td></tr></tbody></table></div><h4>原子参数</h4><div class="scroll"><table><thead><tr><th>原子</th><th>元素</th><th>Wyckoff</th><th>位点对称性</th><th>x</th><th>y</th><th>z</th><th>占位率</th><th>U 类型</th><th>U (Å²)</th></tr></thead><tbody><tr><td>Ag1</td><td>Ag</td><td>4a</td><td>m3m</td><td>0 [—]</td><td>0 [—]</td><td>0 [—]</td><td>1 [—]</td><td>Uiso</td><td>0.01 [—]</td></tr></tbody></table></div><h3>Phase_2 · Ag2O_mp-353</h3><p><a href="refined_phases/Phase_2.cif">该相精修 CIF</a></p><p class="caption">按 GSAS-II 默认邻键半径筛选，每个位点最多列出 8 个最近邻。</p><h4>晶体学基本信息</h4><div class="scroll"><table><thead><tr><th>化学式</th><th>Z</th><th>空间群</th><th>计量来源</th></tr></thead><tbody><tr><td>Ag2 O</td><td>2</td><td>P n -3 m</td><td>输入 CIF，经单胞计量核验</td></tr></tbody></table></div><h4>晶胞参数</h4><div class="scroll"><table><thead><tr><th>参数</th><th>值（e.s.d.）</th><th>单位</th></tr></thead><tbody><tr><td>a</td><td>4.7371(6) †</td><td>Å</td></tr><tr><td>b</td><td>4.7371(6) †</td><td>Å</td></tr><tr><td>c</td><td>4.7371(6) †</td><td>Å</td></tr><tr><td>alpha</td><td>90 [—]</td><td>°</td></tr><tr><td>beta</td><td>90 [—]</td><td>°</td></tr><tr><td>gamma</td><td>90 [—]</td><td>°</td></tr><tr><td>volume</td><td>106.30(4) †</td><td>Å³</td></tr></tbody></table></div><h4>原子参数</h4><div class="scroll"><table><thead><tr><th>原子</th><th>元素</th><th>Wyckoff</th><th>位点对称性</th><th>x</th><th>y</th><th>z</th><th>占位率</th><th>U 类型</th><th>U (Å²)</th></tr></thead><tbody><tr><td>Ag1</td><td>Ag</td><td>4b</td><td>-3m(--+)</td><td>0 [—]</td><td>0 [—]</td><td>0.5 [—]</td><td>1 [—]</td><td>Uiso</td><td>0.01 [—]</td></tr><tr><td>O5</td><td>O</td><td>2a</td><td>-43m</td><td>-0.25 [—]</td><td>-0.25 [—]</td><td>-0.25 [—]</td><td>1 [—]</td><td>Uiso</td><td>0.01 [—]</td></tr></tbody></table></div><h4>键长</h4><div class="scroll"><table><thead><tr><th>原子对</th><th>邻位对称码</th><th>距离 (Å)</th></tr></thead><tbody><tr><td>Ag1–O5</td><td>1_556</td><td>2.05121(25) †</td></tr><tr><td>Ag1–O5</td><td>4_555</td><td>2.05121(25) †</td></tr><tr><td>O5–Ag1</td><td>1_554</td><td>2.05121(25) †</td></tr><tr><td>O5–Ag1</td><td>2_455</td><td>2.05121(25) †</td></tr><tr><td>O5–Ag1</td><td>3_545</td><td>2.05121(25) †</td></tr><tr><td>O5–Ag1</td><td>4_445</td><td>2.05121(25) †</td></tr></tbody></table></div><h4>键角</h4><div class="scroll"><table><thead><tr><th>原子三元组</th><th>邻位对称码</th><th>角度 (°)</th></tr></thead><tbody><tr><td>O5–Ag1–O5</td><td>4_555, 1_556</td><td>180 [—]</td></tr><tr><td>Ag1–O5–Ag1</td><td>2_455, 1_554</td><td>109.47122 [—]</td></tr><tr><td>Ag1–O5–Ag1</td><td>3_545, 1_554</td><td>109.47122 [—]</td></tr><tr><td>Ag1–O5–Ag1</td><td>3_545, 2_455</td><td>109.47122 [—]</td></tr><tr><td>Ag1–O5–Ag1</td><td>4_445, 1_554</td><td>109.47122 [—]</td></tr><tr><td>Ag1–O5–Ag1</td><td>4_445, 2_455</td><td>109.47122 [—]</td></tr><tr><td>Ag1–O5–Ag1</td><td>4_445, 3_545</td><td>109.47122 [—]</td></tr></tbody></table></div><h3>Phase_3 · BaCO3_mp-5504</h3><p><a href="refined_phases/Phase_3.cif">该相精修 CIF</a></p><p class="caption">按 GSAS-II 默认邻键半径筛选，每个位点最多列出 8 个最近邻。</p><h4>晶体学基本信息</h4><div class="scroll"><table><thead><tr><th>化学式</th><th>Z</th><th>空间群</th><th>计量来源</th></tr></thead><tbody><tr><td>Ba C O3</td><td>4</td><td>P n m a</td><td>输入 CIF，经单胞计量核验</td></tr></tbody></table></div><h4>晶胞参数</h4><div class="scroll"><table><thead><tr><th>参数</th><th>值（e.s.d.）</th><th>单位</th></tr></thead><tbody><tr><td>a</td><td>6.4377(4) †</td><td>Å</td></tr><tr><td>b</td><td>5.3092(3) †</td><td>Å</td></tr><tr><td>c</td><td>8.9333(6) †</td><td>Å</td></tr><tr><td>alpha</td><td>90 [—]</td><td>°</td></tr><tr><td>beta</td><td>90 [—]</td><td>°</td></tr><tr><td>gamma</td><td>90 [—]</td><td>°</td></tr><tr><td>volume</td><td>305.330(23) †</td><td>Å³</td></tr></tbody></table></div><h4>原子参数</h4><div class="scroll"><table><thead><tr><th>原子</th><th>元素</th><th>Wyckoff</th><th>位点对称性</th><th>x</th><th>y</th><th>z</th><th>占位率</th><th>U 类型</th><th>U (Å²)</th></tr></thead><tbody><tr><td>Ba1</td><td>Ba</td><td>4c</td><td>m(y)</td><td>0.75397622 [—]</td><td>0.25 [—]</td><td>0.58388727 [—]</td><td>1 [—]</td><td>Uiso</td><td>0.01 [—]</td></tr><tr><td>C5</td><td>C</td><td>4c</td><td>m(y)</td><td>0.91949677 [—]</td><td>0.25 [—]</td><td>0.24380641 [—]</td><td>1 [—]</td><td>Uiso</td><td>0.01 [—]</td></tr><tr><td>O9</td><td>O</td><td>8d</td><td>1</td><td>0.41968651 [—]</td><td>0.04079259 [—]</td><td>0.18405205 [—]</td><td>1 [—]</td><td>Uiso</td><td>0.01 [—]</td></tr><tr><td>O13</td><td>O</td><td>4c</td><td>m(y)</td><td>0.58799359 [—]</td><td>0.75 [—]</td><td>0.59977621 [—]</td><td>1 [—]</td><td>Uiso</td><td>0.01 [—]</td></tr></tbody></table></div><h4>键长</h4><div class="scroll"><table><thead><tr><th>原子对</th><th>邻位对称码</th><th>距离 (Å)</th></tr></thead><tbody><tr><td>Ba1–O9</td><td>2_655</td><td>2.75642(9) †</td></tr><tr><td>Ba1–O9</td><td>4_655</td><td>2.75642(9) †</td></tr><tr><td>Ba1–O9</td><td>5_656</td><td>2.81621(9) †</td></tr><tr><td>Ba1–O9</td><td>6_555</td><td>2.84622(12) †</td></tr><tr><td>Ba1–O9</td><td>7_656</td><td>2.81621(9) †</td></tr><tr><td>Ba1–O9</td><td>8_555</td><td>2.84622(12) †</td></tr><tr><td>Ba1–O13</td><td>1_545</td><td>2.86510(14) †</td></tr><tr><td>Ba1–O13</td><td>5_666</td><td>2.74565(11) †</td></tr><tr><td>C5–O9</td><td>6_555</td><td>1.28414(6) †</td></tr><tr><td>C5–O9</td><td>8_555</td><td>1.28414(6) †</td></tr><tr><td>C5–O13</td><td>2_644</td><td>1.28756(8) †</td></tr><tr><td>O9–Ba1</td><td>2_644</td><td>2.75642(9) †</td></tr><tr><td>O9–Ba1</td><td>5_656</td><td>2.81621(9) †</td></tr><tr><td>O9–Ba1</td><td>6_455</td><td>2.84622(12) †</td></tr><tr><td>O9–C5</td><td>6_455</td><td>1.28414(6) †</td></tr><tr><td>O13–Ba1</td><td>1_555</td><td>2.86510(14) †</td></tr><tr><td>O13–Ba1</td><td>1_565</td><td>2.86510(14) †</td></tr><tr><td>O13–Ba1</td><td>5_666</td><td>2.74565(11) †</td></tr><tr><td>O13–C5</td><td>2_655</td><td>1.28756(8) †</td></tr></tbody></table></div><h4>键角</h4><div class="scroll"><table><thead><tr><th>原子三元组</th><th>邻位对称码</th><th>角度 (°)</th></tr></thead><tbody><tr><td>O9–Ba1–O9</td><td>4_655, 2_655</td><td>68.125(5) †</td></tr><tr><td>O9–Ba1–O9</td><td>5_656, 2_655</td><td>111.756(4) †</td></tr><tr><td>O9–Ba1–O9</td><td>5_656, 4_655</td><td>75.910(4) †</td></tr><tr><td>O9–Ba1–O9</td><td>6_555, 2_655</td><td>76.629(4) †</td></tr><tr><td>O9–Ba1–O9</td><td>6_555, 4_655</td><td>101.882(4) †</td></tr><tr><td>O9–Ba1–O9</td><td>6_555, 5_656</td><td>169.0463(4) †</td></tr><tr><td>O9–Ba1–O9</td><td>7_656, 2_655</td><td>75.910(4) †</td></tr><tr><td>O9–Ba1–O9</td><td>7_656, 4_655</td><td>111.756(4) †</td></tr><tr><td>O9–Ba1–O9</td><td>7_656, 5_656</td><td>66.488(5) †</td></tr><tr><td>O9–Ba1–O9</td><td>7_656, 6_555</td><td>123.636(4) †</td></tr><tr><td>O9–Ba1–O9</td><td>8_555, 2_655</td><td>101.882(4) †</td></tr><tr><td>O9–Ba1–O9</td><td>8_555, 4_655</td><td>76.629(4) †</td></tr><tr><td>O9–Ba1–O9</td><td>8_555, 5_656</td><td>123.636(4) †</td></tr><tr><td>O9–Ba1–O9</td><td>8_555, 6_555</td><td>45.939(4) †</td></tr><tr><td>O9–Ba1–O9</td><td>8_555, 7_656</td><td>169.0463(4) †</td></tr><tr><td>O13–Ba1–O9</td><td>1_545, 2_655</td><td>141.9172(10) †</td></tr><tr><td>O13–Ba1–O9</td><td>1_545, 4_655</td><td>75.477(4) †</td></tr><tr><td>O13–Ba1–O9</td><td>1_545, 5_656</td><td>46.1752(21) †</td></tr><tr><td>O13–Ba1–O9</td><td>1_545, 6_555</td><td>122.8896(18) †</td></tr><tr><td>O13–Ba1–O9</td><td>1_545, 7_656</td><td>108.869(3) †</td></tr><tr><td>O13–Ba1–O9</td><td>1_545, 8_555</td><td>79.6232(26) †</td></tr><tr><td>O13–Ba1–O9</td><td>5_666, 2_655</td><td>143.6208(23) †</td></tr><tr><td>O13–Ba1–O9</td><td>5_666, 4_655</td><td>143.6208(23) †</td></tr><tr><td>O13–Ba1–O9</td><td>5_666, 5_656</td><td>96.983(4) †</td></tr><tr><td>O13–Ba1–O9</td><td>5_666, 6_555</td><td>78.346(5) †</td></tr><tr><td>O13–Ba1–O9</td><td>5_666, 7_656</td><td>96.983(4) †</td></tr><tr><td>O13–Ba1–O9</td><td>5_666, 8_555</td><td>78.346(5) †</td></tr><tr><td>O13–Ba1–O13</td><td>5_666, 1_545</td><td>74.3692(20) †</td></tr><tr><td>O9–C5–O9</td><td>8_555, 6_555</td><td>119.754(5) †</td></tr><tr><td>O13–C5–O9</td><td>2_644, 6_555</td><td>120.1021(24) †</td></tr><tr><td>O13–C5–O9</td><td>2_644, 8_555</td><td>120.1021(24) †</td></tr><tr><td>Ba1–O9–Ba1</td><td>5_656, 2_644</td><td>103.561(4) †</td></tr><tr><td>Ba1–O9–Ba1</td><td>6_455, 2_644</td><td>103.371(4) †</td></tr><tr><td>Ba1–O9–Ba1</td><td>6_455, 5_656</td><td>133.172(4) †</td></tr><tr><td>C5–O9–Ba1</td><td>6_455, 2_644</td><td>130.3983(25) †</td></tr><tr><td>C5–O9–Ba1</td><td>6_455, 5_656</td><td>95.991(5) †</td></tr><tr><td>C5–O9–Ba1</td><td>6_455, 6_455</td><td>94.827(4) †</td></tr><tr><td>Ba1–O13–Ba1</td><td>1_565, 1_555</td><td>135.799(4) †</td></tr><tr><td>Ba1–O13–Ba1</td><td>5_666, 1_555</td><td>105.6308(20) †</td></tr><tr><td>Ba1–O13–Ba1</td><td>5_666, 1_565</td><td>105.6308(20) †</td></tr><tr><td>C5–O13–Ba1</td><td>2_655, 1_555</td><td>93.63924(26) †</td></tr><tr><td>C5–O13–Ba1</td><td>2_655, 1_565</td><td>93.63924(26) †</td></tr><tr><td>C5–O13–Ba1</td><td>2_655, 5_666</td><td>124.5497(30) †</td></tr></tbody></table></div></section><section id="files"><h2>图形与补充材料</h2><p><a href="refinement.cif">结构与粉末衍射 CIF</a></p><p><a href="observed.csv">原始 2θ 与观测强度</a></p><p><a href="fitted.csv">拟合 2θ 与计算强度</a></p><p><a href="curves.csv">完整曲线 CSV</a></p><p><a href="reflections.csv">布拉格反射表</a></p><p><a href="structure_results.json">结构结果及 e.s.d. 来源</a></p><p><a href="final_parameters.csv">完整参数 CSV</a></p></section><details><summary>运行详情与标称比例对照</summary><pre># RietVLM 单谱精修报告
+
+运行软件：RietVLM 1.0。精修模式：高级结构精修。输入物相数：3。
+
+状态：needs_review。计算完成，保留模型待复核。
+
+数值状态：基础精修收敛。物理检查：通过。最终审图：未完成（配置缺失或接口异常）。
+已回退 1 次 · Lorentzian X/Y：参数触及 GSAS-II 边界并被冻结
+原子坐标保持初值：视觉接口或响应校验失败：JSONDecodeError 本次运行已暂停后续联网审查。
+共享 Uiso保持初值：原子坐标组尚未通过数值、物理与视觉复审
+
+最终保留模型 Rwp：5.641207219944325 %。
+
+输入晶相归一化质量分数（待复核）
+- Ag_mp-124：17.9050 wt.%，模型内标准不确定度 0.1102 个百分点
+- Ag2O_mp-353：6.6740 wt.%，模型内标准不确定度 0.0972 个百分点
+- BaCO3_mp-5504：75.4210 wt.%，模型内标准不确定度 0.1245 个百分点
+
+
+
+GSAS-II 原生精修统计量（chisq为加权残差平方和，GOF为引擎给出的拟合优度）：
+{
+  &quot;lamMax&quot;: 0,
+  &quot;lastShifts&quot;: {
+    &quot;1:0:Scale&quot;: -4.6175793207264304e-18,
+    &quot;2:0:Scale&quot;: 9.186662464054276e-17,
+    &quot;0:0:Scale&quot;: -2.0060278963269247e-17,
+    &quot;:0:Back;4&quot;: -1.227161366811132e-14,
+    &quot;:0:Back;0&quot;: -4.8852145014198474e-14,
+    &quot;:0:Back;1&quot;: -4.10912153357128e-14,
+    &quot;:0:Back;6&quot;: 6.017229912067901e-15,
+    &quot;:0:Back;5&quot;: 6.579590615924131e-15,
+    &quot;:0:Back;10&quot;: -8.91162640278899e-16,
+    &quot;:0:Back;7&quot;: 7.998445209984649e-16,
+    &quot;:0:Back;9&quot;: 4.144523127056465e-15,
+    &quot;:0:Back;2&quot;: -9.082209188298682e-15,
+    &quot;:0:Back;3&quot;: -8.597147743335159e-15,
+    &quot;:0:Back;13&quot;: 1.3244129885806182e-15,
+    &quot;:0:Back;8&quot;: -2.3721444587658373e-15,
+    &quot;:0:Back;12&quot;: 3.3571789229619404e-15,
+    &quot;:0:Back;11&quot;: -1.25811400400862e-15
+  },
+  &quot;SVD0&quot;: 0,
+  &quot;converged&quot;: true,
+  &quot;DelChi2&quot;: 0.0,
+  &quot;chisq&quot;: 16823.40195240779,
+  &quot;Nobs&quot;: 8301,
+  &quot;Nvars&quot;: 17,
+  &quot;RestraintSum&quot;: 0,
+  &quot;Restraints&quot;: {
+    &quot;SH-Pref.Ori.&quot;: 0.0,
+    &quot;PWLref&quot;: 0.0
+  },
+  &quot;nRestraints&quot;: {
+    &quot;SH-Pref.Ori.&quot;: 0,
+    &quot;PWLref&quot;: 0
+  },
+  &quot;RestraintTerms&quot;: 0,
+  &quot;Rwp&quot;: 5.641207219944325,
+  &quot;GOF&quot;: 1.4250721919758325,
+  &quot;Max shft/sig&quot;: 6.806398710887768e-15,
+  &quot;GOF0&quot;: 1.4250721919758325
+}
+
+标称质量比验证（仅比较，不参与优化；偏差单位为百分点）：
+未提供标称比例；只输出精修值。
+
+输入与配置：
+```json
+{
+  &quot;software_name&quot;: &quot;RietVLM&quot;,
+  &quot;software_version&quot;: &quot;1.0&quot;,
+  &quot;automatic&quot;: true,
+  &quot;nominal_mass_fractions&quot;: null,
+  &quot;cycles&quot;: 20,
+  &quot;repeats&quot;: 8,
+  &quot;model&quot;: &quot;deepseek-flash&quot;,
+  &quot;vlm_endpoint&quot;: &quot;（发布示例省略服务地址）&quot;,
+  &quot;workflow&quot;: &quot;single_anchor_auto_v3&quot;,
+  &quot;refinement_mode&quot;: &quot;advanced&quot;,
+  &quot;final_visual_review&quot;: true,
+  &quot;vlm_enhanced_review&quot;: true,
+  &quot;instrument_profile&quot;: {
+    &quot;kind&quot;: &quot;automatic&quot;
+  },
+  &quot;tolerant_mode&quot;: true,
+  &quot;residual_repair&quot;: true,
+  &quot;repair_passes&quot;: 1,
+  &quot;try_lorentzian&quot;: true,
+  &quot;allow_coordinates&quot;: true,
+  &quot;allow_thermal&quot;: true,
+  &quot;inputs&quot;: {
+    &quot;input.xrdml&quot;: &quot;../inputs/PG_0104.xrdml&quot;,
+    &quot;phase1.cif&quot;: &quot;../inputs/Ag_mp-124.cif&quot;,
+    &quot;phase2.cif&quot;: &quot;../inputs/Ag2O_mp-353.cif&quot;,
+    &quot;phase3.cif&quot;: &quot;../inputs/BaCO3_mp-5504.cif&quot;
+  },
+  &quot;scan_number&quot;: null,
+  &quot;phase_mapping&quot;: {
+    &quot;Phase_1&quot;: &quot;Ag_mp-124&quot;,
+    &quot;Phase_2&quot;: &quot;Ag2O_mp-353&quot;,
+    &quot;Phase_3&quot;: &quot;BaCO3_mp-5504&quot;
+  }
+}
+```
+
+输入权重与初始化诊断：
+```json
+{
+  &quot;input&quot;: {
+    &quot;format&quot;: &quot;XRDML&quot;,
+    &quot;scan_number&quot;: 1,
+    &quot;scan_count&quot;: 1,
+    &quot;points&quot;: 8301,
+    &quot;intensity_unit&quot;: &quot;counts&quot;,
+    &quot;nonuniform_steps&quot;: false,
+    &quot;reversed_scan&quot;: false,
+    &quot;weighting&quot;: &quot;assumed counting weights 1/max(I,1)&quot;,
+    &quot;warning&quot;: &quot;&quot;,
+    &quot;instrument_source&quot;: &quot;XRDML 波长 + 默认峰形&quot;,
+    &quot;instrument_profile&quot;: {
+      &quot;bank&quot;: 1,
+      &quot;wavelengths&quot;: {
+        &quot;Lam1&quot;: 1.540598,
+        &quot;Lam2&quot;: 1.544426,
+        &quot;I(L2)/I(L1)&quot;: 0.5
+      },
+      &quot;sha256&quot;: &quot;f5746c8f1930c9fbf538c8a57c644a238193241a918dfca4dbf9aab6c1d2c5cb&quot;,
+      &quot;run_file&quot;: &quot;default.instprm&quot;,
+      &quot;warning&quot;: &quot;&quot;
+    }
+  },
+  &quot;initialization&quot;: {
+    &quot;method&quot;: &quot;conservative common initial scale; native forward calculation only after operator raw approval&quot;,
+    &quot;common_scale_seed&quot;: 0.9990419142600816,
+    &quot;external_optimizer_used&quot;: false,
+    &quot;note&quot;: &quot;Auto mode uses native background fixed-point fitting before zero/scale refinement.&quot;
+  },
+  &quot;background_restarts&quot;: [],
+  &quot;background_shape&quot;: &quot;nonflat&quot;,
+  &quot;background_degree&quot;: 13,
+  &quot;background_classification_source&quot;: &quot;vlm&quot;,
+  &quot;degraded_groups&quot;: [
+    &quot;lorentzian&quot;
+  ]
+}
+```
+
+## 参数与输出
+
+最终参数表共 339 条（含原生参数及便于阅读的重复汇总）。以 accepted.gpx 为准，不导出被回退候选作为最终结果。
+final_parameters.csv 可由 Excel 打开；final_parameters.json 包含完整原生参数表，以及晶胞、原子、相-直方图、仪器、样品、背景、Controls 和 Constraints 的参数树。
+独立精修变量提供 GSAS-II 标准不确定度；空值表示接口未提供，不是零。原生非独立变量可能为固定、约束关联或派生量。
+
+占位率保持固定。当前工作流：single_anchor_auto_v3。
+单谱顺序：原始谱筛查→背景→零点→比例因子→晶胞→Gaussian U/V/W→按需Lorentzian X/Y→局部残差诊断及受控修正→确认模型可靠后才允许坐标/共享Uiso。默认每次20个内部循环，同组连续两次Rwp相对变化&lt;1%且物理检查通过，才可保留候选。自动模式无需逐步人工确认；每组最多两轮，失败恢复检查点，基础组失败停止，其他组可保守跳过。人工模式保留逐组确认。背景按原始图平整度选择6–12阶或13–20阶（系数个数=阶数+1），初始取下限，回退重试升2阶至上限；具体选择及各轮记录见决策日志。序列阶段三、四未实现；单谱不评价序列演化平滑性。
+
+参数来源文件：accepted.gpx。若为imported.gpx，表中仅为导入初值，不是精修成功结果。
+
+残差诊断与受控修正（局部诊断数值仅来自引擎，不发送给VLM）：
+```json
+{
+  &quot;status&quot;: &quot;finished&quot;,
+  &quot;baseline_rwp&quot;: 5.665738700353735,
+  &quot;trials&quot;: [
+    {
+      &quot;pass&quot;: 1,
+      &quot;kind&quot;: &quot;width&quot;,
+      &quot;before_rwp&quot;: 5.665738700353735,
+      &quot;accepted&quot;: false,
+      &quot;history&quot;: [
+        {
+          &quot;iteration&quot;: 1,
+          &quot;rwp&quot;: 5.6384884950763325,
+          &quot;relative_change&quot;: null,
+          &quot;errors&quot;: [
+            &quot;参数触及 GSAS-II 边界并被冻结&quot;
+          ]
+        }
+      ],
+      &quot;after_rwp&quot;: 5.6384884950763325,
+      &quot;errors&quot;: [
+        &quot;参数触及 GSAS-II 边界并被冻结&quot;
+      ],
+      &quot;evidence&quot;: [
+        {
+          &quot;id&quot;: &quot;repair_width_96be181408&quot;,
+          &quot;operator_path&quot;: &quot;evidence\\repair_width_96be181408_operator.png&quot;,
+          &quot;vlm_path&quot;: &quot;evidence\\repair_width_96be181408_vlm.png&quot;,
+          &quot;sha256&quot;: &quot;c270bbbbf94ae0867dc324a06248f62ebbe3593322e204b62b21ccdb2c9f047a&quot;,
+          &quot;operator_sha256&quot;: &quot;04293f23e171032f77dffe4669b4a08fa2b9077ff3b3f588975b389ac5969cb2&quot;,
+          &quot;kind&quot;: &quot;fit_and_difference&quot;
+        }
+      ]
+    },
+    {
+      &quot;pass&quot;: 1,
+      &quot;kind&quot;: &quot;asymmetry&quot;,
+      &quot;before_rwp&quot;: 5.665738700353735,
+      &quot;accepted&quot;: true,
+      &quot;history&quot;: [
+        {
+          &quot;iteration&quot;: 1,
+          &quot;rwp&quot;: 5.675075234355902,
+          &quot;relative_change&quot;: null,
+          &quot;errors&quot;: []
+        },
+        {
+          &quot;iteration&quot;: 2,
+          &quot;rwp&quot;: 5.664854131268672,
+          &quot;relative_change&quot;: 0.0018010515570530496,
+          &quot;errors&quot;: []
+        },
+        {
+          &quot;iteration&quot;: 3,
+          &quot;rwp&quot;: 5.664849390403096,
+          &quot;relative_change&quot;: 8.368910243230236e-07,
+          &quot;errors&quot;: []
+        }
+      ],
+      &quot;after_rwp&quot;: 5.664849390403096,
+      &quot;errors&quot;: [],
+      &quot;evidence&quot;: [
+        {
+          &quot;id&quot;: &quot;repair_asymmetry_f1753b1cd2&quot;,
+          &quot;operator_path&quot;: &quot;evidence\\repair_asymmetry_f1753b1cd2_operator.png&quot;,
+          &quot;vlm_path&quot;: &quot;evidence\\repair_asymmetry_f1753b1cd2_vlm.png&quot;,
+          &quot;sha256&quot;: &quot;e336dc8528fbf03b7426287adc1368464d257d0ce29c83ba97b813b8023113e2&quot;,
+          &quot;operator_sha256&quot;: &quot;ccc020195c837564ea5c9bdbe17d56447954e9f9f5fbe12e19f64b5ad5cc8a8e&quot;,
+          &quot;kind&quot;: &quot;fit_and_difference&quot;
+        }
+      ]
+    },
+    {
+      &quot;pass&quot;: 1,
+      &quot;kind&quot;: &quot;cell_recheck&quot;,
+      &quot;before_rwp&quot;: 5.664849390403096,
+      &quot;accepted&quot;: true,
+      &quot;history&quot;: [
+        {
+          &quot;iteration&quot;: 1,
+          &quot;rwp&quot;: 5.663649918629151,
+          &quot;relative_change&quot;: null,
+          &quot;errors&quot;: []
+        },
+        {
+          &quot;iteration&quot;: 2,
+          &quot;rwp&quot;: 5.663697678698275,
+          &quot;relative_change&quot;: 8.432736805878745e-06,
+          &quot;errors&quot;: []
+        },
+        {
+          &quot;iteration&quot;: 3,
+          &quot;rwp&quot;: 5.6637712068595105,
+          &quot;relative_change&quot;: 1.298235983035039e-05,
+          &quot;errors&quot;: []
+        }
+      ],
+      &quot;after_rwp&quot;: 5.6637712068595105,
+      &quot;errors&quot;: [],
+      &quot;evidence&quot;: [
+        {
+          &quot;id&quot;: &quot;repair_cell_recheck_116760ea8d&quot;,
+          &quot;operator_path&quot;: &quot;evidence\\repair_cell_recheck_116760ea8d_operator.png&quot;,
+          &quot;vlm_path&quot;: &quot;evidence\\repair_cell_recheck_116760ea8d_vlm.png&quot;,
+          &quot;sha256&quot;: &quot;36874b196ea8fb88c6498a9d7c58cb51b3b8323a87920db4d0eaaee852f5c80b&quot;,
+          &quot;operator_sha256&quot;: &quot;87cc0d58f452066429e4b0d17f05d2720d24dd48eb40907d6aea4c10822d44a1&quot;,
+          &quot;kind&quot;: &quot;fit_and_difference&quot;
+        }
+      ]
+    },
+    {
+      &quot;pass&quot;: 1,
+      &quot;kind&quot;: &quot;background_scale&quot;,
+      &quot;before_rwp&quot;: 5.6637712068595105,
+      &quot;accepted&quot;: true,
+      &quot;history&quot;: [
+        {
+          &quot;iteration&quot;: 1,
+          &quot;rwp&quot;: 5.641207219944324,
+          &quot;relative_change&quot;: null,
+          &quot;errors&quot;: []
+        },
+        {
+          &quot;iteration&quot;: 2,
+          &quot;rwp&quot;: 5.641207219944325,
+          &quot;relative_change&quot;: 1.5744474277775088e-16,
+          &quot;errors&quot;: []
+        },
+        {
+          &quot;iteration&quot;: 3,
+          &quot;rwp&quot;: 5.641207219944325,
+          &quot;relative_change&quot;: 0.0,
+          &quot;errors&quot;: []
+        }
+      ],
+      &quot;after_rwp&quot;: 5.641207219944325,
+      &quot;errors&quot;: [],
+      &quot;evidence&quot;: [
+        {
+          &quot;id&quot;: &quot;repair_background_scale_e8099d4c42&quot;,
+          &quot;operator_path&quot;: &quot;evidence\\repair_background_scale_e8099d4c42_operator.png&quot;,
+          &quot;vlm_path&quot;: &quot;evidence\\repair_background_scale_e8099d4c42_vlm.png&quot;,
+          &quot;sha256&quot;: &quot;1bc4a2997d02cfcd3642d927fe23175b6bff50affea29a84dc3a561141ef306d&quot;,
+          &quot;operator_sha256&quot;: &quot;cf42b8a8019a5063f205f2d051d16494b3f359afbe4c11fcaebdc44582a37394&quot;,
+          &quot;kind&quot;: &quot;fit_and_difference&quot;
+        }
+      ]
+    }
+  ],
+  &quot;max_passes&quot;: 2,
+  &quot;position_issue&quot;: false,
+  &quot;width_issue&quot;: true,
+  &quot;position_pattern&quot;: &quot;no significant isolated-peak offset detected&quot;,
+  &quot;diagnostic_usable_peaks&quot;: 2,
+  &quot;plan&quot;: [
+    &quot;width&quot;,
+    &quot;asymmetry&quot;,
+    &quot;cell_recheck&quot;,
+    &quot;background_scale&quot;
+  ],
+  &quot;zero_reference&quot;: &quot;imported instrument value; alternative displacement hypothesis, not a calibration&quot;,
+  &quot;final_rwp&quot;: 5.641207219944325,
+  &quot;review_gate&quot;: &quot;pause&quot;,
+  &quot;review_source&quot;: &quot;unavailable&quot;,
+  &quot;review_reason&quot;: &quot;视觉接口或响应校验失败：JSONDecodeError&quot;
+}
+```
+独立局部峰诊断见 peak_diagnostics.json 与 peak_diagnostics/；每个候选检查点见 residual_repair/。
+
+坐标重试策略涉及的失控氢原子（实际执行见coordinate_retry_constraints日志）：
+[]
+
+结构参数逐级放行记录：
+```json
+[
+  {
+    &quot;group&quot;: &quot;coordinates&quot;,
+    &quot;round&quot;: 1,
+    &quot;physical_and_prerequisite_errors&quot;: [],
+    &quot;visual_gate&quot;: &quot;pause&quot;,
+    &quot;visual_reason&quot;: &quot;视觉接口或响应校验失败：JSONDecodeError 本次运行已暂停后续联网审查。&quot;,
+    &quot;source&quot;: &quot;unavailable&quot;,
+    &quot;residual_severity&quot;: null,
+    &quot;structure_readiness&quot;: null,
+    &quot;tolerant_mode&quot;: true,
+    &quot;warnings&quot;: [],
+    &quot;opened&quot;: false
+  },
+  {
+    &quot;group&quot;: &quot;thermal&quot;,
+    &quot;round&quot;: 1,
+    &quot;physical_and_prerequisite_errors&quot;: [
+      &quot;原子坐标组尚未通过数值、物理与视觉复审&quot;
+    ],
+    &quot;visual_gate&quot;: &quot;pause&quot;,
+    &quot;visual_reason&quot;: &quot;视觉接口或响应校验失败：JSONDecodeError 本次运行已暂停后续联网审查。&quot;,
+    &quot;source&quot;: &quot;unavailable&quot;,
+    &quot;residual_severity&quot;: null,
+    &quot;structure_readiness&quot;: null,
+    &quot;tolerant_mode&quot;: true,
+    &quot;warnings&quot;: [],
+    &quot;opened&quot;: false
+  }
+]
+```
+
+独立质量标记（数值/物理/人工接受）：
+```json
+{
+  &quot;numerical_converged&quot;: true,
+  &quot;physical_checks_passed&quot;: true,
+  &quot;operator_accepted&quot;: false,
+  &quot;diagnostic_flags&quot;: [],
+  &quot;physical_errors&quot;: [],
+  &quot;exploratory_structure_stages&quot;: [],
+  &quot;parameter_strategy_degraded&quot;: true,
+  &quot;failed_groups&quot;: [],
+  &quot;visual_verdict&quot;: &quot;unavailable&quot;,
+  &quot;automatic_visual_acceptance&quot;: false,
+  &quot;visual_review_status&quot;: &quot;unavailable&quot;
+}
+```
+
+数值收敛不代表物相正确或定量准确。质量分数在输入晶相之间归一化，计算范围为所提供 CIF 对应的晶相。模型内标准不确定度未涵盖仪器、样品制备和模型的系统误差。仪器参数来源见输入诊断；默认峰形用于初始化。
+
+## 参数组记录
+| 组 | 调用 | Rwp/% | 相对变化 | 本次检查通过 | 错误 |
+|---|---|---|---|---|---|
+| background | 1 | 22.55808713751832 | None | True | [] |
+| background | 2 | 22.55808713751832 | 0.0 | True | [] |
+| background | 3 | 22.55808713751832 | 0.0 | True | [] |
+| zero | 1 | 20.5939374307253 | None | True | [] |
+| zero | 2 | 19.77046556320598 | 0.039986130398295475 | True | [] |
+| zero | 3 | 19.76079308047494 | 0.0004892389964271813 | True | [] |
+| zero | 4 | 19.75173099118961 | 0.00045858935157230417 | True | [] |
+| scale | 1 | 17.24697430022257 | None | True | [] |
+| scale | 2 | 17.239106319877866 | 0.0004561948204793718 | True | [] |
+| scale | 3 | 17.231793519606747 | 0.00042419833925423384 | True | [] |
+| cell | 1 | 15.868079316921627 | None | True | [] |
+| cell | 2 | 15.466427957041141 | 0.02531190775257639 | True | [] |
+| cell | 3 | 15.442938028448896 | 0.0015187688235117442 | True | [] |
+| cell | 4 | 15.436131106993143 | 0.00044077891416865713 | True | [] |
+| gaussian_w | 1 | 5.739242610843381 | None | True | [] |
+| gaussian_w | 2 | 5.738808524766222 | 7.563473207054627e-05 | True | [] |
+| gaussian_w | 3 | 5.7386258536281805 | 3.183084733588557e-05 | True | [] |
+| gaussian | 1 | 5.702885413345662 | None | True | [] |
+| gaussian | 2 | 5.7028654509903545 | 3.5003956524743637e-06 | True | [] |
+| gaussian | 3 | 5.702867416185086 | 3.445977725196141e-07 | True | [] |
+| lorentzian | 1 | 5.61744410071349 | None | False | [&#x27;参数触及 GSAS-II 边界并被冻结&#x27;] |
+| lorentzian | 1 | 5.665740553887886 | None | True | [] |
+| lorentzian | 2 | 5.665739301696062 | 2.2101114798647071e-07 | True | [] |
+| lorentzian | 3 | 5.665738700353735 | 1.0613660371993263e-07 | True | [] |
+
+执行回退记录：
+```json
+[
+  {
+    &quot;stage&quot;: &quot;lorentzian&quot;,
+    &quot;label&quot;: &quot;Lorentzian X/Y&quot;,
+    &quot;round&quot;: 1,
+    &quot;reason&quot;: &quot;参数触及 GSAS-II 边界并被冻结&quot;
+  }
+]
+```
+
+扩展组最终接受/回退：
+```json
+[]
+```
+
+## 专家意见（模型建议，不是已证实的物理结论）
+```json
+[
+  {
+    &quot;background_shape&quot;: &quot;nonflat&quot;,
+    &quot;gate&quot;: &quot;accept&quot;,
+    &quot;morphology&quot;: &quot;mixed&quot;,
+    &quot;residual_severity&quot;: &quot;unclear&quot;,
+    &quot;structure_readiness&quot;: &quot;unclear&quot;,
+    &quot;suspicion&quot;: &quot;not_suspicious&quot;,
+    &quot;reason&quot;: &quot;原始观测图显示低角背景整体抬高并向下弯曲，峰间基线不平；衍射峰清晰而尖锐，高角区信号较弱且噪声较明显，整体形态可用但背景形态需关注。当前无拟合差值曲线属正常，不据此判定漏相或物相已证明。&quot;,
+    &quot;rollback_condition&quot;: &quot;若后续拟合出现背景补偿峰强、峰间基线持续不平或峰位明显错配，则回退或暂停并检查背景与峰形。&quot;,
+    &quot;suggestion&quot;: &quot;check_background&quot;,
+    &quot;evidence&quot;: [
+      {
+        &quot;image_id&quot;: &quot;raw_8ab15f096b&quot;,
+        &quot;region&quot;: &quot;whole&quot;,
+        &quot;observation&quot;: &quot;原始观测图可见低角背景呈连续弯曲抬升，峰间基线不平；主峰尖锐，高角区弱峰与随机噪声并存，未见孤立异常尖峰。&quot;
+      }
+    ],
+    &quot;source&quot;: &quot;vlm&quot;,
+    &quot;stage&quot;: &quot;raw_screen&quot;
+  },
+  {
+    &quot;source&quot;: &quot;not_requested&quot;,
+    &quot;gate&quot;: &quot;pause&quot;,
+    &quot;morphology&quot;: &quot;unclear&quot;,
+    &quot;reason&quot;: &quot;此阶段按本地规则检查，未请求视觉审查。&quot;,
+    &quot;evidence&quot;: [],
+    &quot;stage&quot;: &quot;anchor_background&quot;
+  },
+  {
+    &quot;source&quot;: &quot;not_requested&quot;,
+    &quot;gate&quot;: &quot;pause&quot;,
+    &quot;morphology&quot;: &quot;unclear&quot;,
+    &quot;reason&quot;: &quot;此阶段按本地规则检查，未请求视觉审查。&quot;,
+    &quot;evidence&quot;: [],
+    &quot;stage&quot;: &quot;anchor_zero&quot;
+  },
+  {
+    &quot;source&quot;: &quot;not_requested&quot;,
+    &quot;gate&quot;: &quot;pause&quot;,
+    &quot;morphology&quot;: &quot;unclear&quot;,
+    &quot;reason&quot;: &quot;此阶段按本地规则检查，未请求视觉审查。&quot;,
+    &quot;evidence&quot;: [],
+    &quot;stage&quot;: &quot;anchor_scale&quot;
+  },
+  {
+    &quot;source&quot;: &quot;not_requested&quot;,
+    &quot;gate&quot;: &quot;pause&quot;,
+    &quot;morphology&quot;: &quot;unclear&quot;,
+    &quot;reason&quot;: &quot;此阶段按本地规则检查，未请求视觉审查。&quot;,
+    &quot;evidence&quot;: [],
+    &quot;stage&quot;: &quot;anchor_cell&quot;
+  },
+  {
+    &quot;source&quot;: &quot;not_requested&quot;,
+    &quot;gate&quot;: &quot;pause&quot;,
+    &quot;morphology&quot;: &quot;unclear&quot;,
+    &quot;reason&quot;: &quot;此阶段按本地规则检查，未请求视觉审查。&quot;,
+    &quot;evidence&quot;: [],
+    &quot;stage&quot;: &quot;anchor_gaussian_w&quot;
+  },
+  {
+    &quot;source&quot;: &quot;not_requested&quot;,
+    &quot;gate&quot;: &quot;pause&quot;,
+    &quot;morphology&quot;: &quot;unclear&quot;,
+    &quot;reason&quot;: &quot;此阶段按本地规则检查，未请求视觉审查。&quot;,
+    &quot;evidence&quot;: [],
+    &quot;stage&quot;: &quot;anchor_gaussian&quot;
+  },
+  {
+    &quot;source&quot;: &quot;not_requested&quot;,
+    &quot;gate&quot;: &quot;pause&quot;,
+    &quot;morphology&quot;: &quot;unclear&quot;,
+    &quot;reason&quot;: &quot;此阶段按本地规则检查，未请求视觉审查。&quot;,
+    &quot;evidence&quot;: [],
+    &quot;stage&quot;: &quot;authorize_lorentzian&quot;
+  },
+  {
+    &quot;source&quot;: &quot;not_requested&quot;,
+    &quot;gate&quot;: &quot;pause&quot;,
+    &quot;morphology&quot;: &quot;unclear&quot;,
+    &quot;reason&quot;: &quot;此阶段按本地规则检查，未请求视觉审查。&quot;,
+    &quot;evidence&quot;: [],
+    &quot;stage&quot;: &quot;anchor_lorentzian&quot;
+  },
+  {
+    &quot;source&quot;: &quot;not_requested&quot;,
+    &quot;gate&quot;: &quot;pause&quot;,
+    &quot;morphology&quot;: &quot;unclear&quot;,
+    &quot;reason&quot;: &quot;此阶段按本地规则检查，未请求视觉审查。&quot;,
+    &quot;evidence&quot;: [],
+    &quot;stage&quot;: &quot;authorize_lorentzian&quot;
+  },
+  {
+    &quot;source&quot;: &quot;not_requested&quot;,
+    &quot;gate&quot;: &quot;pause&quot;,
+    &quot;morphology&quot;: &quot;unclear&quot;,
+    &quot;reason&quot;: &quot;此阶段按本地规则检查，未请求视觉审查。&quot;,
+    &quot;evidence&quot;: [],
+    &quot;stage&quot;: &quot;anchor_lorentzian&quot;
+  },
+  {
+    &quot;gate&quot;: &quot;pause&quot;,
+    &quot;morphology&quot;: &quot;unclear&quot;,
+    &quot;suspicion&quot;: &quot;suspicious&quot;,
+    &quot;reason&quot;: &quot;视觉接口或响应校验失败：JSONDecodeError&quot;,
+    &quot;rollback_condition&quot;: &quot;等待可用的视觉证据。&quot;,
+    &quot;suggestion&quot;: &quot;check_profile&quot;,
+    &quot;evidence&quot;: [],
+    &quot;source&quot;: &quot;unavailable&quot;,
+    &quot;stage&quot;: &quot;repair_review_before&quot;
+  },
+  {
+    &quot;gate&quot;: &quot;pause&quot;,
+    &quot;morphology&quot;: &quot;unclear&quot;,
+    &quot;suspicion&quot;: &quot;suspicious&quot;,
+    &quot;reason&quot;: &quot;视觉接口或响应校验失败：JSONDecodeError&quot;,
+    &quot;rollback_condition&quot;: &quot;等待可用的视觉证据。&quot;,
+    &quot;suggestion&quot;: &quot;check_profile&quot;,
+    &quot;evidence&quot;: [],
+    &quot;source&quot;: &quot;unavailable&quot;,
+    &quot;stage&quot;: &quot;repair_review_after&quot;
+  },
+  {
+    &quot;gate&quot;: &quot;pause&quot;,
+    &quot;morphology&quot;: &quot;unclear&quot;,
+    &quot;suspicion&quot;: &quot;suspicious&quot;,
+    &quot;reason&quot;: &quot;视觉接口或响应校验失败：JSONDecodeError 本次运行已暂停后续联网审查。&quot;,
+    &quot;rollback_condition&quot;: &quot;等待可用的视觉证据。&quot;,
+    &quot;suggestion&quot;: &quot;check_profile&quot;,
+    &quot;evidence&quot;: [],
+    &quot;source&quot;: &quot;unavailable&quot;,
+    &quot;stage&quot;: &quot;authorize_coordinates&quot;
+  },
+  {
+    &quot;gate&quot;: &quot;pause&quot;,
+    &quot;morphology&quot;: &quot;unclear&quot;,
+    &quot;suspicion&quot;: &quot;suspicious&quot;,
+    &quot;reason&quot;: &quot;视觉接口或响应校验失败：JSONDecodeError 本次运行已暂停后续联网审查。&quot;,
+    &quot;rollback_condition&quot;: &quot;等待可用的视觉证据。&quot;,
+    &quot;suggestion&quot;: &quot;check_profile&quot;,
+    &quot;evidence&quot;: [],
+    &quot;source&quot;: &quot;unavailable&quot;,
+    &quot;stage&quot;: &quot;authorize_thermal&quot;
+  },
+  {
+    &quot;gate&quot;: &quot;pause&quot;,
+    &quot;morphology&quot;: &quot;unclear&quot;,
+    &quot;suspicion&quot;: &quot;suspicious&quot;,
+    &quot;reason&quot;: &quot;视觉接口或响应校验失败：JSONDecodeError 本次运行已暂停后续联网审查。&quot;,
+    &quot;rollback_condition&quot;: &quot;等待可用的视觉证据。&quot;,
+    &quot;suggestion&quot;: &quot;check_profile&quot;,
+    &quot;evidence&quot;: [],
+    &quot;source&quot;: &quot;unavailable&quot;,
+    &quot;stage&quot;: &quot;final_review&quot;,
+    &quot;visual_passed&quot;: false
+  }
+]
+```
+</pre></details><h2>可追溯视觉门控日志</h2><details><summary>evidence_created  </summary><pre>{
+  &quot;event&quot;: &quot;evidence_created&quot;,
+  &quot;id&quot;: &quot;raw_8ab15f096b&quot;,
+  &quot;operator_path&quot;: &quot;evidence\\raw_8ab15f096b_operator.png&quot;,
+  &quot;vlm_path&quot;: &quot;evidence\\raw_8ab15f096b_vlm.png&quot;,
+  &quot;sha256&quot;: &quot;91ddaae015752d46cc17eebd4529867870bf4255f91b962127434ae0492d301c&quot;,
+  &quot;operator_sha256&quot;: &quot;c0eed5373077e819a096ca1964dd717d448d75eb149101aba3094fa4a4465364&quot;,
+  &quot;kind&quot;: &quot;raw_observation_and_CIF_positions&quot;
+}</pre></details><details><summary>proposal raw_screen </summary><pre>{
+  &quot;event&quot;: &quot;proposal&quot;,
+  &quot;id&quot;: &quot;8249caeaefe84eabaf36fa65dd92301b&quot;,
+  &quot;stage&quot;: &quot;raw_screen&quot;,
+  &quot;proposal&quot;: {
+    &quot;background_shape&quot;: &quot;nonflat&quot;,
+    &quot;gate&quot;: &quot;accept&quot;,
+    &quot;morphology&quot;: &quot;mixed&quot;,
+    &quot;residual_severity&quot;: &quot;unclear&quot;,
+    &quot;structure_readiness&quot;: &quot;unclear&quot;,
+    &quot;suspicion&quot;: &quot;not_suspicious&quot;,
+    &quot;reason&quot;: &quot;原始观测图显示低角背景整体抬高并向下弯曲，峰间基线不平；衍射峰清晰而尖锐，高角区信号较弱且噪声较明显，整体形态可用但背景形态需关注。当前无拟合差值曲线属正常，不据此判定漏相或物相已证明。&quot;,
+    &quot;rollback_condition&quot;: &quot;若后续拟合出现背景补偿峰强、峰间基线持续不平或峰位明显错配，则回退或暂停并检查背景与峰形。&quot;,
+    &quot;suggestion&quot;: &quot;check_background&quot;,
+    &quot;evidence&quot;: [
+      {
+        &quot;image_id&quot;: &quot;raw_8ab15f096b&quot;,
+        &quot;region&quot;: &quot;whole&quot;,
+        &quot;observation&quot;: &quot;原始观测图可见低角背景呈连续弯曲抬升，峰间基线不平；主峰尖锐，高角区弱峰与随机噪声并存，未见孤立异常尖峰。&quot;
+      }
+    ],
+    &quot;source&quot;: &quot;vlm&quot;,
+    &quot;stage&quot;: &quot;raw_screen&quot;
+  },
+  &quot;evidence&quot;: [
+    {
+      &quot;id&quot;: &quot;raw_8ab15f096b&quot;,
+      &quot;operator_path&quot;: &quot;evidence\\raw_8ab15f096b_operator.png&quot;,
+      &quot;vlm_path&quot;: &quot;evidence\\raw_8ab15f096b_vlm.png&quot;,
+      &quot;sha256&quot;: &quot;91ddaae015752d46cc17eebd4529867870bf4255f91b962127434ae0492d301c&quot;,
+      &quot;operator_sha256&quot;: &quot;c0eed5373077e819a096ca1964dd717d448d75eb149101aba3094fa4a4465364&quot;,
+      &quot;kind&quot;: &quot;raw_observation_and_CIF_positions&quot;
+    }
+  ],
+  &quot;details&quot;: &quot;仅导入，无正向谱计算、无拟合。检查原始谱与CIF理论位置；理论位置不是观测峰索引。&quot;,
+  &quot;allow_accept&quot;: true,
+  &quot;automatic&quot;: true
+}</pre><p>操作者图：raw_8ab15f096b</p><img loading="lazy" src="evidence/raw_8ab15f096b_operator.png" alt="操作者图"><p>VLM 输入图（数值刻度隐藏）：raw_8ab15f096b</p><img loading="lazy" src="evidence/raw_8ab15f096b_vlm.png" alt="VLM 输入图（数值刻度隐藏）"></details><details><summary>automatic_decision raw_screen </summary><pre>{
+  &quot;event&quot;: &quot;automatic_decision&quot;,
+  &quot;stage&quot;: &quot;raw_screen&quot;,
+  &quot;action&quot;: &quot;accept&quot;,
+  &quot;proposal_adopted&quot;: true,
+  &quot;reason&quot;: &quot;numerical_physical_policy&quot;,
+  &quot;tolerant_mode&quot;: true,
+  &quot;background_shape&quot;: &quot;nonflat&quot;,
+  &quot;evidence_ids&quot;: [
+    &quot;raw_8ab15f096b&quot;
+  ]
+}</pre></details><details><summary>background_policy  </summary><pre>{
+  &quot;event&quot;: &quot;background_policy&quot;,
+  &quot;shape&quot;: &quot;nonflat&quot;,
+  &quot;degree&quot;: 13,
+  &quot;range&quot;: [
+    13,
+    20
+  ],
+  &quot;coefficient_count&quot;: 14
+}</pre></details><details><summary>background_native_estimate  </summary><pre>{
+  &quot;event&quot;: &quot;background_native_estimate&quot;,
+  &quot;method&quot;: &quot;GSAS-II calc_autobkg + fit_fixed_points&quot;,
+  &quot;degree&quot;: 13,
+  &quot;frozen_until_scale&quot;: true
+}</pre></details><details><summary>evidence_created  </summary><pre>{
+  &quot;event&quot;: &quot;evidence_created&quot;,
+  &quot;id&quot;: &quot;candidate_background_d345e9f715&quot;,
+  &quot;operator_path&quot;: &quot;evidence\\candidate_background_d345e9f715_operator.png&quot;,
+  &quot;vlm_path&quot;: &quot;evidence\\candidate_background_d345e9f715_vlm.png&quot;,
+  &quot;sha256&quot;: &quot;37317145224b15985f3c752abed887ab50123057ae833d8c42210d009464e1a5&quot;,
+  &quot;operator_sha256&quot;: &quot;ceff1719fbff2a62ce4425fc0a87f1ace000ff4abcd1476b778b58297c38f918&quot;,
+  &quot;kind&quot;: &quot;fit_and_difference&quot;
+}</pre></details><details><summary>proposal anchor_background </summary><pre>{
+  &quot;event&quot;: &quot;proposal&quot;,
+  &quot;id&quot;: &quot;9fd2422fa553411f8ac9356883a8237c&quot;,
+  &quot;stage&quot;: &quot;anchor_background&quot;,
+  &quot;proposal&quot;: {
+    &quot;source&quot;: &quot;not_requested&quot;,
+    &quot;gate&quot;: &quot;pause&quot;,
+    &quot;morphology&quot;: &quot;unclear&quot;,
+    &quot;reason&quot;: &quot;此阶段按本地规则检查，未请求视觉审查。&quot;,
+    &quot;evidence&quot;: [],
+    &quot;stage&quot;: &quot;anchor_background&quot;
+  },
+  &quot;evidence&quot;: [
+    {
+      &quot;id&quot;: &quot;candidate_background_d345e9f715&quot;,
+      &quot;operator_path&quot;: &quot;evidence\\candidate_background_d345e9f715_operator.png&quot;,
+      &quot;vlm_path&quot;: &quot;evidence\\candidate_background_d345e9f715_vlm.png&quot;,
+      &quot;sha256&quot;: &quot;37317145224b15985f3c752abed887ab50123057ae833d8c42210d009464e1a5&quot;,
+      &quot;operator_sha256&quot;: &quot;ceff1719fbff2a62ce4425fc0a87f1ace000ff4abcd1476b778b58297c38f918&quot;,
+      &quot;kind&quot;: &quot;fit_and_difference&quot;
+    }
+  ],
+  &quot;details&quot;: &quot;组：背景。数值检查：通过；仍需审图确认&quot;,
+  &quot;allow_accept&quot;: true,
+  &quot;automatic&quot;: true
+}</pre><p>操作者图：candidate_background_d345e9f715</p><img loading="lazy" src="evidence/candidate_background_d345e9f715_operator.png" alt="操作者图"></details><details><summary>automatic_decision anchor_background </summary><pre>{
+  &quot;event&quot;: &quot;automatic_decision&quot;,
+  &quot;stage&quot;: &quot;anchor_background&quot;,
+  &quot;action&quot;: &quot;accept&quot;,
+  &quot;proposal_adopted&quot;: false,
+  &quot;reason&quot;: &quot;numerical_physical_policy&quot;,
+  &quot;tolerant_mode&quot;: true,
+  &quot;background_shape&quot;: &quot;nonflat&quot;,
+  &quot;evidence_ids&quot;: [
+    &quot;candidate_background_d345e9f715&quot;
+  ]
+}</pre></details><details><summary>evidence_created  </summary><pre>{
+  &quot;event&quot;: &quot;evidence_created&quot;,
+  &quot;id&quot;: &quot;candidate_zero_9ac8592851&quot;,
+  &quot;operator_path&quot;: &quot;evidence\\candidate_zero_9ac8592851_operator.png&quot;,
+  &quot;vlm_path&quot;: &quot;evidence\\candidate_zero_9ac8592851_vlm.png&quot;,
+  &quot;sha256&quot;: &quot;55b5838ed759a59c9f320c66dd75ff0a40cb4e1a83ec217c179452bf39f6155d&quot;,
+  &quot;operator_sha256&quot;: &quot;2351a7d5a35edc0e3e182b43c95969a691ee78edd532109757042901ebe2b387&quot;,
+  &quot;kind&quot;: &quot;fit_and_difference&quot;
+}</pre></details><details><summary>proposal anchor_zero </summary><pre>{
+  &quot;event&quot;: &quot;proposal&quot;,
+  &quot;id&quot;: &quot;b5cce313f98841f2bb024197af7ef031&quot;,
+  &quot;stage&quot;: &quot;anchor_zero&quot;,
+  &quot;proposal&quot;: {
+    &quot;source&quot;: &quot;not_requested&quot;,
+    &quot;gate&quot;: &quot;pause&quot;,
+    &quot;morphology&quot;: &quot;unclear&quot;,
+    &quot;reason&quot;: &quot;此阶段按本地规则检查，未请求视觉审查。&quot;,
+    &quot;evidence&quot;: [],
+    &quot;stage&quot;: &quot;anchor_zero&quot;
+  },
+  &quot;evidence&quot;: [
+    {
+      &quot;id&quot;: &quot;candidate_zero_9ac8592851&quot;,
+      &quot;operator_path&quot;: &quot;evidence\\candidate_zero_9ac8592851_operator.png&quot;,
+      &quot;vlm_path&quot;: &quot;evidence\\candidate_zero_9ac8592851_vlm.png&quot;,
+      &quot;sha256&quot;: &quot;55b5838ed759a59c9f320c66dd75ff0a40cb4e1a83ec217c179452bf39f6155d&quot;,
+      &quot;operator_sha256&quot;: &quot;2351a7d5a35edc0e3e182b43c95969a691ee78edd532109757042901ebe2b387&quot;,
+      &quot;kind&quot;: &quot;fit_and_difference&quot;
+    }
+  ],
+  &quot;details&quot;: &quot;组：零点。数值检查：通过；仍需审图确认&quot;,
+  &quot;allow_accept&quot;: true,
+  &quot;automatic&quot;: true
+}</pre><p>操作者图：candidate_zero_9ac8592851</p><img loading="lazy" src="evidence/candidate_zero_9ac8592851_operator.png" alt="操作者图"></details><details><summary>automatic_decision anchor_zero </summary><pre>{
+  &quot;event&quot;: &quot;automatic_decision&quot;,
+  &quot;stage&quot;: &quot;anchor_zero&quot;,
+  &quot;action&quot;: &quot;accept&quot;,
+  &quot;proposal_adopted&quot;: false,
+  &quot;reason&quot;: &quot;numerical_physical_policy&quot;,
+  &quot;tolerant_mode&quot;: true,
+  &quot;background_shape&quot;: &quot;nonflat&quot;,
+  &quot;evidence_ids&quot;: [
+    &quot;candidate_zero_9ac8592851&quot;
+  ]
+}</pre></details><details><summary>evidence_created  </summary><pre>{
+  &quot;event&quot;: &quot;evidence_created&quot;,
+  &quot;id&quot;: &quot;candidate_scale_90bde2c1f9&quot;,
+  &quot;operator_path&quot;: &quot;evidence\\candidate_scale_90bde2c1f9_operator.png&quot;,
+  &quot;vlm_path&quot;: &quot;evidence\\candidate_scale_90bde2c1f9_vlm.png&quot;,
+  &quot;sha256&quot;: &quot;64d7e818cb4d4f977d16a059f72876c04b38eb0c33b760b435f0c82876ea5eb9&quot;,
+  &quot;operator_sha256&quot;: &quot;15daf4be9a3d9c92d9d3bf344d1bcbc36783d20ba17c3f97fb76a1f108978e60&quot;,
+  &quot;kind&quot;: &quot;fit_and_difference&quot;
+}</pre></details><details><summary>proposal anchor_scale </summary><pre>{
+  &quot;event&quot;: &quot;proposal&quot;,
+  &quot;id&quot;: &quot;eb74388d7c504b6891cedeac6e8aa702&quot;,
+  &quot;stage&quot;: &quot;anchor_scale&quot;,
+  &quot;proposal&quot;: {
+    &quot;source&quot;: &quot;not_requested&quot;,
+    &quot;gate&quot;: &quot;pause&quot;,
+    &quot;morphology&quot;: &quot;unclear&quot;,
+    &quot;reason&quot;: &quot;此阶段按本地规则检查，未请求视觉审查。&quot;,
+    &quot;evidence&quot;: [],
+    &quot;stage&quot;: &quot;anchor_scale&quot;
+  },
+  &quot;evidence&quot;: [
+    {
+      &quot;id&quot;: &quot;candidate_scale_90bde2c1f9&quot;,
+      &quot;operator_path&quot;: &quot;evidence\\candidate_scale_90bde2c1f9_operator.png&quot;,
+      &quot;vlm_path&quot;: &quot;evidence\\candidate_scale_90bde2c1f9_vlm.png&quot;,
+      &quot;sha256&quot;: &quot;64d7e818cb4d4f977d16a059f72876c04b38eb0c33b760b435f0c82876ea5eb9&quot;,
+      &quot;operator_sha256&quot;: &quot;15daf4be9a3d9c92d9d3bf344d1bcbc36783d20ba17c3f97fb76a1f108978e60&quot;,
+      &quot;kind&quot;: &quot;fit_and_difference&quot;
+    }
+  ],
+  &quot;details&quot;: &quot;组：比例因子。数值检查：通过；仍需审图确认&quot;,
+  &quot;allow_accept&quot;: true,
+  &quot;automatic&quot;: true
+}</pre><p>操作者图：candidate_scale_90bde2c1f9</p><img loading="lazy" src="evidence/candidate_scale_90bde2c1f9_operator.png" alt="操作者图"></details><details><summary>automatic_decision anchor_scale </summary><pre>{
+  &quot;event&quot;: &quot;automatic_decision&quot;,
+  &quot;stage&quot;: &quot;anchor_scale&quot;,
+  &quot;action&quot;: &quot;accept&quot;,
+  &quot;proposal_adopted&quot;: false,
+  &quot;reason&quot;: &quot;numerical_physical_policy&quot;,
+  &quot;tolerant_mode&quot;: true,
+  &quot;background_shape&quot;: &quot;nonflat&quot;,
+  &quot;evidence_ids&quot;: [
+    &quot;candidate_scale_90bde2c1f9&quot;
+  ]
+}</pre></details><details><summary>evidence_created  </summary><pre>{
+  &quot;event&quot;: &quot;evidence_created&quot;,
+  &quot;id&quot;: &quot;candidate_cell_8c544babde&quot;,
+  &quot;operator_path&quot;: &quot;evidence\\candidate_cell_8c544babde_operator.png&quot;,
+  &quot;vlm_path&quot;: &quot;evidence\\candidate_cell_8c544babde_vlm.png&quot;,
+  &quot;sha256&quot;: &quot;27ef631ecff788e52308ca2cf938f77bca0d066ef3869ba7d8d0a3c8b0242196&quot;,
+  &quot;operator_sha256&quot;: &quot;12fca5f04a57cbb384d2d49376ce497c79986f085ebdee6d017d12bf4c823bf2&quot;,
+  &quot;kind&quot;: &quot;fit_and_difference&quot;
+}</pre></details><details><summary>proposal anchor_cell </summary><pre>{
+  &quot;event&quot;: &quot;proposal&quot;,
+  &quot;id&quot;: &quot;41db21b3a9d64c6087461b32263fe1fb&quot;,
+  &quot;stage&quot;: &quot;anchor_cell&quot;,
+  &quot;proposal&quot;: {
+    &quot;source&quot;: &quot;not_requested&quot;,
+    &quot;gate&quot;: &quot;pause&quot;,
+    &quot;morphology&quot;: &quot;unclear&quot;,
+    &quot;reason&quot;: &quot;此阶段按本地规则检查，未请求视觉审查。&quot;,
+    &quot;evidence&quot;: [],
+    &quot;stage&quot;: &quot;anchor_cell&quot;
+  },
+  &quot;evidence&quot;: [
+    {
+      &quot;id&quot;: &quot;candidate_cell_8c544babde&quot;,
+      &quot;operator_path&quot;: &quot;evidence\\candidate_cell_8c544babde_operator.png&quot;,
+      &quot;vlm_path&quot;: &quot;evidence\\candidate_cell_8c544babde_vlm.png&quot;,
+      &quot;sha256&quot;: &quot;27ef631ecff788e52308ca2cf938f77bca0d066ef3869ba7d8d0a3c8b0242196&quot;,
+      &quot;operator_sha256&quot;: &quot;12fca5f04a57cbb384d2d49376ce497c79986f085ebdee6d017d12bf4c823bf2&quot;,
+      &quot;kind&quot;: &quot;fit_and_difference&quot;
+    }
+  ],
+  &quot;details&quot;: &quot;组：晶胞。数值检查：通过；仍需审图确认&quot;,
+  &quot;allow_accept&quot;: true,
+  &quot;automatic&quot;: true
+}</pre><p>操作者图：candidate_cell_8c544babde</p><img loading="lazy" src="evidence/candidate_cell_8c544babde_operator.png" alt="操作者图"></details><details><summary>automatic_decision anchor_cell </summary><pre>{
+  &quot;event&quot;: &quot;automatic_decision&quot;,
+  &quot;stage&quot;: &quot;anchor_cell&quot;,
+  &quot;action&quot;: &quot;accept&quot;,
+  &quot;proposal_adopted&quot;: false,
+  &quot;reason&quot;: &quot;numerical_physical_policy&quot;,
+  &quot;tolerant_mode&quot;: true,
+  &quot;background_shape&quot;: &quot;nonflat&quot;,
+  &quot;evidence_ids&quot;: [
+    &quot;candidate_cell_8c544babde&quot;
+  ]
+}</pre></details><details><summary>evidence_created  </summary><pre>{
+  &quot;event&quot;: &quot;evidence_created&quot;,
+  &quot;id&quot;: &quot;candidate_gaussian_w_6d72f22d49&quot;,
+  &quot;operator_path&quot;: &quot;evidence\\candidate_gaussian_w_6d72f22d49_operator.png&quot;,
+  &quot;vlm_path&quot;: &quot;evidence\\candidate_gaussian_w_6d72f22d49_vlm.png&quot;,
+  &quot;sha256&quot;: &quot;bf72aa558b5d4ca5100272f46c49d7667b0626b857db5f6977817a962374e73c&quot;,
+  &quot;operator_sha256&quot;: &quot;6d3108f7ae52c671950e96f78969871bbbf3ecbe0a3aad2f83f6c8249350a2df&quot;,
+  &quot;kind&quot;: &quot;fit_and_difference&quot;
+}</pre></details><details><summary>proposal anchor_gaussian_w </summary><pre>{
+  &quot;event&quot;: &quot;proposal&quot;,
+  &quot;id&quot;: &quot;3f1dc3cbd92e43d7af8330c2ce2d1306&quot;,
+  &quot;stage&quot;: &quot;anchor_gaussian_w&quot;,
+  &quot;proposal&quot;: {
+    &quot;source&quot;: &quot;not_requested&quot;,
+    &quot;gate&quot;: &quot;pause&quot;,
+    &quot;morphology&quot;: &quot;unclear&quot;,
+    &quot;reason&quot;: &quot;此阶段按本地规则检查，未请求视觉审查。&quot;,
+    &quot;evidence&quot;: [],
+    &quot;stage&quot;: &quot;anchor_gaussian_w&quot;
+  },
+  &quot;evidence&quot;: [
+    {
+      &quot;id&quot;: &quot;candidate_gaussian_w_6d72f22d49&quot;,
+      &quot;operator_path&quot;: &quot;evidence\\candidate_gaussian_w_6d72f22d49_operator.png&quot;,
+      &quot;vlm_path&quot;: &quot;evidence\\candidate_gaussian_w_6d72f22d49_vlm.png&quot;,
+      &quot;sha256&quot;: &quot;bf72aa558b5d4ca5100272f46c49d7667b0626b857db5f6977817a962374e73c&quot;,
+      &quot;operator_sha256&quot;: &quot;6d3108f7ae52c671950e96f78969871bbbf3ecbe0a3aad2f83f6c8249350a2df&quot;,
+      &quot;kind&quot;: &quot;fit_and_difference&quot;
+    }
+  ],
+  &quot;details&quot;: &quot;组：Gaussian W 预精修。数值检查：通过；仍需审图确认&quot;,
+  &quot;allow_accept&quot;: true,
+  &quot;automatic&quot;: true
+}</pre><p>操作者图：candidate_gaussian_w_6d72f22d49</p><img loading="lazy" src="evidence/candidate_gaussian_w_6d72f22d49_operator.png" alt="操作者图"></details><details><summary>automatic_decision anchor_gaussian_w </summary><pre>{
+  &quot;event&quot;: &quot;automatic_decision&quot;,
+  &quot;stage&quot;: &quot;anchor_gaussian_w&quot;,
+  &quot;action&quot;: &quot;accept&quot;,
+  &quot;proposal_adopted&quot;: false,
+  &quot;reason&quot;: &quot;numerical_physical_policy&quot;,
+  &quot;tolerant_mode&quot;: true,
+  &quot;background_shape&quot;: &quot;nonflat&quot;,
+  &quot;evidence_ids&quot;: [
+    &quot;candidate_gaussian_w_6d72f22d49&quot;
+  ]
+}</pre></details><details><summary>evidence_created  </summary><pre>{
+  &quot;event&quot;: &quot;evidence_created&quot;,
+  &quot;id&quot;: &quot;candidate_gaussian_20a9dc79f9&quot;,
+  &quot;operator_path&quot;: &quot;evidence\\candidate_gaussian_20a9dc79f9_operator.png&quot;,
+  &quot;vlm_path&quot;: &quot;evidence\\candidate_gaussian_20a9dc79f9_vlm.png&quot;,
+  &quot;sha256&quot;: &quot;08879935daea7371b3804fd95941043538d01938f6c9c44b0aefb0ee22dbbc17&quot;,
+  &quot;operator_sha256&quot;: &quot;af5c619146fdee697cbd23df3dd2d5a087f969361e4659e72ecf95bd95f67a95&quot;,
+  &quot;kind&quot;: &quot;fit_and_difference&quot;
+}</pre></details><details><summary>proposal anchor_gaussian </summary><pre>{
+  &quot;event&quot;: &quot;proposal&quot;,
+  &quot;id&quot;: &quot;006014e598134345b0b3e7a740876f2d&quot;,
+  &quot;stage&quot;: &quot;anchor_gaussian&quot;,
+  &quot;proposal&quot;: {
+    &quot;source&quot;: &quot;not_requested&quot;,
+    &quot;gate&quot;: &quot;pause&quot;,
+    &quot;morphology&quot;: &quot;unclear&quot;,
+    &quot;reason&quot;: &quot;此阶段按本地规则检查，未请求视觉审查。&quot;,
+    &quot;evidence&quot;: [],
+    &quot;stage&quot;: &quot;anchor_gaussian&quot;
+  },
+  &quot;evidence&quot;: [
+    {
+      &quot;id&quot;: &quot;candidate_gaussian_20a9dc79f9&quot;,
+      &quot;operator_path&quot;: &quot;evidence\\candidate_gaussian_20a9dc79f9_operator.png&quot;,
+      &quot;vlm_path&quot;: &quot;evidence\\candidate_gaussian_20a9dc79f9_vlm.png&quot;,
+      &quot;sha256&quot;: &quot;08879935daea7371b3804fd95941043538d01938f6c9c44b0aefb0ee22dbbc17&quot;,
+      &quot;operator_sha256&quot;: &quot;af5c619146fdee697cbd23df3dd2d5a087f969361e4659e72ecf95bd95f67a95&quot;,
+      &quot;kind&quot;: &quot;fit_and_difference&quot;
+    }
+  ],
+  &quot;details&quot;: &quot;组：Gaussian U/V/W。数值检查：通过；仍需审图确认&quot;,
+  &quot;allow_accept&quot;: true,
+  &quot;automatic&quot;: true
+}</pre><p>操作者图：candidate_gaussian_20a9dc79f9</p><img loading="lazy" src="evidence/candidate_gaussian_20a9dc79f9_operator.png" alt="操作者图"></details><details><summary>automatic_decision anchor_gaussian </summary><pre>{
+  &quot;event&quot;: &quot;automatic_decision&quot;,
+  &quot;stage&quot;: &quot;anchor_gaussian&quot;,
+  &quot;action&quot;: &quot;accept&quot;,
+  &quot;proposal_adopted&quot;: false,
+  &quot;reason&quot;: &quot;numerical_physical_policy&quot;,
+  &quot;tolerant_mode&quot;: true,
+  &quot;background_shape&quot;: &quot;nonflat&quot;,
+  &quot;evidence_ids&quot;: [
+    &quot;candidate_gaussian_20a9dc79f9&quot;
+  ]
+}</pre></details><details><summary>evidence_created  </summary><pre>{
+  &quot;event&quot;: &quot;evidence_created&quot;,
+  &quot;id&quot;: &quot;before_lorentzian_7d9e6e1a4e&quot;,
+  &quot;operator_path&quot;: &quot;evidence\\before_lorentzian_7d9e6e1a4e_operator.png&quot;,
+  &quot;vlm_path&quot;: &quot;evidence\\before_lorentzian_7d9e6e1a4e_vlm.png&quot;,
+  &quot;sha256&quot;: &quot;08879935daea7371b3804fd95941043538d01938f6c9c44b0aefb0ee22dbbc17&quot;,
+  &quot;operator_sha256&quot;: &quot;af5c619146fdee697cbd23df3dd2d5a087f969361e4659e72ecf95bd95f67a95&quot;,
+  &quot;kind&quot;: &quot;fit_and_difference&quot;
+}</pre></details><details><summary>proposal authorize_lorentzian </summary><pre>{
+  &quot;event&quot;: &quot;proposal&quot;,
+  &quot;id&quot;: &quot;902c9717b5e7465980bc84be0bf5e22d&quot;,
+  &quot;stage&quot;: &quot;authorize_lorentzian&quot;,
+  &quot;proposal&quot;: {
+    &quot;source&quot;: &quot;not_requested&quot;,
+    &quot;gate&quot;: &quot;pause&quot;,
+    &quot;morphology&quot;: &quot;unclear&quot;,
+    &quot;reason&quot;: &quot;此阶段按本地规则检查，未请求视觉审查。&quot;,
+    &quot;evidence&quot;: [],
+    &quot;stage&quot;: &quot;authorize_lorentzian&quot;
+  },
+  &quot;evidence&quot;: [
+    {
+      &quot;id&quot;: &quot;before_lorentzian_7d9e6e1a4e&quot;,
+      &quot;operator_path&quot;: &quot;evidence\\before_lorentzian_7d9e6e1a4e_operator.png&quot;,
+      &quot;vlm_path&quot;: &quot;evidence\\before_lorentzian_7d9e6e1a4e_vlm.png&quot;,
+      &quot;sha256&quot;: &quot;08879935daea7371b3804fd95941043538d01938f6c9c44b0aefb0ee22dbbc17&quot;,
+      &quot;operator_sha256&quot;: &quot;af5c619146fdee697cbd23df3dd2d5a087f969361e4659e72ecf95bd95f67a95&quot;,
+      &quot;kind&quot;: &quot;fit_and_difference&quot;
+    }
+  ],
+  &quot;details&quot;: &quot;执行层前置检查：通过。仅在视觉明确认为当前拟合基本合理时测试Lorentzian X/Y；占位率固定。&quot;,
+  &quot;allow_accept&quot;: true,
+  &quot;automatic&quot;: true
+}</pre><p>操作者图：before_lorentzian_7d9e6e1a4e</p><img loading="lazy" src="evidence/before_lorentzian_7d9e6e1a4e_operator.png" alt="操作者图"></details><details><summary>automatic_decision authorize_lorentzian </summary><pre>{
+  &quot;event&quot;: &quot;automatic_decision&quot;,
+  &quot;stage&quot;: &quot;authorize_lorentzian&quot;,
+  &quot;action&quot;: &quot;accept&quot;,
+  &quot;proposal_adopted&quot;: false,
+  &quot;reason&quot;: &quot;numerical_physical_policy&quot;,
+  &quot;tolerant_mode&quot;: true,
+  &quot;background_shape&quot;: &quot;nonflat&quot;,
+  &quot;evidence_ids&quot;: [
+    &quot;before_lorentzian_7d9e6e1a4e&quot;
+  ]
+}</pre></details><details><summary>evidence_created  </summary><pre>{
+  &quot;event&quot;: &quot;evidence_created&quot;,
+  &quot;id&quot;: &quot;candidate_lorentzian_258477eeca&quot;,
+  &quot;operator_path&quot;: &quot;evidence\\candidate_lorentzian_258477eeca_operator.png&quot;,
+  &quot;vlm_path&quot;: &quot;evidence\\candidate_lorentzian_258477eeca_vlm.png&quot;,
+  &quot;sha256&quot;: &quot;9bd29b56d9ad82e005854b9e39f048cd013c9f56fb78aba3b09d2ac5844d539e&quot;,
+  &quot;operator_sha256&quot;: &quot;fa952ada65c942ab7e863a769333eef1ef42dbda6ba78e9bb1b1ee14eeddc5b6&quot;,
+  &quot;kind&quot;: &quot;fit_and_difference&quot;
+}</pre></details><details><summary>proposal anchor_lorentzian </summary><pre>{
+  &quot;event&quot;: &quot;proposal&quot;,
+  &quot;id&quot;: &quot;4f6f757358914801b46b8fbef1454a61&quot;,
+  &quot;stage&quot;: &quot;anchor_lorentzian&quot;,
+  &quot;proposal&quot;: {
+    &quot;source&quot;: &quot;not_requested&quot;,
+    &quot;gate&quot;: &quot;pause&quot;,
+    &quot;morphology&quot;: &quot;unclear&quot;,
+    &quot;reason&quot;: &quot;此阶段按本地规则检查，未请求视觉审查。&quot;,
+    &quot;evidence&quot;: [],
+    &quot;stage&quot;: &quot;anchor_lorentzian&quot;
+  },
+  &quot;evidence&quot;: [
+    {
+      &quot;id&quot;: &quot;candidate_lorentzian_258477eeca&quot;,
+      &quot;operator_path&quot;: &quot;evidence\\candidate_lorentzian_258477eeca_operator.png&quot;,
+      &quot;vlm_path&quot;: &quot;evidence\\candidate_lorentzian_258477eeca_vlm.png&quot;,
+      &quot;sha256&quot;: &quot;9bd29b56d9ad82e005854b9e39f048cd013c9f56fb78aba3b09d2ac5844d539e&quot;,
+      &quot;operator_sha256&quot;: &quot;fa952ada65c942ab7e863a769333eef1ef42dbda6ba78e9bb1b1ee14eeddc5b6&quot;,
+      &quot;kind&quot;: &quot;fit_and_difference&quot;
+    }
+  ],
+  &quot;details&quot;: &quot;组：Lorentzian X/Y。数值检查：参数触及 GSAS-II 边界并被冻结&quot;,
+  &quot;allow_accept&quot;: false,
+  &quot;automatic&quot;: true
+}</pre><p>操作者图：candidate_lorentzian_258477eeca</p><img loading="lazy" src="evidence/candidate_lorentzian_258477eeca_operator.png" alt="操作者图"></details><details><summary>automatic_decision anchor_lorentzian </summary><pre>{
+  &quot;event&quot;: &quot;automatic_decision&quot;,
+  &quot;stage&quot;: &quot;anchor_lorentzian&quot;,
+  &quot;action&quot;: &quot;rollback&quot;,
+  &quot;proposal_adopted&quot;: false,
+  &quot;reason&quot;: &quot;numerical_physical_policy&quot;,
+  &quot;tolerant_mode&quot;: true,
+  &quot;background_shape&quot;: &quot;nonflat&quot;,
+  &quot;evidence_ids&quot;: [
+    &quot;candidate_lorentzian_258477eeca&quot;
+  ]
+}</pre></details><details><summary>rollback_executed lorentzian </summary><pre>{
+  &quot;event&quot;: &quot;rollback_executed&quot;,
+  &quot;stage&quot;: &quot;lorentzian&quot;,
+  &quot;round&quot;: 1,
+  &quot;checkpoint&quot;: &quot;lorentzian_round1_before.gpx&quot;,
+  &quot;reason&quot;: &quot;参数触及 GSAS-II 边界并被冻结&quot;,
+  &quot;next_background_degree&quot;: 13
+}</pre></details><details><summary>evidence_created  </summary><pre>{
+  &quot;event&quot;: &quot;evidence_created&quot;,
+  &quot;id&quot;: &quot;before_lorentzian_f1321430a8&quot;,
+  &quot;operator_path&quot;: &quot;evidence\\before_lorentzian_f1321430a8_operator.png&quot;,
+  &quot;vlm_path&quot;: &quot;evidence\\before_lorentzian_f1321430a8_vlm.png&quot;,
+  &quot;sha256&quot;: &quot;08879935daea7371b3804fd95941043538d01938f6c9c44b0aefb0ee22dbbc17&quot;,
+  &quot;operator_sha256&quot;: &quot;af5c619146fdee697cbd23df3dd2d5a087f969361e4659e72ecf95bd95f67a95&quot;,
+  &quot;kind&quot;: &quot;fit_and_difference&quot;
+}</pre></details><details><summary>proposal authorize_lorentzian </summary><pre>{
+  &quot;event&quot;: &quot;proposal&quot;,
+  &quot;id&quot;: &quot;43236529b4144ebd836f74a68431aa6e&quot;,
+  &quot;stage&quot;: &quot;authorize_lorentzian&quot;,
+  &quot;proposal&quot;: {
+    &quot;source&quot;: &quot;not_requested&quot;,
+    &quot;gate&quot;: &quot;pause&quot;,
+    &quot;morphology&quot;: &quot;unclear&quot;,
+    &quot;reason&quot;: &quot;此阶段按本地规则检查，未请求视觉审查。&quot;,
+    &quot;evidence&quot;: [],
+    &quot;stage&quot;: &quot;authorize_lorentzian&quot;
+  },
+  &quot;evidence&quot;: [
+    {
+      &quot;id&quot;: &quot;before_lorentzian_f1321430a8&quot;,
+      &quot;operator_path&quot;: &quot;evidence\\before_lorentzian_f1321430a8_operator.png&quot;,
+      &quot;vlm_path&quot;: &quot;evidence\\before_lorentzian_f1321430a8_vlm.png&quot;,
+      &quot;sha256&quot;: &quot;08879935daea7371b3804fd95941043538d01938f6c9c44b0aefb0ee22dbbc17&quot;,
+      &quot;operator_sha256&quot;: &quot;af5c619146fdee697cbd23df3dd2d5a087f969361e4659e72ecf95bd95f67a95&quot;,
+      &quot;kind&quot;: &quot;fit_and_difference&quot;
+    }
+  ],
+  &quot;details&quot;: &quot;执行层前置检查：通过。仅在视觉明确认为当前拟合基本合理时测试Lorentzian X/Y；占位率固定。&quot;,
+  &quot;allow_accept&quot;: true,
+  &quot;automatic&quot;: true
+}</pre><p>操作者图：before_lorentzian_f1321430a8</p><img loading="lazy" src="evidence/before_lorentzian_f1321430a8_operator.png" alt="操作者图"></details><details><summary>automatic_decision authorize_lorentzian </summary><pre>{
+  &quot;event&quot;: &quot;automatic_decision&quot;,
+  &quot;stage&quot;: &quot;authorize_lorentzian&quot;,
+  &quot;action&quot;: &quot;accept&quot;,
+  &quot;proposal_adopted&quot;: false,
+  &quot;reason&quot;: &quot;numerical_physical_policy&quot;,
+  &quot;tolerant_mode&quot;: true,
+  &quot;background_shape&quot;: &quot;nonflat&quot;,
+  &quot;evidence_ids&quot;: [
+    &quot;before_lorentzian_f1321430a8&quot;
+  ]
+}</pre></details><details><summary>evidence_created  </summary><pre>{
+  &quot;event&quot;: &quot;evidence_created&quot;,
+  &quot;id&quot;: &quot;candidate_lorentzian_babc1457c0&quot;,
+  &quot;operator_path&quot;: &quot;evidence\\candidate_lorentzian_babc1457c0_operator.png&quot;,
+  &quot;vlm_path&quot;: &quot;evidence\\candidate_lorentzian_babc1457c0_vlm.png&quot;,
+  &quot;sha256&quot;: &quot;4c3a193b663823365ce9cc2292d0b7e3ce86e49c0324ee605bbd0e45ac16ed77&quot;,
+  &quot;operator_sha256&quot;: &quot;8c260e3d9801eec35b00304afe8a6748c6a80fdf3ba56c86a5598d4b8d6459d0&quot;,
+  &quot;kind&quot;: &quot;fit_and_difference&quot;
+}</pre></details><details><summary>proposal anchor_lorentzian </summary><pre>{
+  &quot;event&quot;: &quot;proposal&quot;,
+  &quot;id&quot;: &quot;0242426d85d44130a37c009055055444&quot;,
+  &quot;stage&quot;: &quot;anchor_lorentzian&quot;,
+  &quot;proposal&quot;: {
+    &quot;source&quot;: &quot;not_requested&quot;,
+    &quot;gate&quot;: &quot;pause&quot;,
+    &quot;morphology&quot;: &quot;unclear&quot;,
+    &quot;reason&quot;: &quot;此阶段按本地规则检查，未请求视觉审查。&quot;,
+    &quot;evidence&quot;: [],
+    &quot;stage&quot;: &quot;anchor_lorentzian&quot;
+  },
+  &quot;evidence&quot;: [
+    {
+      &quot;id&quot;: &quot;candidate_lorentzian_babc1457c0&quot;,
+      &quot;operator_path&quot;: &quot;evidence\\candidate_lorentzian_babc1457c0_operator.png&quot;,
+      &quot;vlm_path&quot;: &quot;evidence\\candidate_lorentzian_babc1457c0_vlm.png&quot;,
+      &quot;sha256&quot;: &quot;4c3a193b663823365ce9cc2292d0b7e3ce86e49c0324ee605bbd0e45ac16ed77&quot;,
+      &quot;operator_sha256&quot;: &quot;8c260e3d9801eec35b00304afe8a6748c6a80fdf3ba56c86a5598d4b8d6459d0&quot;,
+      &quot;kind&quot;: &quot;fit_and_difference&quot;
+    }
+  ],
+  &quot;details&quot;: &quot;组：Lorentzian X/Y。数值检查：通过；仍需审图确认&quot;,
+  &quot;allow_accept&quot;: true,
+  &quot;automatic&quot;: true
+}</pre><p>操作者图：candidate_lorentzian_babc1457c0</p><img loading="lazy" src="evidence/candidate_lorentzian_babc1457c0_operator.png" alt="操作者图"></details><details><summary>automatic_decision anchor_lorentzian </summary><pre>{
+  &quot;event&quot;: &quot;automatic_decision&quot;,
+  &quot;stage&quot;: &quot;anchor_lorentzian&quot;,
+  &quot;action&quot;: &quot;accept&quot;,
+  &quot;proposal_adopted&quot;: false,
+  &quot;reason&quot;: &quot;numerical_physical_policy&quot;,
+  &quot;tolerant_mode&quot;: true,
+  &quot;background_shape&quot;: &quot;nonflat&quot;,
+  &quot;evidence_ids&quot;: [
+    &quot;candidate_lorentzian_babc1457c0&quot;
+  ]
+}</pre></details><details><summary>evidence_created  </summary><pre>{
+  &quot;event&quot;: &quot;evidence_created&quot;,
+  &quot;id&quot;: &quot;local_peak_bfa19c138f&quot;,
+  &quot;operator_path&quot;: &quot;evidence\\local_peak_bfa19c138f_operator.png&quot;,
+  &quot;vlm_path&quot;: &quot;evidence\\local_peak_bfa19c138f_vlm.png&quot;,
+  &quot;sha256&quot;: &quot;312f08d2a81378f4dc320ca80aa84d10f13c507953e259786de2a3bfe5e6819b&quot;,
+  &quot;operator_sha256&quot;: &quot;3e773d603d3fdb46bb6d78641889a4f55a77ac3fee2e757f9a984bf4e628578d&quot;,
+  &quot;kind&quot;: &quot;independent_native_local_peak_fit&quot;
+}</pre></details><details><summary>evidence_created  </summary><pre>{
+  &quot;event&quot;: &quot;evidence_created&quot;,
+  &quot;id&quot;: &quot;local_peak_35b839013e&quot;,
+  &quot;operator_path&quot;: &quot;evidence\\local_peak_35b839013e_operator.png&quot;,
+  &quot;vlm_path&quot;: &quot;evidence\\local_peak_35b839013e_vlm.png&quot;,
+  &quot;sha256&quot;: &quot;b8193e80ab642122bb5b5339e171fa4afc1dbbb21c4d1e85117dd89dfdeb7a62&quot;,
+  &quot;operator_sha256&quot;: &quot;cb448da69400133fa52d40cee15335fbf1e4fc5bde0572db803ff95da9b5eeed&quot;,
+  &quot;kind&quot;: &quot;independent_native_local_peak_fit&quot;
+}</pre></details><details><summary>evidence_created  </summary><pre>{
+  &quot;event&quot;: &quot;evidence_created&quot;,
+  &quot;id&quot;: &quot;local_peak_ae5c55bddf&quot;,
+  &quot;operator_path&quot;: &quot;evidence\\local_peak_ae5c55bddf_operator.png&quot;,
+  &quot;vlm_path&quot;: &quot;evidence\\local_peak_ae5c55bddf_vlm.png&quot;,
+  &quot;sha256&quot;: &quot;f38d1a9f557734885cccf411bfc992d9492fc18afe1c040f9113d9e53ca58dba&quot;,
+  &quot;operator_sha256&quot;: &quot;d8f2d0d11915910e6db086b4d7c6ab046ef3d98654f16c409c3638a7cbce93e2&quot;,
+  &quot;kind&quot;: &quot;independent_native_local_peak_fit&quot;
+}</pre></details><details><summary>evidence_created  </summary><pre>{
+  &quot;event&quot;: &quot;evidence_created&quot;,
+  &quot;id&quot;: &quot;local_peak_b4113bb23d&quot;,
+  &quot;operator_path&quot;: &quot;evidence\\local_peak_b4113bb23d_operator.png&quot;,
+  &quot;vlm_path&quot;: &quot;evidence\\local_peak_b4113bb23d_vlm.png&quot;,
+  &quot;sha256&quot;: &quot;1f8a3c21fb9a099bc565e88e846714794f44b85631e34bd72376264939a80ff1&quot;,
+  &quot;operator_sha256&quot;: &quot;d837d6e456993a49478f02afaac198f7293c97fde0addb9505c67d78a2c55910&quot;,
+  &quot;kind&quot;: &quot;independent_native_local_peak_fit&quot;
+}</pre></details><details><summary>native_peak_diagnostics  </summary><pre>{
+  &quot;event&quot;: &quot;native_peak_diagnostics&quot;,
+  &quot;source&quot;: &quot;GSAS-II CIF reflection positions + independent native peak fits&quot;,
+  &quot;selected&quot;: 4,
+  &quot;isolation_threshold_relative_intensity&quot;: 0.03,
+  &quot;minimum_half_window_fwhm_ratio&quot;: 1.5,
+  &quot;local_rwp_limit&quot;: 20,
+  &quot;peaks&quot;: [
+    {
+      &quot;phase&quot;: &quot;Phase_3&quot;,
+      &quot;position&quot;: 27.866780047712236,
+      &quot;strength&quot;: 9217.127307638859,
+      &quot;half_window&quot;: 0.7125074127788878,
+      &quot;predicted_fwhm&quot;: 0.3774522529684148,
+      &quot;file&quot;: &quot;peak_diagnostics\\peak_1.gpx&quot;,
+      &quot;accepted&quot;: true,
+      &quot;errors&quot;: [],
+      &quot;local_rwp&quot;: 3.9582077928293615,
+      &quot;fitted_position&quot;: 27.855540474398698,
+      &quot;position_difference&quot;: -0.011239573313538642,
+      &quot;fitted_fwhm&quot;: 0.3314589820312836,
+      &quot;width_ratio&quot;: 0.8781481086006926,
+      &quot;position_esd&quot;: 0.008923742728606108
+    },
+    {
+      &quot;phase&quot;: &quot;Phase_1&quot;,
+      &quot;position&quot;: 81.63166496765939,
+      &quot;strength&quot;: 4378.23656941215,
+      &quot;half_window&quot;: 0.7692575357119893,
+      &quot;predicted_fwhm&quot;: 0.47697767521676304,
+      &quot;file&quot;: &quot;peak_diagnostics\\peak_2.gpx&quot;,
+      &quot;accepted&quot;: false,
+      &quot;errors&quot;: [
+        &quot;非物理局部峰参数&quot;
+      ],
+      &quot;local_rwp&quot;: 5.916147358172679,
+      &quot;fitted_position&quot;: 81.60892249099125,
+      &quot;position_difference&quot;: -0.02274247666814233,
+      &quot;fitted_fwhm&quot;: 0.3880775474740058,
+      &quot;width_ratio&quot;: 0.8136178434297654,
+      &quot;position_esd&quot;: 0.015167464806824045
+    },
+    {
+      &quot;phase&quot;: &quot;Phase_3&quot;,
+      &quot;position&quot;: 72.94643162347735,
+      &quot;strength&quot;: 3473.8118554043504,
+      &quot;half_window&quot;: 0.7770147984083793,
+      &quot;predicted_fwhm&quot;: 0.4499751107555027,
+      &quot;file&quot;: &quot;peak_diagnostics\\peak_3.gpx&quot;,
+      &quot;accepted&quot;: false,
+      &quot;errors&quot;: [
+        &quot;非物理局部峰参数&quot;
+      ],
+      &quot;local_rwp&quot;: 5.986007331705889,
+      &quot;fitted_position&quot;: 73.03850122886317,
+      &quot;position_difference&quot;: 0.09206960538581654,
+      &quot;fitted_fwhm&quot;: 0.3648518003693876,
+      &quot;width_ratio&quot;: 0.8108266249588912,
+      &quot;position_esd&quot;: 0.01759615283459459
+    },
+    {
+      &quot;phase&quot;: &quot;Phase_3&quot;,
+      &quot;position&quot;: 59.21643730344321,
+      &quot;strength&quot;: 3287.1317750321364,
+      &quot;half_window&quot;: 0.7193914946515719,
+      &quot;predicted_fwhm&quot;: 0.41780881842627465,
+      &quot;file&quot;: &quot;peak_diagnostics\\peak_4.gpx&quot;,
+      &quot;accepted&quot;: true,
+      &quot;errors&quot;: [],
+      &quot;local_rwp&quot;: 5.461109577780319,
+      &quot;fitted_position&quot;: 59.20199260015274,
+      &quot;position_difference&quot;: -0.0144447032904651,
+      &quot;fitted_fwhm&quot;: 0.30775761430097937,
+      &quot;width_ratio&quot;: 0.7365991351264056,
+      &quot;position_esd&quot;: 0.018431323667442427
+    }
+  ],
+  &quot;note&quot;: &quot;Isolation is screened against stronger calculated reflections; weak/unknown overlaps can remain. No new HKL assignment. Local peak fits do not alter the Rietveld model.&quot;,
+  &quot;evidence&quot;: [
+    {
+      &quot;id&quot;: &quot;local_peak_bfa19c138f&quot;,
+      &quot;operator_path&quot;: &quot;evidence\\local_peak_bfa19c138f_operator.png&quot;,
+      &quot;vlm_path&quot;: &quot;evidence\\local_peak_bfa19c138f_vlm.png&quot;,
+      &quot;sha256&quot;: &quot;312f08d2a81378f4dc320ca80aa84d10f13c507953e259786de2a3bfe5e6819b&quot;,
+      &quot;operator_sha256&quot;: &quot;3e773d603d3fdb46bb6d78641889a4f55a77ac3fee2e757f9a984bf4e628578d&quot;,
+      &quot;kind&quot;: &quot;independent_native_local_peak_fit&quot;
+    },
+    {
+      &quot;id&quot;: &quot;local_peak_35b839013e&quot;,
+      &quot;operator_path&quot;: &quot;evidence\\local_peak_35b839013e_operator.png&quot;,
+      &quot;vlm_path&quot;: &quot;evidence\\local_peak_35b839013e_vlm.png&quot;,
+      &quot;sha256&quot;: &quot;b8193e80ab642122bb5b5339e171fa4afc1dbbb21c4d1e85117dd89dfdeb7a62&quot;,
+      &quot;operator_sha256&quot;: &quot;cb448da69400133fa52d40cee15335fbf1e4fc5bde0572db803ff95da9b5eeed&quot;,
+      &quot;kind&quot;: &quot;independent_native_local_peak_fit&quot;
+    },
+    {
+      &quot;id&quot;: &quot;local_peak_ae5c55bddf&quot;,
+      &quot;operator_path&quot;: &quot;evidence\\local_peak_ae5c55bddf_operator.png&quot;,
+      &quot;vlm_path&quot;: &quot;evidence\\local_peak_ae5c55bddf_vlm.png&quot;,
+      &quot;sha256&quot;: &quot;f38d1a9f557734885cccf411bfc992d9492fc18afe1c040f9113d9e53ca58dba&quot;,
+      &quot;operator_sha256&quot;: &quot;d8f2d0d11915910e6db086b4d7c6ab046ef3d98654f16c409c3638a7cbce93e2&quot;,
+      &quot;kind&quot;: &quot;independent_native_local_peak_fit&quot;
+    },
+    {
+      &quot;id&quot;: &quot;local_peak_b4113bb23d&quot;,
+      &quot;operator_path&quot;: &quot;evidence\\local_peak_b4113bb23d_operator.png&quot;,
+      &quot;vlm_path&quot;: &quot;evidence\\local_peak_b4113bb23d_vlm.png&quot;,
+      &quot;sha256&quot;: &quot;1f8a3c21fb9a099bc565e88e846714794f44b85631e34bd72376264939a80ff1&quot;,
+      &quot;operator_sha256&quot;: &quot;d837d6e456993a49478f02afaac198f7293c97fde0addb9505c67d78a2c55910&quot;,
+      &quot;kind&quot;: &quot;independent_native_local_peak_fit&quot;
+    }
+  ]
+}</pre></details><details><summary>evidence_created  </summary><pre>{
+  &quot;event&quot;: &quot;evidence_created&quot;,
+  &quot;id&quot;: &quot;repair_before_6019aadc25&quot;,
+  &quot;operator_path&quot;: &quot;evidence\\repair_before_6019aadc25_operator.png&quot;,
+  &quot;vlm_path&quot;: &quot;evidence\\repair_before_6019aadc25_vlm.png&quot;,
+  &quot;sha256&quot;: &quot;4c3a193b663823365ce9cc2292d0b7e3ce86e49c0324ee605bbd0e45ac16ed77&quot;,
+  &quot;operator_sha256&quot;: &quot;8c260e3d9801eec35b00304afe8a6748c6a80fdf3ba56c86a5598d4b8d6459d0&quot;,
+  &quot;kind&quot;: &quot;fit_and_difference&quot;
+}</pre></details><details><summary>proposal repair_review_before </summary><pre>{
+  &quot;event&quot;: &quot;proposal&quot;,
+  &quot;id&quot;: &quot;12df508ff9de43e994ee624ef8fb46d3&quot;,
+  &quot;stage&quot;: &quot;repair_review_before&quot;,
+  &quot;proposal&quot;: {
+    &quot;gate&quot;: &quot;pause&quot;,
+    &quot;morphology&quot;: &quot;unclear&quot;,
+    &quot;suspicion&quot;: &quot;suspicious&quot;,
+    &quot;reason&quot;: &quot;视觉接口或响应校验失败：JSONDecodeError&quot;,
+    &quot;rollback_condition&quot;: &quot;等待可用的视觉证据。&quot;,
+    &quot;suggestion&quot;: &quot;check_profile&quot;,
+    &quot;evidence&quot;: [],
+    &quot;source&quot;: &quot;unavailable&quot;,
+    &quot;stage&quot;: &quot;repair_review_before&quot;
+  },
+  &quot;evidence&quot;: [
+    {
+      &quot;id&quot;: &quot;repair_before_6019aadc25&quot;,
+      &quot;operator_path&quot;: &quot;evidence\\repair_before_6019aadc25_operator.png&quot;,
+      &quot;vlm_path&quot;: &quot;evidence\\repair_before_6019aadc25_vlm.png&quot;,
+      &quot;sha256&quot;: &quot;4c3a193b663823365ce9cc2292d0b7e3ce86e49c0324ee605bbd0e45ac16ed77&quot;,
+      &quot;operator_sha256&quot;: &quot;8c260e3d9801eec35b00304afe8a6748c6a80fdf3ba56c86a5598d4b8d6459d0&quot;,
+      &quot;kind&quot;: &quot;fit_and_difference&quot;
+    },
+    {
+      &quot;id&quot;: &quot;local_peak_bfa19c138f&quot;,
+      &quot;operator_path&quot;: &quot;evidence\\local_peak_bfa19c138f_operator.png&quot;,
+      &quot;vlm_path&quot;: &quot;evidence\\local_peak_bfa19c138f_vlm.png&quot;,
+      &quot;sha256&quot;: &quot;312f08d2a81378f4dc320ca80aa84d10f13c507953e259786de2a3bfe5e6819b&quot;,
+      &quot;operator_sha256&quot;: &quot;3e773d603d3fdb46bb6d78641889a4f55a77ac3fee2e757f9a984bf4e628578d&quot;,
+      &quot;kind&quot;: &quot;independent_native_local_peak_fit&quot;
+    },
+    {
+      &quot;id&quot;: &quot;local_peak_35b839013e&quot;,
+      &quot;operator_path&quot;: &quot;evidence\\local_peak_35b839013e_operator.png&quot;,
+      &quot;vlm_path&quot;: &quot;evidence\\local_peak_35b839013e_vlm.png&quot;,
+      &quot;sha256&quot;: &quot;b8193e80ab642122bb5b5339e171fa4afc1dbbb21c4d1e85117dd89dfdeb7a62&quot;,
+      &quot;operator_sha256&quot;: &quot;cb448da69400133fa52d40cee15335fbf1e4fc5bde0572db803ff95da9b5eeed&quot;,
+      &quot;kind&quot;: &quot;independent_native_local_peak_fit&quot;
+    },
+    {
+      &quot;id&quot;: &quot;local_peak_ae5c55bddf&quot;,
+      &quot;operator_path&quot;: &quot;evidence\\local_peak_ae5c55bddf_operator.png&quot;,
+      &quot;vlm_path&quot;: &quot;evidence\\local_peak_ae5c55bddf_vlm.png&quot;,
+      &quot;sha256&quot;: &quot;f38d1a9f557734885cccf411bfc992d9492fc18afe1c040f9113d9e53ca58dba&quot;,
+      &quot;operator_sha256&quot;: &quot;d8f2d0d11915910e6db086b4d7c6ab046ef3d98654f16c409c3638a7cbce93e2&quot;,
+      &quot;kind&quot;: &quot;independent_native_local_peak_fit&quot;
+    },
+    {
+      &quot;id&quot;: &quot;local_peak_b4113bb23d&quot;,
+      &quot;operator_path&quot;: &quot;evidence\\local_peak_b4113bb23d_operator.png&quot;,
+      &quot;vlm_path&quot;: &quot;evidence\\local_peak_b4113bb23d_vlm.png&quot;,
+      &quot;sha256&quot;: &quot;1f8a3c21fb9a099bc565e88e846714794f44b85631e34bd72376264939a80ff1&quot;,
+      &quot;operator_sha256&quot;: &quot;d837d6e456993a49478f02afaac198f7293c97fde0addb9505c67d78a2c55910&quot;,
+      &quot;kind&quot;: &quot;independent_native_local_peak_fit&quot;
+    }
+  ],
+  &quot;details&quot;: &quot;完整Rietveld图与独立局部峰诊断。局部拟合不是相定量，不作新峰索引。仅判断峰位、峰宽、不对称与背景形态。&quot;,
+  &quot;allow_accept&quot;: true,
+  &quot;automatic&quot;: true
+}</pre><p>操作者图：repair_before_6019aadc25</p><img loading="lazy" src="evidence/repair_before_6019aadc25_operator.png" alt="操作者图"><p>操作者图：local_peak_bfa19c138f</p><img loading="lazy" src="evidence/local_peak_bfa19c138f_operator.png" alt="操作者图"><p>操作者图：local_peak_35b839013e</p><img loading="lazy" src="evidence/local_peak_35b839013e_operator.png" alt="操作者图"><p>操作者图：local_peak_ae5c55bddf</p><img loading="lazy" src="evidence/local_peak_ae5c55bddf_operator.png" alt="操作者图"><p>操作者图：local_peak_b4113bb23d</p><img loading="lazy" src="evidence/local_peak_b4113bb23d_operator.png" alt="操作者图"></details><details><summary>automatic_decision repair_review_before </summary><pre>{
+  &quot;event&quot;: &quot;automatic_decision&quot;,
+  &quot;stage&quot;: &quot;repair_review_before&quot;,
+  &quot;action&quot;: &quot;accept&quot;,
+  &quot;proposal_adopted&quot;: false,
+  &quot;reason&quot;: &quot;numerical_physical_policy&quot;,
+  &quot;tolerant_mode&quot;: true,
+  &quot;background_shape&quot;: &quot;nonflat&quot;,
+  &quot;evidence_ids&quot;: [
+    &quot;repair_before_6019aadc25&quot;,
+    &quot;local_peak_bfa19c138f&quot;,
+    &quot;local_peak_35b839013e&quot;,
+    &quot;local_peak_ae5c55bddf&quot;,
+    &quot;local_peak_b4113bb23d&quot;
+  ]
+}</pre></details><details><summary>repair_rollback  </summary><pre>{
+  &quot;event&quot;: &quot;repair_rollback&quot;,
+  &quot;kind&quot;: &quot;width&quot;,
+  &quot;checkpoint&quot;: &quot;residual_repair\\pass_1_width_before.gpx&quot;,
+  &quot;errors&quot;: [
+    &quot;参数触及 GSAS-II 边界并被冻结&quot;
+  ]
+}</pre></details><details><summary>evidence_created  </summary><pre>{
+  &quot;event&quot;: &quot;evidence_created&quot;,
+  &quot;id&quot;: &quot;repair_width_96be181408&quot;,
+  &quot;operator_path&quot;: &quot;evidence\\repair_width_96be181408_operator.png&quot;,
+  &quot;vlm_path&quot;: &quot;evidence\\repair_width_96be181408_vlm.png&quot;,
+  &quot;sha256&quot;: &quot;c270bbbbf94ae0867dc324a06248f62ebbe3593322e204b62b21ccdb2c9f047a&quot;,
+  &quot;operator_sha256&quot;: &quot;04293f23e171032f77dffe4669b4a08fa2b9077ff3b3f588975b389ac5969cb2&quot;,
+  &quot;kind&quot;: &quot;fit_and_difference&quot;
+}</pre></details><details><summary>repair_trial  </summary><pre>{
+  &quot;event&quot;: &quot;repair_trial&quot;,
+  &quot;pass&quot;: 1,
+  &quot;kind&quot;: &quot;width&quot;,
+  &quot;before_rwp&quot;: 5.665738700353735,
+  &quot;accepted&quot;: false,
+  &quot;history&quot;: [
+    {
+      &quot;iteration&quot;: 1,
+      &quot;rwp&quot;: 5.6384884950763325,
+      &quot;relative_change&quot;: null,
+      &quot;errors&quot;: [
+        &quot;参数触及 GSAS-II 边界并被冻结&quot;
+      ]
+    }
+  ],
+  &quot;after_rwp&quot;: 5.6384884950763325,
+  &quot;errors&quot;: [
+    &quot;参数触及 GSAS-II 边界并被冻结&quot;
+  ],
+  &quot;evidence&quot;: [
+    {
+      &quot;id&quot;: &quot;repair_width_96be181408&quot;,
+      &quot;operator_path&quot;: &quot;evidence\\repair_width_96be181408_operator.png&quot;,
+      &quot;vlm_path&quot;: &quot;evidence\\repair_width_96be181408_vlm.png&quot;,
+      &quot;sha256&quot;: &quot;c270bbbbf94ae0867dc324a06248f62ebbe3593322e204b62b21ccdb2c9f047a&quot;,
+      &quot;operator_sha256&quot;: &quot;04293f23e171032f77dffe4669b4a08fa2b9077ff3b3f588975b389ac5969cb2&quot;,
+      &quot;kind&quot;: &quot;fit_and_difference&quot;
+    }
+  ]
+}</pre></details><details><summary>evidence_created  </summary><pre>{
+  &quot;event&quot;: &quot;evidence_created&quot;,
+  &quot;id&quot;: &quot;repair_asymmetry_f1753b1cd2&quot;,
+  &quot;operator_path&quot;: &quot;evidence\\repair_asymmetry_f1753b1cd2_operator.png&quot;,
+  &quot;vlm_path&quot;: &quot;evidence\\repair_asymmetry_f1753b1cd2_vlm.png&quot;,
+  &quot;sha256&quot;: &quot;e336dc8528fbf03b7426287adc1368464d257d0ce29c83ba97b813b8023113e2&quot;,
+  &quot;operator_sha256&quot;: &quot;ccc020195c837564ea5c9bdbe17d56447954e9f9f5fbe12e19f64b5ad5cc8a8e&quot;,
+  &quot;kind&quot;: &quot;fit_and_difference&quot;
+}</pre></details><details><summary>repair_trial  </summary><pre>{
+  &quot;event&quot;: &quot;repair_trial&quot;,
+  &quot;pass&quot;: 1,
+  &quot;kind&quot;: &quot;asymmetry&quot;,
+  &quot;before_rwp&quot;: 5.665738700353735,
+  &quot;accepted&quot;: true,
+  &quot;history&quot;: [
+    {
+      &quot;iteration&quot;: 1,
+      &quot;rwp&quot;: 5.675075234355902,
+      &quot;relative_change&quot;: null,
+      &quot;errors&quot;: []
+    },
+    {
+      &quot;iteration&quot;: 2,
+      &quot;rwp&quot;: 5.664854131268672,
+      &quot;relative_change&quot;: 0.0018010515570530496,
+      &quot;errors&quot;: []
+    },
+    {
+      &quot;iteration&quot;: 3,
+      &quot;rwp&quot;: 5.664849390403096,
+      &quot;relative_change&quot;: 8.368910243230236e-07,
+      &quot;errors&quot;: []
+    }
+  ],
+  &quot;after_rwp&quot;: 5.664849390403096,
+  &quot;errors&quot;: [],
+  &quot;evidence&quot;: [
+    {
+      &quot;id&quot;: &quot;repair_asymmetry_f1753b1cd2&quot;,
+      &quot;operator_path&quot;: &quot;evidence\\repair_asymmetry_f1753b1cd2_operator.png&quot;,
+      &quot;vlm_path&quot;: &quot;evidence\\repair_asymmetry_f1753b1cd2_vlm.png&quot;,
+      &quot;sha256&quot;: &quot;e336dc8528fbf03b7426287adc1368464d257d0ce29c83ba97b813b8023113e2&quot;,
+      &quot;operator_sha256&quot;: &quot;ccc020195c837564ea5c9bdbe17d56447954e9f9f5fbe12e19f64b5ad5cc8a8e&quot;,
+      &quot;kind&quot;: &quot;fit_and_difference&quot;
+    }
+  ]
+}</pre></details><details><summary>evidence_created  </summary><pre>{
+  &quot;event&quot;: &quot;evidence_created&quot;,
+  &quot;id&quot;: &quot;repair_cell_recheck_116760ea8d&quot;,
+  &quot;operator_path&quot;: &quot;evidence\\repair_cell_recheck_116760ea8d_operator.png&quot;,
+  &quot;vlm_path&quot;: &quot;evidence\\repair_cell_recheck_116760ea8d_vlm.png&quot;,
+  &quot;sha256&quot;: &quot;36874b196ea8fb88c6498a9d7c58cb51b3b8323a87920db4d0eaaee852f5c80b&quot;,
+  &quot;operator_sha256&quot;: &quot;87cc0d58f452066429e4b0d17f05d2720d24dd48eb40907d6aea4c10822d44a1&quot;,
+  &quot;kind&quot;: &quot;fit_and_difference&quot;
+}</pre></details><details><summary>repair_trial  </summary><pre>{
+  &quot;event&quot;: &quot;repair_trial&quot;,
+  &quot;pass&quot;: 1,
+  &quot;kind&quot;: &quot;cell_recheck&quot;,
+  &quot;before_rwp&quot;: 5.664849390403096,
+  &quot;accepted&quot;: true,
+  &quot;history&quot;: [
+    {
+      &quot;iteration&quot;: 1,
+      &quot;rwp&quot;: 5.663649918629151,
+      &quot;relative_change&quot;: null,
+      &quot;errors&quot;: []
+    },
+    {
+      &quot;iteration&quot;: 2,
+      &quot;rwp&quot;: 5.663697678698275,
+      &quot;relative_change&quot;: 8.432736805878745e-06,
+      &quot;errors&quot;: []
+    },
+    {
+      &quot;iteration&quot;: 3,
+      &quot;rwp&quot;: 5.6637712068595105,
+      &quot;relative_change&quot;: 1.298235983035039e-05,
+      &quot;errors&quot;: []
+    }
+  ],
+  &quot;after_rwp&quot;: 5.6637712068595105,
+  &quot;errors&quot;: [],
+  &quot;evidence&quot;: [
+    {
+      &quot;id&quot;: &quot;repair_cell_recheck_116760ea8d&quot;,
+      &quot;operator_path&quot;: &quot;evidence\\repair_cell_recheck_116760ea8d_operator.png&quot;,
+      &quot;vlm_path&quot;: &quot;evidence\\repair_cell_recheck_116760ea8d_vlm.png&quot;,
+      &quot;sha256&quot;: &quot;36874b196ea8fb88c6498a9d7c58cb51b3b8323a87920db4d0eaaee852f5c80b&quot;,
+      &quot;operator_sha256&quot;: &quot;87cc0d58f452066429e4b0d17f05d2720d24dd48eb40907d6aea4c10822d44a1&quot;,
+      &quot;kind&quot;: &quot;fit_and_difference&quot;
+    }
+  ]
+}</pre></details><details><summary>evidence_created  </summary><pre>{
+  &quot;event&quot;: &quot;evidence_created&quot;,
+  &quot;id&quot;: &quot;repair_background_scale_e8099d4c42&quot;,
+  &quot;operator_path&quot;: &quot;evidence\\repair_background_scale_e8099d4c42_operator.png&quot;,
+  &quot;vlm_path&quot;: &quot;evidence\\repair_background_scale_e8099d4c42_vlm.png&quot;,
+  &quot;sha256&quot;: &quot;1bc4a2997d02cfcd3642d927fe23175b6bff50affea29a84dc3a561141ef306d&quot;,
+  &quot;operator_sha256&quot;: &quot;cf42b8a8019a5063f205f2d051d16494b3f359afbe4c11fcaebdc44582a37394&quot;,
+  &quot;kind&quot;: &quot;fit_and_difference&quot;
+}</pre></details><details><summary>repair_trial  </summary><pre>{
+  &quot;event&quot;: &quot;repair_trial&quot;,
+  &quot;pass&quot;: 1,
+  &quot;kind&quot;: &quot;background_scale&quot;,
+  &quot;before_rwp&quot;: 5.6637712068595105,
+  &quot;accepted&quot;: true,
+  &quot;history&quot;: [
+    {
+      &quot;iteration&quot;: 1,
+      &quot;rwp&quot;: 5.641207219944324,
+      &quot;relative_change&quot;: null,
+      &quot;errors&quot;: []
+    },
+    {
+      &quot;iteration&quot;: 2,
+      &quot;rwp&quot;: 5.641207219944325,
+      &quot;relative_change&quot;: 1.5744474277775088e-16,
+      &quot;errors&quot;: []
+    },
+    {
+      &quot;iteration&quot;: 3,
+      &quot;rwp&quot;: 5.641207219944325,
+      &quot;relative_change&quot;: 0.0,
+      &quot;errors&quot;: []
+    }
+  ],
+  &quot;after_rwp&quot;: 5.641207219944325,
+  &quot;errors&quot;: [],
+  &quot;evidence&quot;: [
+    {
+      &quot;id&quot;: &quot;repair_background_scale_e8099d4c42&quot;,
+      &quot;operator_path&quot;: &quot;evidence\\repair_background_scale_e8099d4c42_operator.png&quot;,
+      &quot;vlm_path&quot;: &quot;evidence\\repair_background_scale_e8099d4c42_vlm.png&quot;,
+      &quot;sha256&quot;: &quot;1bc4a2997d02cfcd3642d927fe23175b6bff50affea29a84dc3a561141ef306d&quot;,
+      &quot;operator_sha256&quot;: &quot;cf42b8a8019a5063f205f2d051d16494b3f359afbe4c11fcaebdc44582a37394&quot;,
+      &quot;kind&quot;: &quot;fit_and_difference&quot;
+    }
+  ]
+}</pre></details><details><summary>evidence_created  </summary><pre>{
+  &quot;event&quot;: &quot;evidence_created&quot;,
+  &quot;id&quot;: &quot;repair_pass1_f2364c1799&quot;,
+  &quot;operator_path&quot;: &quot;evidence\\repair_pass1_f2364c1799_operator.png&quot;,
+  &quot;vlm_path&quot;: &quot;evidence\\repair_pass1_f2364c1799_vlm.png&quot;,
+  &quot;sha256&quot;: &quot;1bc4a2997d02cfcd3642d927fe23175b6bff50affea29a84dc3a561141ef306d&quot;,
+  &quot;operator_sha256&quot;: &quot;cf42b8a8019a5063f205f2d051d16494b3f359afbe4c11fcaebdc44582a37394&quot;,
+  &quot;kind&quot;: &quot;fit_and_difference&quot;
+}</pre></details><details><summary>proposal repair_review_after </summary><pre>{
+  &quot;event&quot;: &quot;proposal&quot;,
+  &quot;id&quot;: &quot;ee795cf8011e44d98dc639635dd508b0&quot;,
+  &quot;stage&quot;: &quot;repair_review_after&quot;,
+  &quot;proposal&quot;: {
+    &quot;gate&quot;: &quot;pause&quot;,
+    &quot;morphology&quot;: &quot;unclear&quot;,
+    &quot;suspicion&quot;: &quot;suspicious&quot;,
+    &quot;reason&quot;: &quot;视觉接口或响应校验失败：JSONDecodeError&quot;,
+    &quot;rollback_condition&quot;: &quot;等待可用的视觉证据。&quot;,
+    &quot;suggestion&quot;: &quot;check_profile&quot;,
+    &quot;evidence&quot;: [],
+    &quot;source&quot;: &quot;unavailable&quot;,
+    &quot;stage&quot;: &quot;repair_review_after&quot;
+  },
+  &quot;evidence&quot;: [
+    {
+      &quot;id&quot;: &quot;repair_pass1_f2364c1799&quot;,
+      &quot;operator_path&quot;: &quot;evidence\\repair_pass1_f2364c1799_operator.png&quot;,
+      &quot;vlm_path&quot;: &quot;evidence\\repair_pass1_f2364c1799_vlm.png&quot;,
+      &quot;sha256&quot;: &quot;1bc4a2997d02cfcd3642d927fe23175b6bff50affea29a84dc3a561141ef306d&quot;,
+      &quot;operator_sha256&quot;: &quot;cf42b8a8019a5063f205f2d051d16494b3f359afbe4c11fcaebdc44582a37394&quot;,
+      &quot;kind&quot;: &quot;fit_and_difference&quot;
+    }
+  ],
+  &quot;details&quot;: &quot;首轮修正后，请指出剩余最值得复试的一类残差。&quot;,
+  &quot;allow_accept&quot;: true,
+  &quot;automatic&quot;: true
+}</pre><p>操作者图：repair_pass1_f2364c1799</p><img loading="lazy" src="evidence/repair_pass1_f2364c1799_operator.png" alt="操作者图"></details><details><summary>automatic_decision repair_review_after </summary><pre>{
+  &quot;event&quot;: &quot;automatic_decision&quot;,
+  &quot;stage&quot;: &quot;repair_review_after&quot;,
+  &quot;action&quot;: &quot;accept&quot;,
+  &quot;proposal_adopted&quot;: false,
+  &quot;reason&quot;: &quot;numerical_physical_policy&quot;,
+  &quot;tolerant_mode&quot;: true,
+  &quot;background_shape&quot;: &quot;nonflat&quot;,
+  &quot;evidence_ids&quot;: [
+    &quot;repair_pass1_f2364c1799&quot;
+  ]
+}</pre></details><details><summary>repair_completed  </summary><pre>{
+  &quot;event&quot;: &quot;repair_completed&quot;,
+  &quot;status&quot;: &quot;finished&quot;,
+  &quot;baseline_rwp&quot;: 5.665738700353735,
+  &quot;trials&quot;: [
+    {
+      &quot;pass&quot;: 1,
+      &quot;kind&quot;: &quot;width&quot;,
+      &quot;before_rwp&quot;: 5.665738700353735,
+      &quot;accepted&quot;: false,
+      &quot;history&quot;: [
+        {
+          &quot;iteration&quot;: 1,
+          &quot;rwp&quot;: 5.6384884950763325,
+          &quot;relative_change&quot;: null,
+          &quot;errors&quot;: [
+            &quot;参数触及 GSAS-II 边界并被冻结&quot;
+          ]
+        }
+      ],
+      &quot;after_rwp&quot;: 5.6384884950763325,
+      &quot;errors&quot;: [
+        &quot;参数触及 GSAS-II 边界并被冻结&quot;
+      ],
+      &quot;evidence&quot;: [
+        {
+          &quot;id&quot;: &quot;repair_width_96be181408&quot;,
+          &quot;operator_path&quot;: &quot;evidence\\repair_width_96be181408_operator.png&quot;,
+          &quot;vlm_path&quot;: &quot;evidence\\repair_width_96be181408_vlm.png&quot;,
+          &quot;sha256&quot;: &quot;c270bbbbf94ae0867dc324a06248f62ebbe3593322e204b62b21ccdb2c9f047a&quot;,
+          &quot;operator_sha256&quot;: &quot;04293f23e171032f77dffe4669b4a08fa2b9077ff3b3f588975b389ac5969cb2&quot;,
+          &quot;kind&quot;: &quot;fit_and_difference&quot;
+        }
+      ]
+    },
+    {
+      &quot;pass&quot;: 1,
+      &quot;kind&quot;: &quot;asymmetry&quot;,
+      &quot;before_rwp&quot;: 5.665738700353735,
+      &quot;accepted&quot;: true,
+      &quot;history&quot;: [
+        {
+          &quot;iteration&quot;: 1,
+          &quot;rwp&quot;: 5.675075234355902,
+          &quot;relative_change&quot;: null,
+          &quot;errors&quot;: []
+        },
+        {
+          &quot;iteration&quot;: 2,
+          &quot;rwp&quot;: 5.664854131268672,
+          &quot;relative_change&quot;: 0.0018010515570530496,
+          &quot;errors&quot;: []
+        },
+        {
+          &quot;iteration&quot;: 3,
+          &quot;rwp&quot;: 5.664849390403096,
+          &quot;relative_change&quot;: 8.368910243230236e-07,
+          &quot;errors&quot;: []
+        }
+      ],
+      &quot;after_rwp&quot;: 5.664849390403096,
+      &quot;errors&quot;: [],
+      &quot;evidence&quot;: [
+        {
+          &quot;id&quot;: &quot;repair_asymmetry_f1753b1cd2&quot;,
+          &quot;operator_path&quot;: &quot;evidence\\repair_asymmetry_f1753b1cd2_operator.png&quot;,
+          &quot;vlm_path&quot;: &quot;evidence\\repair_asymmetry_f1753b1cd2_vlm.png&quot;,
+          &quot;sha256&quot;: &quot;e336dc8528fbf03b7426287adc1368464d257d0ce29c83ba97b813b8023113e2&quot;,
+          &quot;operator_sha256&quot;: &quot;ccc020195c837564ea5c9bdbe17d56447954e9f9f5fbe12e19f64b5ad5cc8a8e&quot;,
+          &quot;kind&quot;: &quot;fit_and_difference&quot;
+        }
+      ]
+    },
+    {
+      &quot;pass&quot;: 1,
+      &quot;kind&quot;: &quot;cell_recheck&quot;,
+      &quot;before_rwp&quot;: 5.664849390403096,
+      &quot;accepted&quot;: true,
+      &quot;history&quot;: [
+        {
+          &quot;iteration&quot;: 1,
+          &quot;rwp&quot;: 5.663649918629151,
+          &quot;relative_change&quot;: null,
+          &quot;errors&quot;: []
+        },
+        {
+          &quot;iteration&quot;: 2,
+          &quot;rwp&quot;: 5.663697678698275,
+          &quot;relative_change&quot;: 8.432736805878745e-06,
+          &quot;errors&quot;: []
+        },
+        {
+          &quot;iteration&quot;: 3,
+          &quot;rwp&quot;: 5.6637712068595105,
+          &quot;relative_change&quot;: 1.298235983035039e-05,
+          &quot;errors&quot;: []
+        }
+      ],
+      &quot;after_rwp&quot;: 5.6637712068595105,
+      &quot;errors&quot;: [],
+      &quot;evidence&quot;: [
+        {
+          &quot;id&quot;: &quot;repair_cell_recheck_116760ea8d&quot;,
+          &quot;operator_path&quot;: &quot;evidence\\repair_cell_recheck_116760ea8d_operator.png&quot;,
+          &quot;vlm_path&quot;: &quot;evidence\\repair_cell_recheck_116760ea8d_vlm.png&quot;,
+          &quot;sha256&quot;: &quot;36874b196ea8fb88c6498a9d7c58cb51b3b8323a87920db4d0eaaee852f5c80b&quot;,
+          &quot;operator_sha256&quot;: &quot;87cc0d58f452066429e4b0d17f05d2720d24dd48eb40907d6aea4c10822d44a1&quot;,
+          &quot;kind&quot;: &quot;fit_and_difference&quot;
+        }
+      ]
+    },
+    {
+      &quot;pass&quot;: 1,
+      &quot;kind&quot;: &quot;background_scale&quot;,
+      &quot;before_rwp&quot;: 5.6637712068595105,
+      &quot;accepted&quot;: true,
+      &quot;history&quot;: [
+        {
+          &quot;iteration&quot;: 1,
+          &quot;rwp&quot;: 5.641207219944324,
+          &quot;relative_change&quot;: null,
+          &quot;errors&quot;: []
+        },
+        {
+          &quot;iteration&quot;: 2,
+          &quot;rwp&quot;: 5.641207219944325,
+          &quot;relative_change&quot;: 1.5744474277775088e-16,
+          &quot;errors&quot;: []
+        },
+        {
+          &quot;iteration&quot;: 3,
+          &quot;rwp&quot;: 5.641207219944325,
+          &quot;relative_change&quot;: 0.0,
+          &quot;errors&quot;: []
+        }
+      ],
+      &quot;after_rwp&quot;: 5.641207219944325,
+      &quot;errors&quot;: [],
+      &quot;evidence&quot;: [
+        {
+          &quot;id&quot;: &quot;repair_background_scale_e8099d4c42&quot;,
+          &quot;operator_path&quot;: &quot;evidence\\repair_background_scale_e8099d4c42_operator.png&quot;,
+          &quot;vlm_path&quot;: &quot;evidence\\repair_background_scale_e8099d4c42_vlm.png&quot;,
+          &quot;sha256&quot;: &quot;1bc4a2997d02cfcd3642d927fe23175b6bff50affea29a84dc3a561141ef306d&quot;,
+          &quot;operator_sha256&quot;: &quot;cf42b8a8019a5063f205f2d051d16494b3f359afbe4c11fcaebdc44582a37394&quot;,
+          &quot;kind&quot;: &quot;fit_and_difference&quot;
+        }
+      ]
+    }
+  ],
+  &quot;max_passes&quot;: 2,
+  &quot;position_issue&quot;: false,
+  &quot;width_issue&quot;: true,
+  &quot;position_pattern&quot;: &quot;no significant isolated-peak offset detected&quot;,
+  &quot;diagnostic_usable_peaks&quot;: 2,
+  &quot;plan&quot;: [
+    &quot;width&quot;,
+    &quot;asymmetry&quot;,
+    &quot;cell_recheck&quot;,
+    &quot;background_scale&quot;
+  ],
+  &quot;zero_reference&quot;: &quot;imported instrument value; alternative displacement hypothesis, not a calibration&quot;,
+  &quot;final_rwp&quot;: 5.641207219944325,
+  &quot;review_gate&quot;: &quot;pause&quot;,
+  &quot;review_source&quot;: &quot;unavailable&quot;,
+  &quot;review_reason&quot;: &quot;视觉接口或响应校验失败：JSONDecodeError&quot;
+}</pre></details><details><summary>evidence_created  </summary><pre>{
+  &quot;event&quot;: &quot;evidence_created&quot;,
+  &quot;id&quot;: &quot;before_coordinates_5dd0f4d435&quot;,
+  &quot;operator_path&quot;: &quot;evidence\\before_coordinates_5dd0f4d435_operator.png&quot;,
+  &quot;vlm_path&quot;: &quot;evidence\\before_coordinates_5dd0f4d435_vlm.png&quot;,
+  &quot;sha256&quot;: &quot;1bc4a2997d02cfcd3642d927fe23175b6bff50affea29a84dc3a561141ef306d&quot;,
+  &quot;operator_sha256&quot;: &quot;cf42b8a8019a5063f205f2d051d16494b3f359afbe4c11fcaebdc44582a37394&quot;,
+  &quot;kind&quot;: &quot;fit_and_difference&quot;
+}</pre></details><details><summary>proposal authorize_coordinates </summary><pre>{
+  &quot;event&quot;: &quot;proposal&quot;,
+  &quot;id&quot;: &quot;1ac39e5131134fc2928456106b4bd0ab&quot;,
+  &quot;stage&quot;: &quot;authorize_coordinates&quot;,
+  &quot;proposal&quot;: {
+    &quot;gate&quot;: &quot;pause&quot;,
+    &quot;morphology&quot;: &quot;unclear&quot;,
+    &quot;suspicion&quot;: &quot;suspicious&quot;,
+    &quot;reason&quot;: &quot;视觉接口或响应校验失败：JSONDecodeError 本次运行已暂停后续联网审查。&quot;,
+    &quot;rollback_condition&quot;: &quot;等待可用的视觉证据。&quot;,
+    &quot;suggestion&quot;: &quot;check_profile&quot;,
+    &quot;evidence&quot;: [],
+    &quot;source&quot;: &quot;unavailable&quot;,
+    &quot;stage&quot;: &quot;authorize_coordinates&quot;
+  },
+  &quot;evidence&quot;: [
+    {
+      &quot;id&quot;: &quot;before_coordinates_5dd0f4d435&quot;,
+      &quot;operator_path&quot;: &quot;evidence\\before_coordinates_5dd0f4d435_operator.png&quot;,
+      &quot;vlm_path&quot;: &quot;evidence\\before_coordinates_5dd0f4d435_vlm.png&quot;,
+      &quot;sha256&quot;: &quot;1bc4a2997d02cfcd3642d927fe23175b6bff50affea29a84dc3a561141ef306d&quot;,
+      &quot;operator_sha256&quot;: &quot;cf42b8a8019a5063f205f2d051d16494b3f359afbe4c11fcaebdc44582a37394&quot;,
+      &quot;kind&quot;: &quot;fit_and_difference&quot;
+    }
+  ],
+  &quot;details&quot;: &quot;执行层前置检查：通过。仅在视觉明确认为当前拟合基本合理时测试原子坐标；占位率固定。&quot;,
+  &quot;allow_accept&quot;: true,
+  &quot;automatic&quot;: true
+}</pre><p>操作者图：before_coordinates_5dd0f4d435</p><img loading="lazy" src="evidence/before_coordinates_5dd0f4d435_operator.png" alt="操作者图"></details><details><summary>automatic_decision authorize_coordinates </summary><pre>{
+  &quot;event&quot;: &quot;automatic_decision&quot;,
+  &quot;stage&quot;: &quot;authorize_coordinates&quot;,
+  &quot;action&quot;: &quot;rollback&quot;,
+  &quot;proposal_adopted&quot;: false,
+  &quot;reason&quot;: &quot;vlm_unavailable&quot;,
+  &quot;tolerant_mode&quot;: true,
+  &quot;background_shape&quot;: &quot;nonflat&quot;,
+  &quot;evidence_ids&quot;: [
+    &quot;before_coordinates_5dd0f4d435&quot;
+  ]
+}</pre></details><details><summary>evidence_created  </summary><pre>{
+  &quot;event&quot;: &quot;evidence_created&quot;,
+  &quot;id&quot;: &quot;before_thermal_7f2aee0d30&quot;,
+  &quot;operator_path&quot;: &quot;evidence\\before_thermal_7f2aee0d30_operator.png&quot;,
+  &quot;vlm_path&quot;: &quot;evidence\\before_thermal_7f2aee0d30_vlm.png&quot;,
+  &quot;sha256&quot;: &quot;1bc4a2997d02cfcd3642d927fe23175b6bff50affea29a84dc3a561141ef306d&quot;,
+  &quot;operator_sha256&quot;: &quot;cf42b8a8019a5063f205f2d051d16494b3f359afbe4c11fcaebdc44582a37394&quot;,
+  &quot;kind&quot;: &quot;fit_and_difference&quot;
+}</pre></details><details><summary>proposal authorize_thermal </summary><pre>{
+  &quot;event&quot;: &quot;proposal&quot;,
+  &quot;id&quot;: &quot;529291d1d92d4065b621af78faee5a5c&quot;,
+  &quot;stage&quot;: &quot;authorize_thermal&quot;,
+  &quot;proposal&quot;: {
+    &quot;gate&quot;: &quot;pause&quot;,
+    &quot;morphology&quot;: &quot;unclear&quot;,
+    &quot;suspicion&quot;: &quot;suspicious&quot;,
+    &quot;reason&quot;: &quot;视觉接口或响应校验失败：JSONDecodeError 本次运行已暂停后续联网审查。&quot;,
+    &quot;rollback_condition&quot;: &quot;等待可用的视觉证据。&quot;,
+    &quot;suggestion&quot;: &quot;check_profile&quot;,
+    &quot;evidence&quot;: [],
+    &quot;source&quot;: &quot;unavailable&quot;,
+    &quot;stage&quot;: &quot;authorize_thermal&quot;
+  },
+  &quot;evidence&quot;: [
+    {
+      &quot;id&quot;: &quot;before_thermal_7f2aee0d30&quot;,
+      &quot;operator_path&quot;: &quot;evidence\\before_thermal_7f2aee0d30_operator.png&quot;,
+      &quot;vlm_path&quot;: &quot;evidence\\before_thermal_7f2aee0d30_vlm.png&quot;,
+      &quot;sha256&quot;: &quot;1bc4a2997d02cfcd3642d927fe23175b6bff50affea29a84dc3a561141ef306d&quot;,
+      &quot;operator_sha256&quot;: &quot;cf42b8a8019a5063f205f2d051d16494b3f359afbe4c11fcaebdc44582a37394&quot;,
+      &quot;kind&quot;: &quot;fit_and_difference&quot;
+    }
+  ],
+  &quot;details&quot;: &quot;执行层前置检查：原子坐标组尚未通过数值、物理与视觉复审。仅在视觉明确认为当前拟合基本合理时测试同相共享 Uiso；占位率固定。&quot;,
+  &quot;allow_accept&quot;: false,
+  &quot;automatic&quot;: true
+}</pre><p>操作者图：before_thermal_7f2aee0d30</p><img loading="lazy" src="evidence/before_thermal_7f2aee0d30_operator.png" alt="操作者图"></details><details><summary>automatic_decision authorize_thermal </summary><pre>{
+  &quot;event&quot;: &quot;automatic_decision&quot;,
+  &quot;stage&quot;: &quot;authorize_thermal&quot;,
+  &quot;action&quot;: &quot;rollback&quot;,
+  &quot;proposal_adopted&quot;: false,
+  &quot;reason&quot;: &quot;native_or_prerequisite_failure&quot;,
+  &quot;tolerant_mode&quot;: true,
+  &quot;background_shape&quot;: &quot;nonflat&quot;,
+  &quot;evidence_ids&quot;: [
+    &quot;before_thermal_7f2aee0d30&quot;
+  ]
+}</pre></details><details><summary>evidence_created  </summary><pre>{
+  &quot;event&quot;: &quot;evidence_created&quot;,
+  &quot;id&quot;: &quot;final_a20a9d74ee&quot;,
+  &quot;operator_path&quot;: &quot;evidence\\final_a20a9d74ee_operator.png&quot;,
+  &quot;vlm_path&quot;: &quot;evidence\\final_a20a9d74ee_vlm.png&quot;,
+  &quot;sha256&quot;: &quot;1bc4a2997d02cfcd3642d927fe23175b6bff50affea29a84dc3a561141ef306d&quot;,
+  &quot;operator_sha256&quot;: &quot;cf42b8a8019a5063f205f2d051d16494b3f359afbe4c11fcaebdc44582a37394&quot;,
+  &quot;kind&quot;: &quot;fit_and_difference&quot;
+}</pre></details><details><summary>proposal final_review </summary><pre>{
+  &quot;event&quot;: &quot;proposal&quot;,
+  &quot;id&quot;: &quot;db890b9aa3c145bbb79263c8e551718d&quot;,
+  &quot;stage&quot;: &quot;final_review&quot;,
+  &quot;proposal&quot;: {
+    &quot;gate&quot;: &quot;pause&quot;,
+    &quot;morphology&quot;: &quot;unclear&quot;,
+    &quot;suspicion&quot;: &quot;suspicious&quot;,
+    &quot;reason&quot;: &quot;视觉接口或响应校验失败：JSONDecodeError 本次运行已暂停后续联网审查。&quot;,
+    &quot;rollback_condition&quot;: &quot;等待可用的视觉证据。&quot;,
+    &quot;suggestion&quot;: &quot;check_profile&quot;,
+    &quot;evidence&quot;: [],
+    &quot;source&quot;: &quot;unavailable&quot;,
+    &quot;stage&quot;: &quot;final_review&quot;,
+    &quot;visual_passed&quot;: false
+  },
+  &quot;evidence&quot;: [
+    {
+      &quot;id&quot;: &quot;final_a20a9d74ee&quot;,
+      &quot;operator_path&quot;: &quot;evidence\\final_a20a9d74ee_operator.png&quot;,
+      &quot;vlm_path&quot;: &quot;evidence\\final_a20a9d74ee_vlm.png&quot;,
+      &quot;sha256&quot;: &quot;1bc4a2997d02cfcd3642d927fe23175b6bff50affea29a84dc3a561141ef306d&quot;,
+      &quot;operator_sha256&quot;: &quot;cf42b8a8019a5063f205f2d051d16494b3f359afbe4c11fcaebdc44582a37394&quot;,
+      &quot;kind&quot;: &quot;fit_and_difference&quot;
+    }
+  ],
+  &quot;details&quot;: &quot;单谱终检。未实现序列演化审查。只有数值及物理检查通过时才允许最终接受；Rwp合理性由操作者结合数据判断。&quot;,
+  &quot;allow_accept&quot;: true,
+  &quot;automatic&quot;: true
+}</pre><p>操作者图：final_a20a9d74ee</p><img loading="lazy" src="evidence/final_a20a9d74ee_operator.png" alt="操作者图"></details><details><summary>automatic_decision final_review </summary><pre>{
+  &quot;event&quot;: &quot;automatic_decision&quot;,
+  &quot;stage&quot;: &quot;final_review&quot;,
+  &quot;action&quot;: &quot;rollback&quot;,
+  &quot;proposal_adopted&quot;: false,
+  &quot;reason&quot;: &quot;final_review_with_minor_residuals_allowed&quot;,
+  &quot;tolerant_mode&quot;: true,
+  &quot;background_shape&quot;: &quot;nonflat&quot;,
+  &quot;evidence_ids&quot;: [
+    &quot;final_a20a9d74ee&quot;
+  ]
+}</pre></details><details><summary>evidence_created  </summary><pre>{
+  &quot;event&quot;: &quot;evidence_created&quot;,
+  &quot;id&quot;: &quot;delivered_63a8188c9b&quot;,
+  &quot;operator_path&quot;: &quot;evidence\\delivered_63a8188c9b_operator.png&quot;,
+  &quot;vlm_path&quot;: &quot;evidence\\delivered_63a8188c9b_vlm.png&quot;,
+  &quot;sha256&quot;: &quot;1bc4a2997d02cfcd3642d927fe23175b6bff50affea29a84dc3a561141ef306d&quot;,
+  &quot;operator_sha256&quot;: &quot;cf42b8a8019a5063f205f2d051d16494b3f359afbe4c11fcaebdc44582a37394&quot;,
+  &quot;kind&quot;: &quot;fit_and_difference&quot;
+}</pre></details><details><summary>所有最终参数</summary><div class="scroll" id="parameters"><table><tr><th>类别</th><th>参数</th><th>最终值</th><th>精修状态</th><th>标准不确定度</th><th>单位</th></tr><tr><td>native</td><td>0:0:BabA</td><td>0.0</td><td>fixed or constrained/derived</td><td>None</td><td>GSAS-II native</td></tr><tr><td>native</td><td>0:0:BabU</td><td>0.0</td><td>fixed or constrained/derived</td><td>None</td><td>GSAS-II native</td></tr><tr><td>native</td><td>0:0:D11</td><td>0.0</td><td>fixed or constrained/derived</td><td>None</td><td>GSAS-II native</td></tr><tr><td>native</td><td>0:0:Extinction</td><td>0.0</td><td>fixed or constrained/derived</td><td>None</td><td>GSAS-II native</td></tr><tr><td>native</td><td>0:0:LayerDisp</td><td>0.0</td><td>fixed or constrained/derived</td><td>None</td><td>GSAS-II native</td></tr><tr><td>native</td><td>0:0:LeBail</td><td>False</td><td>fixed or constrained/derived</td><td>None</td><td>GSAS-II native</td></tr><tr><td>native</td><td>0:0:MD</td><td>1.0</td><td>fixed or constrained/derived</td><td>None</td><td>GSAS-II native</td></tr><tr><td>native</td><td>0:0:Mustrain;i</td><td>1000.0</td><td>fixed or constrained/derived</td><td>None</td><td>GSAS-II native</td></tr><tr><td>native</td><td>0:0:Mustrain;mx</td><td>1.0</td><td>fixed or constrained/derived</td><td>None</td><td>GSAS-II native</td></tr><tr><td>native</td><td>0:0:Scale</td><td>3.860390769515353</td><td>independent refined</td><td>0.024477582765522168</td><td>GSAS-II native</td></tr><tr><td>native</td><td>0:0:Size;i</td><td>1.0</td><td>fixed or constrained/derived</td><td>None</td><td>GSAS-II native</td></tr><tr><td>native</td><td>0:0:Size;mx</td><td>1.0</td><td>fixed or constrained/derived</td><td>None</td><td>GSAS-II native</td></tr><tr><td>native</td><td>0:0:eA</td><td>0.0</td><td>fixed or constrained/derived</td><td>None</td><td>GSAS-II native</td></tr><tr><td>native</td><td>0::A0</td><td>0.05978667410653942</td><td>fixed or constrained/derived</td><td>None</td><td>GSAS-II native</td></tr><tr><td>native</td><td>0::A1</td><td>0.05978667410653942</td><td>fixed or constrained/derived</td><td>None</td><td>GSAS-II native</td></tr><tr><td>native</td><td>0::A2</td><td>0.05978667410653942</td><td>fixed or constrained/derived</td><td>None</td><td>GSAS-II native</td></tr><tr><td>native</td><td>0::A3</td><td>-7.321755907623945e-18</td><td>fixed or constrained/derived</td><td>None</td><td>GSAS-II native</td></tr><tr><td>native</td><td>0::A4</td><td>-7.321755907623945e-18</td><td>fixed or constrained/derived</td><td>None</td><td>GSAS-II native</td></tr><tr><td>native</td><td>0::A5</td><td>-7.321755907623945e-18</td><td>fixed or constrained/derived</td><td>None</td><td>GSAS-II native</td></tr><tr><td>native</td><td>0::AI/A:0</td><td>I</td><td>fixed or constrained/derived</td><td>None</td><td>GSAS-II native</td></tr><tr><td>native</td><td>0::AUiso:0</td><td>0.01</td><td>fixed or constrained/derived</td><td>None</td><td>GSAS-II native</td></tr><tr><td>native</td><td>0::Afrac:0</td><td>1.0</td><td>fixed or constrained/derived</td><td>None</td><td>GSAS-II native</td></tr><tr><td>native</td><td>0::Amul:0</td><td>4</td><td>fixed or constrained/derived</td><td>None</td><td>GSAS-II native</td></tr><tr><td>native</td><td>0::Atype:0</td><td>Ag</td><td>fixed or constrained/derived</td><td>None</td><td>GSAS-II native</td></tr><tr><td>native</td><td>0::Ax:0</td><td>0.0</td><td>fixed or constrained/derived</td><td>None</td><td>GSAS-II native</td></tr><tr><td>native</td><td>0::Ay:0</td><td>0.0</td><td>fixed or constrained/derived</td><td>None</td><td>GSAS-II native</td></tr><tr><td>native</td><td>0::Az:0</td><td>0.0</td><td>fixed or constrained/derived</td><td>None</td><td>GSAS-II native</td></tr><tr><td>native</td><td>0::Vol</td><td>68.40587589449075</td><td>fixed or constrained/derived</td><td>None</td><td>GSAS-II native</td></tr><tr><td>native</td><td>0::dAx:0</td><td>0.0</td><td>fixed or constrained/derived</td><td>None</td><td>GSAS-II native</td></tr><tr><td>native</td><td>0::dAy:0</td><td>0.0</td><td>fixed or constrained/derived</td><td>None</td><td>GSAS-II native</td></tr><tr><td>native</td><td>0::dAz:0</td><td>0.0</td><td>fixed or constrained/derived</td><td>None</td><td>GSAS-II native</td></tr><tr><td>native</td><td>0::isMag</td><td>False</td><td>fixed or constrained/derived</td><td>None</td><td>GSAS-II native</td></tr><tr><td>native</td><td>1:0:BabA</td><td>0.0</td><td>fixed or constrained/derived</td><td>None</td><td>GSAS-II native</td></tr><tr><td>native</td><td>1:0:BabU</td><td>0.0</td><td>fixed or constrained/derived</td><td>None</td><td>GSAS-II native</td></tr><tr><td>native</td><td>1:0:D11</td><td>0.0</td><td>fixed or constrained/derived</td><td>None</td><td>GSAS-II native</td></tr><tr><td>native</td><td>1:0:Extinction</td><td>0.0</td><td>fixed or constrained/derived</td><td>None</td><td>GSAS-II native</td></tr><tr><td>native</td><td>1:0:LayerDisp</td><td>0.0</td><td>fixed or constrained/derived</td><td>None</td><td>GSAS-II native</td></tr><tr><td>native</td><td>1:0:LeBail</td><td>False</td><td>fixed or constrained/derived</td><td>None</td><td>GSAS-II native</td></tr><tr><td>native</td><td>1:0:MD</td><td>1.0</td><td>fixed or constrained/derived</td><td>None</td><td>GSAS-II native</td></tr><tr><td>native</td><td>1:0:Mustrain;i</td><td>1000.0</td><td>fixed or constrained/derived</td><td>None</td><td>GSAS-II native</td></tr><tr><td>native</td><td>1:0:Mustrain;mx</td><td>1.0</td><td>fixed or constrained/derived</td><td>None</td><td>GSAS-II native</td></tr><tr><td>native</td><td>1:0:Scale</td><td>1.3396032137253704</td><td>independent refined</td><td>0.020254369058529047</td><td>GSAS-II native</td></tr><tr><td>native</td><td>1:0:Size;i</td><td>1.0</td><td>fixed or constrained/derived</td><td>None</td><td>GSAS-II native</td></tr><tr><td>native</td><td>1:0:Size;mx</td><td>1.0</td><td>fixed or constrained/derived</td><td>None</td><td>GSAS-II native</td></tr><tr><td>native</td><td>1:0:eA</td><td>0.0</td><td>fixed or constrained/derived</td><td>None</td><td>GSAS-II native</td></tr><tr><td>native</td><td>1::A0</td><td>0.04456368954316662</td><td>fixed or constrained/derived</td><td>None</td><td>GSAS-II native</td></tr><tr><td>native</td><td>1::A1</td><td>0.04456368954316662</td><td>fixed or constrained/derived</td><td>None</td><td>GSAS-II native</td></tr><tr><td>native</td><td>1::A2</td><td>0.04456368954316662</td><td>fixed or constrained/derived</td><td>None</td><td>GSAS-II native</td></tr><tr><td>native</td><td>1::A3</td><td>-5.457477975723538e-18</td><td>fixed or constrained/derived</td><td>None</td><td>GSAS-II native</td></tr><tr><td>native</td><td>1::A4</td><td>-5.457477975723537e-18</td><td>fixed or constrained/derived</td><td>None</td><td>GSAS-II native</td></tr><tr><td>native</td><td>1::A5</td><td>-5.457477975723537e-18</td><td>fixed or constrained/derived</td><td>None</td><td>GSAS-II native</td></tr><tr><td>native</td><td>1::AI/A:0</td><td>I</td><td>fixed or constrained/derived</td><td>None</td><td>GSAS-II native</td></tr><tr><td>native</td><td>1::AI/A:1</td><td>I</td><td>fixed or constrained/derived</td><td>None</td><td>GSAS-II native</td></tr><tr><td>native</td><td>1::AUiso:0</td><td>0.01</td><td>fixed or constrained/derived</td><td>None</td><td>GSAS-II native</td></tr><tr><td>native</td><td>1::AUiso:1</td><td>0.01</td><td>fixed or constrained/derived</td><td>None</td><td>GSAS-II native</td></tr><tr><td>native</td><td>1::Afrac:0</td><td>1.0</td><td>fixed or constrained/derived</td><td>None</td><td>GSAS-II native</td></tr><tr><td>native</td><td>1::Afrac:1</td><td>1.0</td><td>fixed or constrained/derived</td><td>None</td><td>GSAS-II native</td></tr><tr><td>native</td><td>1::Amul:0</td><td>4</td><td>fixed or constrained/derived</td><td>None</td><td>GSAS-II native</td></tr><tr><td>native</td><td>1::Amul:1</td><td>2</td><td>fixed or constrained/derived</td><td>None</td><td>GSAS-II native</td></tr><tr><td>native</td><td>1::Atype:0</td><td>Ag</td><td>fixed or constrained/derived</td><td>None</td><td>GSAS-II native</td></tr><tr><td>native</td><td>1::Atype:1</td><td>O</td><td>fixed or constrained/derived</td><td>None</td><td>GSAS-II native</td></tr><tr><td>native</td><td>1::Ax:0</td><td>0.0</td><td>fixed or constrained/derived</td><td>None</td><td>GSAS-II native</td></tr><tr><td>native</td><td>1::Ax:1</td><td>-0.25</td><td>fixed or constrained/derived</td><td>None</td><td>GSAS-II native</td></tr><tr><td>native</td><td>1::Ay:0</td><td>0.0</td><td>fixed or constrained/derived</td><td>None</td><td>GSAS-II native</td></tr><tr><td>native</td><td>1::Ay:1</td><td>-0.25</td><td>fixed or constrained/derived</td><td>None</td><td>GSAS-II native</td></tr><tr><td>native</td><td>1::Az:0</td><td>0.5</td><td>fixed or constrained/derived</td><td>None</td><td>GSAS-II native</td></tr><tr><td>native</td><td>1::Az:1</td><td>-0.25</td><td>fixed or constrained/derived</td><td>None</td><td>GSAS-II native</td></tr><tr><td>native</td><td>1::Vol</td><td>106.2987824121451</td><td>fixed or constrained/derived</td><td>None</td><td>GSAS-II native</td></tr><tr><td>native</td><td>1::dAx:0</td><td>0.0</td><td>fixed or constrained/derived</td><td>None</td><td>GSAS-II native</td></tr><tr><td>native</td><td>1::dAx:1</td><td>0.0</td><td>fixed or constrained/derived</td><td>None</td><td>GSAS-II native</td></tr><tr><td>native</td><td>1::dAy:0</td><td>0.0</td><td>fixed or constrained/derived</td><td>None</td><td>GSAS-II native</td></tr><tr><td>native</td><td>1::dAy:1</td><td>0.0</td><td>fixed or constrained/derived</td><td>None</td><td>GSAS-II native</td></tr><tr><td>native</td><td>1::dAz:0</td><td>0.0</td><td>fixed or constrained/derived</td><td>None</td><td>GSAS-II native</td></tr><tr><td>native</td><td>1::dAz:1</td><td>0.0</td><td>fixed or constrained/derived</td><td>None</td><td>GSAS-II native</td></tr><tr><td>native</td><td>1::isMag</td><td>False</td><td>fixed or constrained/derived</td><td>None</td><td>GSAS-II native</td></tr><tr><td>native</td><td>2:0:BabA</td><td>0.0</td><td>fixed or constrained/derived</td><td>None</td><td>GSAS-II native</td></tr><tr><td>native</td><td>2:0:BabU</td><td>0.0</td><td>fixed or constrained/derived</td><td>None</td><td>GSAS-II native</td></tr><tr><td>native</td><td>2:0:D11</td><td>0.0</td><td>fixed or constrained/derived</td><td>None</td><td>GSAS-II native</td></tr><tr><td>native</td><td>2:0:D22</td><td>0.0</td><td>fixed or constrained/derived</td><td>None</td><td>GSAS-II native</td></tr><tr><td>native</td><td>2:0:D33</td><td>0.0</td><td>fixed or constrained/derived</td><td>None</td><td>GSAS-II native</td></tr><tr><td>native</td><td>2:0:Extinction</td><td>0.0</td><td>fixed or constrained/derived</td><td>None</td><td>GSAS-II native</td></tr><tr><td>native</td><td>2:0:LayerDisp</td><td>0.0</td><td>fixed or constrained/derived</td><td>None</td><td>GSAS-II native</td></tr><tr><td>native</td><td>2:0:LeBail</td><td>False</td><td>fixed or constrained/derived</td><td>None</td><td>GSAS-II native</td></tr><tr><td>native</td><td>2:0:MD</td><td>1.0</td><td>fixed or constrained/derived</td><td>None</td><td>GSAS-II native</td></tr><tr><td>native</td><td>2:0:Mustrain;i</td><td>1000.0</td><td>fixed or constrained/derived</td><td>None</td><td>GSAS-II native</td></tr><tr><td>native</td><td>2:0:Mustrain;mx</td><td>1.0</td><td>fixed or constrained/derived</td><td>None</td><td>GSAS-II native</td></tr><tr><td>native</td><td>2:0:Scale</td><td>8.888558203499398</td><td>independent refined</td><td>0.03183304068410665</td><td>GSAS-II native</td></tr><tr><td>native</td><td>2:0:Size;i</td><td>1.0</td><td>fixed or constrained/derived</td><td>None</td><td>GSAS-II native</td></tr><tr><td>native</td><td>2:0:Size;mx</td><td>1.0</td><td>fixed or constrained/derived</td><td>None</td><td>GSAS-II native</td></tr><tr><td>native</td><td>2::A0</td><td>0.024128716322185884</td><td>fixed or constrained/derived</td><td>None</td><td>GSAS-II native</td></tr><tr><td>native</td><td>2::A1</td><td>0.03547693571056482</td><td>fixed or constrained/derived</td><td>None</td><td>GSAS-II native</td></tr><tr><td>native</td><td>2::A2</td><td>0.012530818789513244</td><td>fixed or constrained/derived</td><td>None</td><td>GSAS-II native</td></tr><tr><td>native</td><td>2::A3</td><td>-3.5830346739411435e-18</td><td>fixed or constrained/derived</td><td>None</td><td>GSAS-II native</td></tr><tr><td>native</td><td>2::A4</td><td>-2.1294511674497977e-18</td><td>fixed or constrained/derived</td><td>None</td><td>GSAS-II native</td></tr><tr><td>native</td><td>2::A5</td><td>-2.5821033849616793e-18</td><td>fixed or constrained/derived</td><td>None</td><td>GSAS-II native</td></tr><tr><td>native</td><td>2::AI/A:0</td><td>I</td><td>fixed or constrained/derived</td><td>None</td><td>GSAS-II native</td></tr><tr><td>native</td><td>2::AI/A:1</td><td>I</td><td>fixed or constrained/derived</td><td>None</td><td>GSAS-II native</td></tr><tr><td>native</td><td>2::AI/A:2</td><td>I</td><td>fixed or constrained/derived</td><td>None</td><td>GSAS-II native</td></tr><tr><td>native</td><td>2::AI/A:3</td><td>I</td><td>fixed or constrained/derived</td><td>None</td><td>GSAS-II native</td></tr><tr><td>native</td><td>2::AUiso:0</td><td>0.01</td><td>fixed or constrained/derived</td><td>None</td><td>GSAS-II native</td></tr><tr><td>native</td><td>2::AUiso:1</td><td>0.01</td><td>fixed or constrained/derived</td><td>None</td><td>GSAS-II native</td></tr><tr><td>native</td><td>2::AUiso:2</td><td>0.01</td><td>fixed or constrained/derived</td><td>None</td><td>GSAS-II native</td></tr><tr><td>native</td><td>2::AUiso:3</td><td>0.01</td><td>fixed or constrained/derived</td><td>None</td><td>GSAS-II native</td></tr><tr><td>native</td><td>2::Afrac:0</td><td>1.0</td><td>fixed or constrained/derived</td><td>None</td><td>GSAS-II native</td></tr><tr><td>native</td><td>2::Afrac:1</td><td>1.0</td><td>fixed or constrained/derived</td><td>None</td><td>GSAS-II native</td></tr><tr><td>native</td><td>2::Afrac:2</td><td>1.0</td><td>fixed or constrained/derived</td><td>None</td><td>GSAS-II native</td></tr><tr><td>native</td><td>2::Afrac:3</td><td>1.0</td><td>fixed or constrained/derived</td><td>None</td><td>GSAS-II native</td></tr><tr><td>native</td><td>2::Amul:0</td><td>4</td><td>fixed or constrained/derived</td><td>None</td><td>GSAS-II native</td></tr><tr><td>native</td><td>2::Amul:1</td><td>4</td><td>fixed or constrained/derived</td><td>None</td><td>GSAS-II native</td></tr><tr><td>native</td><td>2::Amul:2</td><td>8</td><td>fixed or constrained/derived</td><td>None</td><td>GSAS-II native</td></tr><tr><td>native</td><td>2::Amul:3</td><td>4</td><td>fixed or constrained/derived</td><td>None</td><td>GSAS-II native</td></tr><tr><td>native</td><td>2::Atype:0</td><td>Ba</td><td>fixed or constrained/derived</td><td>None</td><td>GSAS-II native</td></tr><tr><td>native</td><td>2::Atype:1</td><td>C</td><td>fixed or constrained/derived</td><td>None</td><td>GSAS-II native</td></tr><tr><td>native</td><td>2::Atype:2</td><td>O</td><td>fixed or constrained/derived</td><td>None</td><td>GSAS-II native</td></tr><tr><td>native</td><td>2::Atype:3</td><td>O</td><td>fixed or constrained/derived</td><td>None</td><td>GSAS-II native</td></tr><tr><td>native</td><td>2::Ax:0</td><td>0.75397622</td><td>fixed or constrained/derived</td><td>None</td><td>GSAS-II native</td></tr><tr><td>native</td><td>2::Ax:1</td><td>0.91949677</td><td>fixed or constrained/derived</td><td>None</td><td>GSAS-II native</td></tr><tr><td>native</td><td>2::Ax:2</td><td>0.41968651</td><td>fixed or constrained/derived</td><td>None</td><td>GSAS-II native</td></tr><tr><td>native</td><td>2::Ax:3</td><td>0.58799359</td><td>fixed or constrained/derived</td><td>None</td><td>GSAS-II native</td></tr><tr><td>native</td><td>2::Ay:0</td><td>0.25</td><td>fixed or constrained/derived</td><td>None</td><td>GSAS-II native</td></tr><tr><td>native</td><td>2::Ay:1</td><td>0.25</td><td>fixed or constrained/derived</td><td>None</td><td>GSAS-II native</td></tr><tr><td>native</td><td>2::Ay:2</td><td>0.04079259</td><td>fixed or constrained/derived</td><td>None</td><td>GSAS-II native</td></tr><tr><td>native</td><td>2::Ay:3</td><td>0.75</td><td>fixed or constrained/derived</td><td>None</td><td>GSAS-II native</td></tr><tr><td>native</td><td>2::Az:0</td><td>0.58388727</td><td>fixed or constrained/derived</td><td>None</td><td>GSAS-II native</td></tr><tr><td>native</td><td>2::Az:1</td><td>0.24380641</td><td>fixed or constrained/derived</td><td>None</td><td>GSAS-II native</td></tr><tr><td>native</td><td>2::Az:2</td><td>0.18405205</td><td>fixed or constrained/derived</td><td>None</td><td>GSAS-II native</td></tr><tr><td>native</td><td>2::Az:3</td><td>0.59977621</td><td>fixed or constrained/derived</td><td>None</td><td>GSAS-II native</td></tr><tr><td>native</td><td>2::Vol</td><td>305.3304487080209</td><td>fixed or constrained/derived</td><td>None</td><td>GSAS-II native</td></tr><tr><td>native</td><td>2::dAx:0</td><td>0.0</td><td>fixed or constrained/derived</td><td>None</td><td>GSAS-II native</td></tr><tr><td>native</td><td>2::dAx:1</td><td>0.0</td><td>fixed or constrained/derived</td><td>None</td><td>GSAS-II native</td></tr><tr><td>native</td><td>2::dAx:2</td><td>0.0</td><td>fixed or constrained/derived</td><td>None</td><td>GSAS-II native</td></tr><tr><td>native</td><td>2::dAx:3</td><td>0.0</td><td>fixed or constrained/derived</td><td>None</td><td>GSAS-II native</td></tr><tr><td>native</td><td>2::dAy:0</td><td>0.0</td><td>fixed or constrained/derived</td><td>None</td><td>GSAS-II native</td></tr><tr><td>native</td><td>2::dAy:1</td><td>0.0</td><td>fixed or constrained/derived</td><td>None</td><td>GSAS-II native</td></tr><tr><td>native</td><td>2::dAy:2</td><td>0.0</td><td>fixed or constrained/derived</td><td>None</td><td>GSAS-II native</td></tr><tr><td>native</td><td>2::dAy:3</td><td>0.0</td><td>fixed or constrained/derived</td><td>None</td><td>GSAS-II native</td></tr><tr><td>native</td><td>2::dAz:0</td><td>0.0</td><td>fixed or constrained/derived</td><td>None</td><td>GSAS-II native</td></tr><tr><td>native</td><td>2::dAz:1</td><td>0.0</td><td>fixed or constrained/derived</td><td>None</td><td>GSAS-II native</td></tr><tr><td>native</td><td>2::dAz:2</td><td>0.0</td><td>fixed or constrained/derived</td><td>None</td><td>GSAS-II native</td></tr><tr><td>native</td><td>2::dAz:3</td><td>0.0</td><td>fixed or constrained/derived</td><td>None</td><td>GSAS-II native</td></tr><tr><td>native</td><td>2::isMag</td><td>False</td><td>fixed or constrained/derived</td><td>None</td><td>GSAS-II native</td></tr><tr><td>native</td><td>:0:Azimuth</td><td>0.0</td><td>fixed or constrained/derived</td><td>None</td><td>GSAS-II native</td></tr><tr><td>native</td><td>:0:BF mult</td><td>1.0</td><td>fixed or constrained/derived</td><td>None</td><td>GSAS-II native</td></tr><tr><td>native</td><td>:0:Back File</td><td></td><td>fixed or constrained/derived</td><td>None</td><td>GSAS-II native</td></tr><tr><td>native</td><td>:0:Back;0</td><td>715.4686929959485</td><td>independent refined</td><td>0.7110758561326129</td><td>GSAS-II native</td></tr><tr><td>native</td><td>:0:Back;1</td><td>-763.8607611957922</td><td>independent refined</td><td>1.3057406076072724</td><td>GSAS-II native</td></tr><tr><td>native</td><td>:0:Back;10</td><td>19.990846686069343</td><td>independent refined</td><td>0.8578932672779882</td><td>GSAS-II native</td></tr><tr><td>native</td><td>:0:Back;11</td><td>-18.553277379405305</td><td>independent refined</td><td>0.833328890431855</td><td>GSAS-II native</td></tr><tr><td>native</td><td>:0:Back;12</td><td>9.69954042215235</td><td>independent refined</td><td>0.6809517902096502</td><td>GSAS-II native</td></tr><tr><td>native</td><td>:0:Back;13</td><td>-2.5789529807128004</td><td>independent refined</td><td>0.6080328409396749</td><td>GSAS-II native</td></tr><tr><td>native</td><td>:0:Back;2</td><td>478.77090275525467</td><td>independent refined</td><td>1.2260632744453912</td><td>GSAS-II native</td></tr><tr><td>native</td><td>:0:Back;3</td><td>-245.05718300283593</td><td>independent refined</td><td>1.1834588322200834</td><td>GSAS-II native</td></tr><tr><td>native</td><td>:0:Back;4</td><td>132.12109822665653</td><td>independent refined</td><td>1.120677549381588</td><td>GSAS-II native</td></tr><tr><td>native</td><td>:0:Back;5</td><td>-67.6544953659017</td><td>independent refined</td><td>1.0983901744799334</td><td>GSAS-II native</td></tr><tr><td>native</td><td>:0:Back;6</td><td>48.05581125881653</td><td>independent refined</td><td>1.0439334601769503</td><td>GSAS-II native</td></tr><tr><td>native</td><td>:0:Back;7</td><td>-26.477485901138948</td><td>independent refined</td><td>1.02721890659221</td><td>GSAS-II native</td></tr><tr><td>native</td><td>:0:Back;8</td><td>19.816173344670318</td><td>independent refined</td><td>0.9655287884835095</td><td>GSAS-II native</td></tr><tr><td>native</td><td>:0:Back;9</td><td>-19.437559174186656</td><td>independent refined</td><td>0.9425506277426947</td><td>GSAS-II native</td></tr><tr><td>native</td><td>:0:Bank</td><td>1.0</td><td>fixed or constrained/derived</td><td>None</td><td>GSAS-II native</td></tr><tr><td>native</td><td>:0:Chi</td><td>0.0</td><td>fixed or constrained/derived</td><td>None</td><td>GSAS-II native</td></tr><tr><td>native</td><td>:0:FreePrm1</td><td>0.0</td><td>fixed or constrained/derived</td><td>None</td><td>GSAS-II native</td></tr><tr><td>native</td><td>:0:FreePrm2</td><td>0.0</td><td>fixed or constrained/derived</td><td>None</td><td>GSAS-II native</td></tr><tr><td>native</td><td>:0:FreePrm3</td><td>0.0</td><td>fixed or constrained/derived</td><td>None</td><td>GSAS-II native</td></tr><tr><td>native</td><td>:0:Gonio. radius</td><td>200.0</td><td>fixed or constrained/derived</td><td>None</td><td>GSAS-II native</td></tr><tr><td>native</td><td>:0:I(L2)/I(L1)</td><td>0.5</td><td>fixed or constrained/derived</td><td>None</td><td>GSAS-II native</td></tr><tr><td>native</td><td>:0:Lam1</td><td>1.540598</td><td>fixed or constrained/derived</td><td>None</td><td>GSAS-II native</td></tr><tr><td>native</td><td>:0:Lam2</td><td>1.544426</td><td>fixed or constrained/derived</td><td>None</td><td>GSAS-II native</td></tr><tr><td>native</td><td>:0:Omega</td><td>0.0</td><td>fixed or constrained/derived</td><td>None</td><td>GSAS-II native</td></tr><tr><td>native</td><td>:0:Phi</td><td>0.0</td><td>fixed or constrained/derived</td><td>None</td><td>GSAS-II native</td></tr><tr><td>native</td><td>:0:Polariz.</td><td>0.7</td><td>fixed or constrained/derived</td><td>None</td><td>GSAS-II native</td></tr><tr><td>native</td><td>:0:Pressure</td><td>0.1</td><td>fixed or constrained/derived</td><td>None</td><td>GSAS-II native</td></tr><tr><td>native</td><td>:0:SH/L</td><td>0.008535220729882685</td><td>fixed or constrained/derived</td><td>None</td><td>GSAS-II native</td></tr><tr><td>native</td><td>:0:Scale</td><td>1.0</td><td>fixed or constrained/derived</td><td>None</td><td>GSAS-II native</td></tr><tr><td>native</td><td>:0:Shift</td><td>0.0</td><td>fixed or constrained/derived</td><td>None</td><td>GSAS-II native</td></tr><tr><td>native</td><td>:0:SurfRoughA</td><td>0.0</td><td>fixed or constrained/derived</td><td>None</td><td>GSAS-II native</td></tr><tr><td>native</td><td>:0:SurfRoughB</td><td>0.0</td><td>fixed or constrained/derived</td><td>None</td><td>GSAS-II native</td></tr><tr><td>native</td><td>:0:Temperature</td><td>300.0</td><td>fixed or constrained/derived</td><td>None</td><td>GSAS-II native</td></tr><tr><td>native</td><td>:0:Transparency</td><td>0.0</td><td>fixed or constrained/derived</td><td>None</td><td>GSAS-II native</td></tr><tr><td>native</td><td>:0:Type</td><td>PXC</td><td>fixed or constrained/derived</td><td>None</td><td>GSAS-II native</td></tr><tr><td>native</td><td>:0:U</td><td>205.26589177248835</td><td>fixed or constrained/derived</td><td>None</td><td>GSAS-II native</td></tr><tr><td>native</td><td>:0:V</td><td>-7.701788894337915</td><td>fixed or constrained/derived</td><td>None</td><td>GSAS-II native</td></tr><tr><td>native</td><td>:0:W</td><td>217.78714889782276</td><td>fixed or constrained/derived</td><td>None</td><td>GSAS-II native</td></tr><tr><td>native</td><td>:0:X</td><td>3.890920254573898</td><td>fixed or constrained/derived</td><td>None</td><td>GSAS-II native</td></tr><tr><td>native</td><td>:0:Y</td><td>0.0</td><td>fixed or constrained/derived</td><td>None</td><td>GSAS-II native</td></tr><tr><td>native</td><td>:0:Z</td><td>0.0</td><td>fixed or constrained/derived</td><td>None</td><td>GSAS-II native</td></tr><tr><td>native</td><td>:0:Zero</td><td>0.17704849799273434</td><td>fixed or constrained/derived</td><td>None</td><td>GSAS-II native</td></tr><tr><td>native</td><td>:0:nDebye</td><td>0</td><td>fixed or constrained/derived</td><td>None</td><td>GSAS-II native</td></tr><tr><td>native</td><td>:0:nPeaks</td><td>0</td><td>fixed or constrained/derived</td><td>None</td><td>GSAS-II native</td></tr><tr><td>instrument</td><td>Type</td><td>PXC</td><td>False</td><td>None</td><td>GSAS-II native</td></tr><tr><td>instrument</td><td>Bank</td><td>1.0</td><td>False</td><td>None</td><td>GSAS-II native</td></tr><tr><td>instrument</td><td>Zero</td><td>0.17704849799273434</td><td>False</td><td>None</td><td>GSAS-II native</td></tr><tr><td>instrument</td><td>Polariz.</td><td>0.7</td><td>False</td><td>None</td><td>GSAS-II native</td></tr><tr><td>instrument</td><td>Azimuth</td><td>0.0</td><td>False</td><td>None</td><td>GSAS-II native</td></tr><tr><td>instrument</td><td>Lam1</td><td>1.540598</td><td>False</td><td>None</td><td>GSAS-II native</td></tr><tr><td>instrument</td><td>Lam2</td><td>1.544426</td><td>False</td><td>None</td><td>GSAS-II native</td></tr><tr><td>instrument</td><td>I(L2)/I(L1)</td><td>0.5</td><td>False</td><td>None</td><td>GSAS-II native</td></tr><tr><td>instrument</td><td>U</td><td>205.26589177248835</td><td>False</td><td>None</td><td>GSAS-II native</td></tr><tr><td>instrument</td><td>V</td><td>-7.701788894337915</td><td>False</td><td>None</td><td>GSAS-II native</td></tr><tr><td>instrument</td><td>W</td><td>217.78714889782276</td><td>False</td><td>None</td><td>GSAS-II native</td></tr><tr><td>instrument</td><td>X</td><td>3.890920254573898</td><td>False</td><td>None</td><td>GSAS-II native</td></tr><tr><td>instrument</td><td>Y</td><td>0.0</td><td>False</td><td>None</td><td>GSAS-II native</td></tr><tr><td>instrument</td><td>Z</td><td>0.0</td><td>False</td><td>None</td><td>GSAS-II native</td></tr><tr><td>instrument</td><td>SH/L</td><td>0.008535220729882685</td><td>False</td><td>None</td><td>GSAS-II native</td></tr><tr><td>sample</td><td>InstrName</td><td></td><td>setting</td><td>None</td><td>GSAS-II native</td></tr><tr><td>sample</td><td>ranId</td><td>7766226853621651613</td><td>setting</td><td>None</td><td>GSAS-II native</td></tr><tr><td>sample</td><td>Scale</td><td>1.0</td><td>False</td><td>None</td><td>GSAS-II native</td></tr><tr><td>sample</td><td>Type</td><td>Bragg-Brentano</td><td>setting</td><td>None</td><td>GSAS-II native</td></tr><tr><td>sample</td><td>Absorption</td><td>0.0</td><td>False</td><td>None</td><td>GSAS-II native</td></tr><tr><td>sample</td><td>DisplaceX</td><td>0.0</td><td>False</td><td>None</td><td>GSAS-II native</td></tr><tr><td>sample</td><td>DisplaceY</td><td>0.0</td><td>False</td><td>None</td><td>GSAS-II native</td></tr><tr><td>sample</td><td>Temperature</td><td>300.0</td><td>setting</td><td>None</td><td>GSAS-II native</td></tr><tr><td>sample</td><td>Pressure</td><td>0.1</td><td>setting</td><td>None</td><td>GSAS-II native</td></tr><tr><td>sample</td><td>Time</td><td>0.0</td><td>setting</td><td>None</td><td>GSAS-II native</td></tr><tr><td>sample</td><td>FreePrm1</td><td>0.0</td><td>setting</td><td>None</td><td>GSAS-II native</td></tr><tr><td>sample</td><td>FreePrm2</td><td>0.0</td><td>setting</td><td>None</td><td>GSAS-II native</td></tr><tr><td>sample</td><td>FreePrm3</td><td>0.0</td><td>setting</td><td>None</td><td>GSAS-II native</td></tr><tr><td>sample</td><td>Gonio. radius</td><td>200.0</td><td>setting</td><td>None</td><td>GSAS-II native</td></tr><tr><td>sample</td><td>Omega</td><td>0.0</td><td>setting</td><td>None</td><td>GSAS-II native</td></tr><tr><td>sample</td><td>Chi</td><td>0.0</td><td>setting</td><td>None</td><td>GSAS-II native</td></tr><tr><td>sample</td><td>Phi</td><td>0.0</td><td>setting</td><td>None</td><td>GSAS-II native</td></tr><tr><td>sample</td><td>Azimuth</td><td>0.0</td><td>setting</td><td>None</td><td>GSAS-II native</td></tr><tr><td>sample</td><td>Materials</td><td>[{&#x27;Name&#x27;: &#x27;vacuum&#x27;, &#x27;VolFrac&#x27;: 1.0}, {&#x27;Name&#x27;: &#x27;vacuum&#x27;, &#x27;VolFrac&#x27;: 0.0}]</td><td>setting</td><td>None</td><td>GSAS-II native</td></tr><tr><td>sample</td><td>Thick</td><td>1.0</td><td>setting</td><td>None</td><td>GSAS-II native</td></tr><tr><td>sample</td><td>Contrast</td><td>[0.0, 0.0]</td><td>setting</td><td>None</td><td>GSAS-II native</td></tr><tr><td>sample</td><td>Trans</td><td>1.0</td><td>setting</td><td>None</td><td>GSAS-II native</td></tr><tr><td>sample</td><td>SlitLen</td><td>0.0</td><td>setting</td><td>None</td><td>GSAS-II native</td></tr><tr><td>sample</td><td>Shift</td><td>0.0</td><td>False</td><td>None</td><td>GSAS-II native</td></tr><tr><td>sample</td><td>Transparency</td><td>0.0</td><td>False</td><td>None</td><td>GSAS-II native</td></tr><tr><td>sample</td><td>SurfRoughA</td><td>0.0</td><td>False</td><td>None</td><td>GSAS-II native</td></tr><tr><td>sample</td><td>SurfRoughB</td><td>0.0</td><td>False</td><td>None</td><td>GSAS-II native</td></tr><tr><td>background</td><td>coefficient_0</td><td>715.4686929959485</td><td>True</td><td>None</td><td>GSAS-II native</td></tr><tr><td>background</td><td>coefficient_1</td><td>-763.8607611957922</td><td>True</td><td>None</td><td>GSAS-II native</td></tr><tr><td>background</td><td>coefficient_2</td><td>478.77090275525467</td><td>True</td><td>None</td><td>GSAS-II native</td></tr><tr><td>background</td><td>coefficient_3</td><td>-245.05718300283593</td><td>True</td><td>None</td><td>GSAS-II native</td></tr><tr><td>background</td><td>coefficient_4</td><td>132.12109822665653</td><td>True</td><td>None</td><td>GSAS-II native</td></tr><tr><td>background</td><td>coefficient_5</td><td>-67.6544953659017</td><td>True</td><td>None</td><td>GSAS-II native</td></tr><tr><td>background</td><td>coefficient_6</td><td>48.05581125881653</td><td>True</td><td>None</td><td>GSAS-II native</td></tr><tr><td>background</td><td>coefficient_7</td><td>-26.477485901138948</td><td>True</td><td>None</td><td>GSAS-II native</td></tr><tr><td>background</td><td>coefficient_8</td><td>19.816173344670318</td><td>True</td><td>None</td><td>GSAS-II native</td></tr><tr><td>background</td><td>coefficient_9</td><td>-19.437559174186656</td><td>True</td><td>None</td><td>GSAS-II native</td></tr><tr><td>background</td><td>coefficient_10</td><td>19.990846686069343</td><td>True</td><td>None</td><td>GSAS-II native</td></tr><tr><td>background</td><td>coefficient_11</td><td>-18.553277379405305</td><td>True</td><td>None</td><td>GSAS-II native</td></tr><tr><td>background</td><td>coefficient_12</td><td>9.69954042215235</td><td>True</td><td>None</td><td>GSAS-II native</td></tr><tr><td>background</td><td>coefficient_13</td><td>-2.5789529807128004</td><td>True</td><td>None</td><td>GSAS-II native</td></tr><tr><td>Phase_1/cell</td><td>a</td><td>4.089759809076298</td><td>False</td><td>None</td><td>angstrom</td></tr><tr><td>Phase_1/cell</td><td>b</td><td>4.089759809076298</td><td>False</td><td>None</td><td>angstrom</td></tr><tr><td>Phase_1/cell</td><td>c</td><td>4.089759809076298</td><td>False</td><td>None</td><td>angstrom</td></tr><tr><td>Phase_1/cell</td><td>alpha</td><td>90.0</td><td>False</td><td>None</td><td>degree</td></tr><tr><td>Phase_1/cell</td><td>beta</td><td>90.0</td><td>False</td><td>None</td><td>degree</td></tr><tr><td>Phase_1/cell</td><td>gamma</td><td>90.0</td><td>False</td><td>None</td><td>degree</td></tr><tr><td>Phase_1/cell</td><td>volume</td><td>68.40587589449069</td><td>False</td><td>None</td><td>angstrom^3</td></tr><tr><td>Phase_1/Ag1</td><td>x</td><td>0.0</td><td>False</td><td>None</td><td>fractional</td></tr><tr><td>Phase_1/Ag1</td><td>y</td><td>0.0</td><td>False</td><td>None</td><td>fractional</td></tr><tr><td>Phase_1/Ag1</td><td>z</td><td>0.0</td><td>False</td><td>None</td><td>fractional</td></tr><tr><td>Phase_1/Ag1</td><td>occupancy</td><td>1.0</td><td>False</td><td>None</td><td>fraction</td></tr><tr><td>Phase_1/Ag1</td><td>ADP</td><td>0.01</td><td>False</td><td>None</td><td>angstrom^2</td></tr><tr><td>Phase_1/HAP</td><td>Histogram</td><td>PWDR normalized.xye</td><td>see native/flags</td><td>None</td><td>GSAS-II native</td></tr><tr><td>Phase_1/HAP</td><td>Show</td><td>False</td><td>see native/flags</td><td>None</td><td>GSAS-II native</td></tr><tr><td>Phase_1/HAP</td><td>Scale</td><td>[3.860390769515353, True]</td><td>see native/flags</td><td>None</td><td>GSAS-II native</td></tr><tr><td>Phase_1/HAP</td><td>Type</td><td>PWDR</td><td>see native/flags</td><td>None</td><td>GSAS-II native</td></tr><tr><td>Phase_1/HAP</td><td>Pref.Ori.</td><td>[&#x27;MD&#x27;, 1.0, False, [0, 0, 1], 0, {}, [], 0.1]</td><td>see native/flags</td><td>None</td><td>GSAS-II native</td></tr><tr><td>Phase_1/HAP</td><td>Size</td><td>[&#x27;isotropic&#x27;, [1.0, 1.0, 1.0], [False, False, False], [0, 0, 1], [1.0, 1.0, 1.0, 0.0, 0.0, 0.0], [False, False, False, False, False, False]]</td><td>see native/flags</td><td>None</td><td>GSAS-II native</td></tr><tr><td>Phase_1/HAP</td><td>Mustrain</td><td>[&#x27;isotropic&#x27;, [1000.0, 1000.0, 1.0], [False, False, False], [0, 0, 1], [0.01, 0.01], [False, False]]</td><td>see native/flags</td><td>None</td><td>GSAS-II native</td></tr><tr><td>Phase_1/HAP</td><td>HStrain</td><td>[[0.0, 0.0], [False, False]]</td><td>see native/flags</td><td>None</td><td>GSAS-II native</td></tr><tr><td>Phase_1/HAP</td><td>Extinction</td><td>[0.0, False]</td><td>see native/flags</td><td>None</td><td>GSAS-II native</td></tr><tr><td>Phase_1/HAP</td><td>Babinet</td><td>{&#x27;BabA&#x27;: [0.0, False], &#x27;BabU&#x27;: [0.0, False]}</td><td>see native/flags</td><td>None</td><td>GSAS-II native</td></tr><tr><td>Phase_1/HAP</td><td>hId</td><td>0</td><td>see native/flags</td><td>None</td><td>GSAS-II native</td></tr><tr><td>Phase_1/HAP</td><td>Use</td><td>True</td><td>see native/flags</td><td>None</td><td>GSAS-II native</td></tr><tr><td>Phase_1/HAP</td><td>LeBail</td><td>False</td><td>see native/flags</td><td>None</td><td>GSAS-II native</td></tr><tr><td>Phase_2/cell</td><td>a</td><td>4.737065938231455</td><td>False</td><td>None</td><td>angstrom</td></tr><tr><td>Phase_2/cell</td><td>b</td><td>4.737065938231455</td><td>False</td><td>None</td><td>angstrom</td></tr><tr><td>Phase_2/cell</td><td>c</td><td>4.737065938231455</td><td>False</td><td>None</td><td>angstrom</td></tr><tr><td>Phase_2/cell</td><td>alpha</td><td>90.0</td><td>False</td><td>None</td><td>degree</td></tr><tr><td>Phase_2/cell</td><td>beta</td><td>90.0</td><td>False</td><td>None</td><td>degree</td></tr><tr><td>Phase_2/cell</td><td>gamma</td><td>90.0</td><td>False</td><td>None</td><td>degree</td></tr><tr><td>Phase_2/cell</td><td>volume</td><td>106.2987824121451</td><td>False</td><td>None</td><td>angstrom^3</td></tr><tr><td>Phase_2/Ag1</td><td>x</td><td>0.0</td><td>False</td><td>None</td><td>fractional</td></tr><tr><td>Phase_2/Ag1</td><td>y</td><td>0.0</td><td>False</td><td>None</td><td>fractional</td></tr><tr><td>Phase_2/Ag1</td><td>z</td><td>0.5</td><td>False</td><td>None</td><td>fractional</td></tr><tr><td>Phase_2/Ag1</td><td>occupancy</td><td>1.0</td><td>False</td><td>None</td><td>fraction</td></tr><tr><td>Phase_2/Ag1</td><td>ADP</td><td>0.01</td><td>False</td><td>None</td><td>angstrom^2</td></tr><tr><td>Phase_2/O5</td><td>x</td><td>-0.25</td><td>False</td><td>None</td><td>fractional</td></tr><tr><td>Phase_2/O5</td><td>y</td><td>-0.25</td><td>False</td><td>None</td><td>fractional</td></tr><tr><td>Phase_2/O5</td><td>z</td><td>-0.25</td><td>False</td><td>None</td><td>fractional</td></tr><tr><td>Phase_2/O5</td><td>occupancy</td><td>1.0</td><td>False</td><td>None</td><td>fraction</td></tr><tr><td>Phase_2/O5</td><td>ADP</td><td>0.01</td><td>False</td><td>None</td><td>angstrom^2</td></tr><tr><td>Phase_2/HAP</td><td>Histogram</td><td>PWDR normalized.xye</td><td>see native/flags</td><td>None</td><td>GSAS-II native</td></tr><tr><td>Phase_2/HAP</td><td>Show</td><td>False</td><td>see native/flags</td><td>None</td><td>GSAS-II native</td></tr><tr><td>Phase_2/HAP</td><td>Scale</td><td>[1.3396032137253704, True]</td><td>see native/flags</td><td>None</td><td>GSAS-II native</td></tr><tr><td>Phase_2/HAP</td><td>Type</td><td>PWDR</td><td>see native/flags</td><td>None</td><td>GSAS-II native</td></tr><tr><td>Phase_2/HAP</td><td>Pref.Ori.</td><td>[&#x27;MD&#x27;, 1.0, False, [0, 0, 1], 0, {}, [], 0.1]</td><td>see native/flags</td><td>None</td><td>GSAS-II native</td></tr><tr><td>Phase_2/HAP</td><td>Size</td><td>[&#x27;isotropic&#x27;, [1.0, 1.0, 1.0], [False, False, False], [0, 0, 1], [1.0, 1.0, 1.0, 0.0, 0.0, 0.0], [False, False, False, False, False, False]]</td><td>see native/flags</td><td>None</td><td>GSAS-II native</td></tr><tr><td>Phase_2/HAP</td><td>Mustrain</td><td>[&#x27;isotropic&#x27;, [1000.0, 1000.0, 1.0], [False, False, False], [0, 0, 1], [0.01, 0.01], [False, False]]</td><td>see native/flags</td><td>None</td><td>GSAS-II native</td></tr><tr><td>Phase_2/HAP</td><td>HStrain</td><td>[[0.0, 0.0], [False, False]]</td><td>see native/flags</td><td>None</td><td>GSAS-II native</td></tr><tr><td>Phase_2/HAP</td><td>Extinction</td><td>[0.0, False]</td><td>see native/flags</td><td>None</td><td>GSAS-II native</td></tr><tr><td>Phase_2/HAP</td><td>Babinet</td><td>{&#x27;BabA&#x27;: [0.0, False], &#x27;BabU&#x27;: [0.0, False]}</td><td>see native/flags</td><td>None</td><td>GSAS-II native</td></tr><tr><td>Phase_2/HAP</td><td>hId</td><td>0</td><td>see native/flags</td><td>None</td><td>GSAS-II native</td></tr><tr><td>Phase_2/HAP</td><td>Use</td><td>True</td><td>see native/flags</td><td>None</td><td>GSAS-II native</td></tr><tr><td>Phase_2/HAP</td><td>LeBail</td><td>False</td><td>see native/flags</td><td>None</td><td>GSAS-II native</td></tr><tr><td>Phase_3/cell</td><td>a</td><td>6.437731970473119</td><td>False</td><td>None</td><td>angstrom</td></tr><tr><td>Phase_3/cell</td><td>b</td><td>5.309173885172038</td><td>False</td><td>None</td><td>angstrom</td></tr><tr><td>Phase_3/cell</td><td>c</td><td>8.93326619146466</td><td>False</td><td>None</td><td>angstrom</td></tr><tr><td>Phase_3/cell</td><td>alpha</td><td>90.0</td><td>False</td><td>None</td><td>degree</td></tr><tr><td>Phase_3/cell</td><td>beta</td><td>90.0</td><td>False</td><td>None</td><td>degree</td></tr><tr><td>Phase_3/cell</td><td>gamma</td><td>90.0</td><td>False</td><td>None</td><td>degree</td></tr><tr><td>Phase_3/cell</td><td>volume</td><td>305.3304487080209</td><td>False</td><td>None</td><td>angstrom^3</td></tr><tr><td>Phase_3/Ba1</td><td>x</td><td>0.75397622</td><td>False</td><td>None</td><td>fractional</td></tr><tr><td>Phase_3/Ba1</td><td>y</td><td>0.25</td><td>False</td><td>None</td><td>fractional</td></tr><tr><td>Phase_3/Ba1</td><td>z</td><td>0.58388727</td><td>False</td><td>None</td><td>fractional</td></tr><tr><td>Phase_3/Ba1</td><td>occupancy</td><td>1.0</td><td>False</td><td>None</td><td>fraction</td></tr><tr><td>Phase_3/Ba1</td><td>ADP</td><td>0.01</td><td>False</td><td>None</td><td>angstrom^2</td></tr><tr><td>Phase_3/C5</td><td>x</td><td>0.91949677</td><td>False</td><td>None</td><td>fractional</td></tr><tr><td>Phase_3/C5</td><td>y</td><td>0.25</td><td>False</td><td>None</td><td>fractional</td></tr><tr><td>Phase_3/C5</td><td>z</td><td>0.24380641</td><td>False</td><td>None</td><td>fractional</td></tr><tr><td>Phase_3/C5</td><td>occupancy</td><td>1.0</td><td>False</td><td>None</td><td>fraction</td></tr><tr><td>Phase_3/C5</td><td>ADP</td><td>0.01</td><td>False</td><td>None</td><td>angstrom^2</td></tr><tr><td>Phase_3/O9</td><td>x</td><td>0.41968651</td><td>False</td><td>None</td><td>fractional</td></tr><tr><td>Phase_3/O9</td><td>y</td><td>0.04079259</td><td>False</td><td>None</td><td>fractional</td></tr><tr><td>Phase_3/O9</td><td>z</td><td>0.18405205</td><td>False</td><td>None</td><td>fractional</td></tr><tr><td>Phase_3/O9</td><td>occupancy</td><td>1.0</td><td>False</td><td>None</td><td>fraction</td></tr><tr><td>Phase_3/O9</td><td>ADP</td><td>0.01</td><td>False</td><td>None</td><td>angstrom^2</td></tr><tr><td>Phase_3/O13</td><td>x</td><td>0.58799359</td><td>False</td><td>None</td><td>fractional</td></tr><tr><td>Phase_3/O13</td><td>y</td><td>0.75</td><td>False</td><td>None</td><td>fractional</td></tr><tr><td>Phase_3/O13</td><td>z</td><td>0.59977621</td><td>False</td><td>None</td><td>fractional</td></tr><tr><td>Phase_3/O13</td><td>occupancy</td><td>1.0</td><td>False</td><td>None</td><td>fraction</td></tr><tr><td>Phase_3/O13</td><td>ADP</td><td>0.01</td><td>False</td><td>None</td><td>angstrom^2</td></tr><tr><td>Phase_3/HAP</td><td>Histogram</td><td>PWDR normalized.xye</td><td>see native/flags</td><td>None</td><td>GSAS-II native</td></tr><tr><td>Phase_3/HAP</td><td>Show</td><td>False</td><td>see native/flags</td><td>None</td><td>GSAS-II native</td></tr><tr><td>Phase_3/HAP</td><td>Scale</td><td>[8.888558203499398, True]</td><td>see native/flags</td><td>None</td><td>GSAS-II native</td></tr><tr><td>Phase_3/HAP</td><td>Type</td><td>PWDR</td><td>see native/flags</td><td>None</td><td>GSAS-II native</td></tr><tr><td>Phase_3/HAP</td><td>Pref.Ori.</td><td>[&#x27;MD&#x27;, 1.0, False, [0, 0, 1], 0, {}, [], 0.1]</td><td>see native/flags</td><td>None</td><td>GSAS-II native</td></tr><tr><td>Phase_3/HAP</td><td>Size</td><td>[&#x27;isotropic&#x27;, [1.0, 1.0, 1.0], [False, False, False], [0, 0, 1], [1.0, 1.0, 1.0, 0.0, 0.0, 0.0], [False, False, False, False, False, False]]</td><td>see native/flags</td><td>None</td><td>GSAS-II native</td></tr><tr><td>Phase_3/HAP</td><td>Mustrain</td><td>[&#x27;isotropic&#x27;, [1000.0, 1000.0, 1.0], [False, False, False], [0, 0, 1], [0.01, 0.01, 0.01, 0.01, 0.01, 0.01], [False, False, False, False, False, False]]</td><td>see native/flags</td><td>None</td><td>GSAS-II native</td></tr><tr><td>Phase_3/HAP</td><td>HStrain</td><td>[[0.0, 0.0, 0.0], [False, False, False]]</td><td>see native/flags</td><td>None</td><td>GSAS-II native</td></tr><tr><td>Phase_3/HAP</td><td>Extinction</td><td>[0.0, False]</td><td>see native/flags</td><td>None</td><td>GSAS-II native</td></tr><tr><td>Phase_3/HAP</td><td>Babinet</td><td>{&#x27;BabA&#x27;: [0.0, False], &#x27;BabU&#x27;: [0.0, False]}</td><td>see native/flags</td><td>None</td><td>GSAS-II native</td></tr><tr><td>Phase_3/HAP</td><td>hId</td><td>0</td><td>see native/flags</td><td>None</td><td>GSAS-II native</td></tr><tr><td>Phase_3/HAP</td><td>Use</td><td>True</td><td>see native/flags</td><td>None</td><td>GSAS-II native</td></tr><tr><td>Phase_3/HAP</td><td>LeBail</td><td>False</td><td>see native/flags</td><td>None</td><td>GSAS-II native</td></tr></table></div></details><section aria-label="数据出处"><h2>数据出处</h2>
+<p>衍射谱取自 Lauren Walters、Matthew McDermott、Rendy Bernardus、Yuxing Fei 和 Gerbrand Ceder 的
+<a href="https://doi.org/10.5281/zenodo.21285546">Precursor Genome</a>（Zenodo，2026）。</p>
+<p>起始结构取自 Materials Project 的
+<a href="https://materialsproject.org/materials/mp-124">mp-124</a>、
+<a href="https://materialsproject.org/materials/mp-353">mp-353</a> 和
+<a href="https://materialsproject.org/materials/mp-5504">mp-5504</a>，已标准化为常规晶胞。
+上述数据源均采用 <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>。</p>
+</section></main></html>

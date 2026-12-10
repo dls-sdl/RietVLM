@@ -1,0 +1,111 @@
+#\#CIF_2.0
+# RietVLM retained refinement model. See structure_results.json for uncertainty sources.
+# Some uncertainties are conditional estimates from earlier refinement stages.
+
+data_Phase_2
+
+_pd_phase_name                          Phase_2
+_chemical_formula_sum                   'Ag2 O'
+_cell_formula_units_Z                   2
+_space_group_name_H-M_alt               'P n -3 m'
+_symmetry_space_group_name_H-M          'P n -3 m'
+_symmetry_cell_setting                  cubic
+loop_
+  _space_group_symop_id
+  _space_group_symop_operation_xyz
+         1         'X,Y,Z'   
+         2         'Z,X,Y'   
+         3         'Y,Z,X'   
+         4         '1/2+X,1/2+Y,-Z'    
+         5         '-Z,1/2+X,1/2+Y'    
+         6         '1/2+Y,-Z,1/2+X'    
+         7         '1/2-Z,X,1/2-Y'     
+         8         '1/2-Y,1/2-Z,X'     
+         9         'Y,1/2-Z,1/2-X'     
+         10        '1/2-X,Y,1/2-Z'     
+         11        '1/2-Z,1/2-X,Y'     
+         12        'X,1/2-Y,1/2-Z'     
+         13        'Y,X,Z'   
+         14        'Z,Y,X'   
+         15        'X,Z,Y'   
+         16        '1/2+Y,1/2+X,-Z'    
+         17        '-Z,1/2+Y,1/2+X'    
+         18        '1/2+X,-Z,1/2+Y'    
+         19        '1/2-Z,Y,1/2-X'     
+         20        '1/2-X,1/2-Z,Y'     
+         21        'X,1/2-Z,1/2-Y'     
+         22        '1/2-Y,X,1/2-Z'     
+         23        '1/2-Z,1/2-Y,X'     
+         24        'Y,1/2-X,1/2-Z'     
+         25        '-X,-Y,-Z'          
+         26        '-Z,-X,-Y'          
+         27        '-Y,-Z,-X'          
+         28        '1/2-X,1/2-Y,Z'     
+         29        'Z,1/2-X,1/2-Y'     
+         30        '1/2-Y,Z,1/2-X'     
+         31        '1/2+Z,-X,1/2+Y'    
+         32        '1/2+Y,1/2+Z,-X'    
+         33        '-Y,1/2+Z,1/2+X'    
+         34        '1/2+X,-Y,1/2+Z'    
+         35        '1/2+Z,1/2+X,-Y'    
+         36        '-X,1/2+Y,1/2+Z'    
+         37        '-Y,-X,-Z'          
+         38        '-Z,-Y,-X'          
+         39        '-X,-Z,-Y'          
+         40        '1/2-Y,1/2-X,Z'     
+         41        'Z,1/2-Y,1/2-X'     
+         42        '1/2-X,Z,1/2-Y'     
+         43        '1/2+Z,-Y,1/2+X'    
+         44        '1/2+X,1/2+Z,-Y'    
+         45        '-X,1/2+Z,1/2+Y'    
+         46        '1/2+Y,-X,1/2+Z'    
+         47        '1/2+Z,1/2+Y,-X'    
+         48        '-Y,1/2+X,1/2+Z' 
+_cell_length_a                          4.7371(6)
+_cell_length_b                          4.7371(6)
+_cell_length_c                          4.7371(6)
+_cell_angle_alpha                       90
+_cell_angle_beta                        90
+_cell_angle_gamma                       90
+_cell_volume                            106.30(4)
+loop_
+  _atom_site_label
+  _atom_site_type_symbol
+  _atom_site_fract_x
+  _atom_site_fract_y
+  _atom_site_fract_z
+  _atom_site_occupancy
+  _atom_site_U_iso_or_equiv
+  _atom_site_adp_type
+  _atom_site_symmetry_multiplicity
+  _atom_site_Wyckoff_symbol
+         Ag1       Ag        0         0         0.5       1         0.01      Uiso     4        b        
+         O5        O         -0.25     -0.25     -0.25     1         0.01      Uiso     2        a
+loop_
+  _geom_bond_atom_site_label_1
+  _geom_bond_atom_site_label_2
+  _geom_bond_distance
+  _geom_bond_site_symmetry_1
+  _geom_bond_site_symmetry_2
+         Ag1       O5        2.05121(25)         1_555     1_556     
+         Ag1       O5        2.05121(25)         1_555     4_555     
+         O5        Ag1       2.05121(25)         1_555     1_554     
+         O5        Ag1       2.05121(25)         1_555     2_455     
+         O5        Ag1       2.05121(25)         1_555     3_545     
+         O5        Ag1       2.05121(25)         1_555     4_445 
+loop_
+  _geom_angle_atom_site_label_1
+  _geom_angle_atom_site_label_2
+  _geom_angle_atom_site_label_3
+  _geom_angle
+  _geom_angle_site_symmetry_1
+  _geom_angle_site_symmetry_2
+  _geom_angle_site_symmetry_3
+         O5        Ag1       O5        180       4_555     1_555     1_556     
+         Ag1       O5        Ag1       109.47122           2_455     1_555     1_554    
+         Ag1       O5        Ag1       109.47122           3_545     1_555     1_554    
+         Ag1       O5        Ag1       109.47122           3_545     1_555     2_455    
+         Ag1       O5        Ag1       109.47122           4_445     1_555     1_554    
+         Ag1       O5        Ag1       109.47122           4_445     1_555     2_455    
+         Ag1       O5        Ag1       109.47122           4_445     1_555     3_545
+_pd_block_id                            Phase_2

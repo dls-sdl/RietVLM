@@ -1,2 +1,0 @@
-SYNTHETIC ONLY, not an experimental measurement.
-Mass fractions: [0.1845551990756106, 0.8154448009243893]
